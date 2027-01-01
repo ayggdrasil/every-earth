@@ -1,0 +1,15 @@
+{
+  "title": "Slop Indore",
+  "city": "Indore",
+  "country": "IN",
+  "lat": 22.7196,
+  "lon": 75.8577,
+  "by": {
+    "name": "animishraa05",
+    "url": "https://github.com/animishraa05"
+  },
+  "source": "https://github.com/animishraa05/slop-indore",
+  "license": null,
+  "commit": "7f9b106159c4b81c58a094538cd6f65eac4330f8",
+  "added": "2027-01-01"
+}

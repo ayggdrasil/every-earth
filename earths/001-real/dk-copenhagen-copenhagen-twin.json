@@ -1,0 +1,16 @@
+{
+  "title": "Copenhagen Twin",
+  "city": "Copenhagen",
+  "country": "DK",
+  "lat": 55.6761,
+  "lon": 12.5683,
+  "by": {
+    "name": "martincollignon",
+    "url": "https://github.com/martincollignon"
+  },
+  "play": "https://martincollignon.github.io/copenhagen-twin/",
+  "source": "https://github.com/martincollignon/copenhagen-twin",
+  "license": "MIT",
+  "commit": "c230030b3e96ed1b1a2ed91b212666791552584b",
+  "added": "2027-01-01"
+}

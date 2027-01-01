@@ -1,0 +1,20 @@
+{
+  "title": "East Nanjing Rd station",
+  "city": "Shanghai",
+  "country": "CN",
+  "lat": 31.2381,
+  "lon": 121.4847,
+  "by": {
+    "name": "DegeninBtc",
+    "url": "https://github.com/DegeninBtc"
+  },
+  "play": "https://degeninbtc.github.io/shanghai-metro-diorama/",
+  "source": "https://github.com/DegeninBtc/shanghai-metro-diorama",
+  "license": null,
+  "commit": "cd1ea8837e9025c782450487bd8f8ebd13223c48",
+  "note": {
+    "en": "A cutaway night model of a metro station, all in code.",
+    "ko": "지하철역을 잘라 들여다보는 밤의 미니어처."
+  },
+  "added": "2027-01-01"
+}

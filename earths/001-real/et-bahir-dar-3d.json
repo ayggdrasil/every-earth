@@ -1,0 +1,20 @@
+{
+  "title": "Bahir Dar 3D",
+  "city": "Bahir Dar",
+  "country": "ET",
+  "lat": 11.5742,
+  "lon": 37.3614,
+  "by": {
+    "name": "Haileyesus42",
+    "url": "https://github.com/Haileyesus42"
+  },
+  "play": "https://haileyesus42.github.io/bahir-dar-3d/",
+  "source": "https://github.com/Haileyesus42/bahir-dar-3d",
+  "license": null,
+  "commit": "28d83c91c456c3130bce7b0ce0278ee1da10ac15",
+  "note": {
+    "en": "An open city model on Lake Tana, from OpenStreetMap footprints.",
+    "ko": "타나 호숫가 도시를 OpenStreetMap으로 세운 공개 모형."
+  },
+  "added": "2027-01-01"
+}

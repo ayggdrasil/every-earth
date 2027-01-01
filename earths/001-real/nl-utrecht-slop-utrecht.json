@@ -1,0 +1,16 @@
+{
+  "title": "Slop Utrecht",
+  "city": "Utrecht",
+  "country": "NL",
+  "lat": 52.0907,
+  "lon": 5.1214,
+  "by": {
+    "name": "berttemme",
+    "url": "https://x.com/berttemme"
+  },
+  "play": "https://bertt.github.io/slop-utrecht/",
+  "source": "https://github.com/bertt/slop-utrecht",
+  "license": "MIT",
+  "commit": "e7dd743e85251c5c290fe7acb66f916a4cda5257",
+  "added": "2027-01-01"
+}

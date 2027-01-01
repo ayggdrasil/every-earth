@@ -1,0 +1,16 @@
+{
+  "title": "Slop Bangkok",
+  "city": "Bangkok",
+  "country": "TH",
+  "lat": 13.7367,
+  "lon": 100.5608,
+  "by": {
+    "name": "olivalcf",
+    "url": "https://github.com/olivalcf"
+  },
+  "play": "https://raw.githack.com/olivalcf/slop-bangkok/main/index.html",
+  "source": "https://github.com/olivalcf/slop-bangkok",
+  "license": "MIT",
+  "commit": "2012d51f039405f0eb748bb46357aebe09807d70",
+  "added": "2027-01-01"
+}

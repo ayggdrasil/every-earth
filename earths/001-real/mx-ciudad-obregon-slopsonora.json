@@ -1,0 +1,16 @@
+{
+  "title": "Slop Ciudad Obregón",
+  "city": "Ciudad Obregón",
+  "country": "MX",
+  "lat": 27.4828,
+  "lon": -109.9304,
+  "by": {
+    "name": "JuanittoSantana",
+    "url": "https://github.com/JuanittoSantana"
+  },
+  "play": "https://raw.githack.com/JuanittoSantana/SlopSonora/obregon/obregon.html",
+  "source": "https://github.com/JuanittoSantana/SlopSonora",
+  "license": "MIT",
+  "commit": "7989ca5741eda1166b8e0e8e1c21883ee62ebfb6",
+  "added": "2027-01-01"
+}

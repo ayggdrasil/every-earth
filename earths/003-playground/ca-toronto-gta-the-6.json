@@ -1,0 +1,16 @@
+{
+  "title": "GTA The 6",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "by": {
+    "name": "seifos",
+    "url": "https://x.com/seifos"
+  },
+  "play": "https://gta-the-6.onrender.com/explore.html",
+  "source": "https://github.com/Youseph-Elkhouly/gta-the-6",
+  "license": null,
+  "commit": "dad11b0004e18af9bcf419b97f77ec2af6a71bae",
+  "added": "2027-01-01"
+}

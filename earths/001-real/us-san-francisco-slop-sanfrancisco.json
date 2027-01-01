@@ -1,0 +1,16 @@
+{
+  "title": "Slop San Francisco",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "by": {
+    "name": "unable0_",
+    "url": "https://x.com/unable0_"
+  },
+  "play": "https://unable12.github.io/slop-sanfrancisco/",
+  "source": "https://github.com/unable12/slop-sanfrancisco",
+  "license": "MIT",
+  "commit": "bdd5d37ed5f5cbb93402e677044f49e498b267e2",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Sydney",
+  "city": "Sydney",
+  "country": "AU",
+  "lat": -33.8688,
+  "lon": 151.2093,
+  "by": {
+    "name": "RadWebGame",
+    "url": "https://x.com/RadWebGame"
+  },
+  "play": "https://syd.maize.live",
+  "source": "https://github.com/doublependu/m-sydney",
+  "license": "GPL-3.0",
+  "commit": "a281d10a657de09617a7fe59dba0411548883f19",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Nairobi",
+  "city": "Nairobi",
+  "country": "KE",
+  "lat": -1.2864,
+  "lon": 36.8172,
+  "by": {
+    "name": "briankariuki",
+    "url": "https://x.com/briankariuki"
+  },
+  "play": "https://briankariuki.github.io/slop-nairobi/",
+  "source": "https://github.com/briankariuki/slop-nairobi",
+  "license": null,
+  "commit": "64b8599ae7dd7ba56ffbe68f19cc1423a9e7f903",
+  "added": "2027-01-01"
+}

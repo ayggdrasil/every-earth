@@ -1,0 +1,20 @@
+{
+  "title": "Roma Craft",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.8955,
+  "lon": 12.4823,
+  "by": {
+    "name": "ProfRino",
+    "url": "https://github.com/ProfRino"
+  },
+  "play": "https://profrino.github.io/roma_craft/",
+  "source": "https://github.com/ProfRino/roma_craft",
+  "license": null,
+  "commit": "1aa0dc10f523318aa02ae0781709ccbf75c59e74",
+  "note": {
+    "en": "Rome in AD 79 as a voxel world with 15 residents.",
+    "ko": "서기 79년 로마를 복셀로 지었다. 주민 15명이 산다."
+  },
+  "added": "2027-01-01"
+}

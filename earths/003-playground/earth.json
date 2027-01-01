@@ -1,0 +1,6 @@
+{
+  "number": "003",
+  "name": { "en": "Playground", "ko": "놀이터 지구" },
+  "rule": { "en": "A real city with a game in it: missions, chases, stunts.", "ko": "실제 도시에 게임이 들어 있다. 임무, 추격, 묘기." },
+  "look": { "ground": "#ffcf1a", "ink": "#1a1446", "ocean": "#3324c9", "land": "#8f86ff", "built": "#ffffff", "tower": "#ff4b1f", "empty": "#1a1446" }
+}

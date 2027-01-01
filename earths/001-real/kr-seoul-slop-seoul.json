@@ -1,0 +1,16 @@
+{
+  "title": "Seoul Teheran-ro",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "by": {
+    "name": "edumgt",
+    "url": "https://github.com/edumgt"
+  },
+  "play": "https://raw.githack.com/edumgt/Slop-Seoul/main/index.html",
+  "source": "https://github.com/edumgt/Slop-Seoul",
+  "license": "MIT",
+  "commit": "8cd6c60cc7fbe5d9256771df36cc4df1f84a13d6",
+  "added": "2027-01-01"
+}

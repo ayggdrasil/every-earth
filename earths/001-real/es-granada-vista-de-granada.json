@@ -1,0 +1,16 @@
+{
+  "title": "Vista de Granada",
+  "city": "Granada",
+  "country": "ES",
+  "lat": 37.1773,
+  "lon": -3.5986,
+  "by": {
+    "name": "rgaricano",
+    "url": "https://github.com/rgaricano"
+  },
+  "play": "https://raw.githack.com/rgaricano/Vista_de_Granada/feature/granada-conversion/index/granada/index.html",
+  "source": "https://github.com/rgaricano/Vista_de_Granada",
+  "license": "AGPL-3.0",
+  "commit": "aa7cda88736705631af28a44a72174c42c9b89a6",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Madrid",
+  "city": "Madrid",
+  "country": "ES",
+  "lat": 40.4168,
+  "lon": -3.7038,
+  "by": {
+    "name": "germanpadua",
+    "url": "https://github.com/germanpadua"
+  },
+  "play": "https://germanpadua.github.io/slop-madrid/",
+  "source": "https://github.com/germanpadua/slop-madrid",
+  "license": "MIT",
+  "commit": "09361be1fe6a2efaee6ef62420a664c677e577b9",
+  "added": "2027-01-01"
+}

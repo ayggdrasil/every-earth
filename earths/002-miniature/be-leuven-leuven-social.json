@@ -1,0 +1,16 @@
+{
+  "title": "leuven.social",
+  "city": "Leuven",
+  "country": "BE",
+  "lat": 50.8798,
+  "lon": 4.7005,
+  "by": {
+    "name": "basteau",
+    "url": "https://github.com/basteau"
+  },
+  "play": "https://leuven.exe.xyz/",
+  "source": "https://github.com/basteau/leuven.social",
+  "license": "MIT",
+  "commit": "42b224edeec27c633d8873376dc876ca2f823c2a",
+  "added": "2027-01-01"
+}

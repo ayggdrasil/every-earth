@@ -1,0 +1,16 @@
+{
+  "title": "Virtual Oslo",
+  "city": "Oslo",
+  "country": "NO",
+  "lat": 59.9139,
+  "lon": 10.7522,
+  "by": {
+    "name": "yymir",
+    "url": "https://github.com/yymir"
+  },
+  "play": "https://raw.githack.com/yymir/virtual-oslo/main/index.html",
+  "source": "https://github.com/yymir/virtual-oslo",
+  "license": "MIT",
+  "commit": "1d51555cfd7bb946896bf62b693774dd906a82e5",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Toronto",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "by": {
+    "name": "aalghooneh",
+    "url": "https://github.com/aalghooneh"
+  },
+  "play": "https://aalghooneh.github.io/slop-toronto/",
+  "source": "https://github.com/aalghooneh/slop-toronto",
+  "license": "MIT",
+  "commit": "9864b0665d9a5e407154383d27e67f150fe706ae",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Singapore",
+  "city": "Singapore",
+  "country": "SG",
+  "lat": 1.2834,
+  "lon": 103.8607,
+  "by": {
+    "name": "BlurSpline",
+    "url": "https://x.com/BlurSpline"
+  },
+  "play": "https://zz85.github.io/slop-singapore/",
+  "source": "https://github.com/zz85/slop-singapore",
+  "license": "MIT",
+  "commit": "3b98b6765a658e7da241f11da569abb8b44d2822",
+  "added": "2027-01-01"
+}

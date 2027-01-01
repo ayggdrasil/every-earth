@@ -1,0 +1,16 @@
+{
+  "title": "Shanghai Roam",
+  "city": "Shanghai",
+  "country": "CN",
+  "lat": 31.2397,
+  "lon": 121.4998,
+  "by": {
+    "name": "YakirLove",
+    "url": "https://github.com/YakirLove"
+  },
+  "play": "https://shanghai.datiaomao.com/",
+  "source": "https://github.com/YakirLove/ShangHai",
+  "license": "MIT",
+  "commit": "2b8c13e1f02df14f55f5e50cabec782dab34e0ec",
+  "added": "2027-01-01"
+}

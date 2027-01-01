@@ -1,0 +1,20 @@
+{
+  "title": "Neon Zenith",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "by": {
+    "name": "billpwchan",
+    "url": "https://github.com/billpwchan"
+  },
+  "play": "https://zenith.billpwchan.art/",
+  "source": "https://github.com/billpwchan/neon-zenith",
+  "license": "MIT",
+  "commit": "bf7c31a8076e24d482352d4e21cb0066d864324c",
+  "note": {
+    "en": "A rain-soaked vertical city to fly through, with a Hong Kong night market at its heart.",
+    "ko": "비에 젖은 수직 도시를 날아다닌다. 한가운데 홍콩 야시장이 있다."
+  },
+  "added": "2027-01-01"
+}

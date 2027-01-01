@@ -1,0 +1,13 @@
+{
+  "title": "Montreux Drift",
+  "city": "Montreux",
+  "country": "CH",
+  "lat": 46.4312,
+  "lon": 6.9107,
+  "by": {
+    "name": "bchapuis",
+    "url": "https://x.com/bchapuis"
+  },
+  "play": "https://montreux-drift.pages.dev/",
+  "added": "2027-01-01"
+}

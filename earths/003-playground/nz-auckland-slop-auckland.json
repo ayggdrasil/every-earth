@@ -1,0 +1,16 @@
+{
+  "title": "Slop Auckland",
+  "city": "Auckland",
+  "country": "NZ",
+  "lat": -36.8485,
+  "lon": 174.7622,
+  "by": {
+    "name": "pengqianhan",
+    "url": "https://github.com/pengqianhan"
+  },
+  "play": "https://pengqianhan.github.io/slop-auckland/",
+  "source": "https://github.com/pengqianhan/slop-auckland",
+  "license": null,
+  "commit": "1feca5d3b2713718a82a05181927d29efd1b9c6b",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Hong Kong",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.2988,
+  "lon": 114.1722,
+  "by": {
+    "name": "keithligh",
+    "url": "https://github.com/keithligh"
+  },
+  "play": "https://raw.githack.com/keithligh/slop-hongkong/main/index.html",
+  "source": "https://github.com/keithligh/slop-hongkong",
+  "license": "MIT",
+  "commit": "c6426ce6d943a8309edc36e78bcecfc77fe35495",
+  "added": "2027-01-01"
+}

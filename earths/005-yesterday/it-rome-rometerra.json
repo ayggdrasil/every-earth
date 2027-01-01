@@ -1,0 +1,20 @@
+{
+  "title": "RomeTerra",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.8902,
+  "lon": 12.4922,
+  "by": {
+    "name": "CameronFleet",
+    "url": "https://github.com/CameronFleet"
+  },
+  "play": "https://cameronfleet.github.io/rometerra/",
+  "source": "https://github.com/CameronFleet/rometerra",
+  "license": "MIT",
+  "commit": "228eab4385fc4cf79eb4600960bf1e4b77eebcfc",
+  "note": {
+    "en": "Ancient Rome as a courier's rounds, in a browser RPG.",
+    "ko": "심부름꾼이 되어 고대 로마를 누비는 브라우저 RPG."
+  },
+  "added": "2027-01-01"
+}

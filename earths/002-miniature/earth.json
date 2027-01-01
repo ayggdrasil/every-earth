@@ -1,0 +1,6 @@
+{
+  "number": "002",
+  "name": { "en": "Miniature", "ko": "미니어처 지구" },
+  "rule": { "en": "The city as a toy: isometric, voxel, diorama.", "ko": "장난감이 된 도시. 아이소메트릭, 복셀, 디오라마." },
+  "look": { "ground": "#ffc2d1", "ink": "#4a0f2b", "ocean": "#5cc8bd", "land": "#fff6ea", "built": "#ff8fab", "tower": "#c9184a", "empty": "#4a0f2b" }
+}

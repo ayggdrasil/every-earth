@@ -1,0 +1,16 @@
+{
+  "title": "Slop Shenzhen",
+  "city": "Shenzhen",
+  "country": "CN",
+  "lat": 22.5463,
+  "lon": 114.0545,
+  "by": {
+    "name": "skyh24",
+    "url": "https://github.com/skyh24"
+  },
+  "play": "https://slop.sztechsafari.com/",
+  "source": "https://github.com/skyh24/slop-shenzhen",
+  "license": "MIT",
+  "commit": "0ea1e0a5f7c2cfba83aa0cb7b18849aabc75a8a3",
+  "added": "2027-01-01"
+}

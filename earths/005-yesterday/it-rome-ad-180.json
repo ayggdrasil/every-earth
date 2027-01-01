@@ -1,0 +1,20 @@
+{
+  "title": "Roma, AD 180",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.8925,
+  "lon": 12.4853,
+  "by": {
+    "name": "res-publicae",
+    "url": "https://github.com/res-publicae"
+  },
+  "play": "https://res-publicae.github.io/roma/",
+  "source": "https://github.com/res-publicae/roma",
+  "license": "MIT",
+  "commit": "c25624d5f2c9214ac0b6c0ebe8593f43b3563d3f",
+  "note": {
+    "en": "Walk the Forum and climb the Colosseum in the last year of Marcus Aurelius.",
+    "ko": "마르쿠스 아우렐리우스의 마지막 해, 포룸을 걷고 콜로세움에 오른다."
+  },
+  "added": "2027-01-01"
+}

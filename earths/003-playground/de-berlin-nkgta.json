@@ -1,0 +1,16 @@
+{
+  "title": "NK GTA",
+  "city": "Berlin",
+  "country": "DE",
+  "lat": 52.5163,
+  "lon": 13.3777,
+  "by": {
+    "name": "oskarrough",
+    "url": "https://github.com/oskarrough"
+  },
+  "play": "https://nkgta.0sk.ar",
+  "source": "https://github.com/oskarrough/nkgta",
+  "license": "MIT",
+  "commit": "01eb9bdbd9a8e0957adddb1b73a7697cd9a2f28b",
+  "added": "2027-01-01"
+}

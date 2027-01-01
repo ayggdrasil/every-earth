@@ -1,0 +1,20 @@
+{
+  "title": "iSubway",
+  "city": "Shanghai",
+  "country": "CN",
+  "lat": 31.2304,
+  "lon": 121.4737,
+  "by": {
+    "name": "gilosbornhello",
+    "url": "https://github.com/gilosbornhello"
+  },
+  "play": "https://isubway.me",
+  "source": "https://github.com/gilosbornhello/isubway.me",
+  "license": "MIT",
+  "commit": "9c092de2d444d37520d1adb319e06c2fc83c299d",
+  "note": {
+    "en": "Take the driver's seat on 19 Shanghai metro lines.",
+    "ko": "상하이 지하철 19개 노선의 운전석에 앉는다."
+  },
+  "added": "2027-01-01"
+}

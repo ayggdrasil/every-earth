@@ -1,0 +1,16 @@
+{
+  "title": "Aalborg Twin",
+  "city": "Aalborg",
+  "country": "DK",
+  "lat": 57.0488,
+  "lon": 9.9217,
+  "by": {
+    "name": "askonring",
+    "url": "https://github.com/askonring"
+  },
+  "play": "https://askonring.github.io/aalborg-twin/",
+  "source": "https://github.com/askonring/aalborg-twin",
+  "license": "MIT",
+  "commit": "a8ef36f16f8c0ddfd46a6381f10184ea5b80327c",
+  "added": "2027-01-01"
+}

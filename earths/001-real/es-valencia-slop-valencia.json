@@ -1,0 +1,16 @@
+{
+  "title": "Slop València",
+  "city": "València",
+  "country": "ES",
+  "lat": 39.4699,
+  "lon": -0.3763,
+  "by": {
+    "name": "yurtarmehmet",
+    "url": "https://x.com/yurtarmehmet"
+  },
+  "play": "https://yurtarmehmet.github.io/slop-valencia/",
+  "source": "https://github.com/yurtarmehmet/slop-valencia",
+  "license": "MIT",
+  "commit": "e114ebbdb979667f8ed2ba971beacb5cf1eeb6be",
+  "added": "2027-01-01"
+}

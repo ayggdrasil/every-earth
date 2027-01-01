@@ -1,0 +1,20 @@
+{
+  "title": "Pingyao in 3D",
+  "city": "Pingyao",
+  "country": "CN",
+  "lat": 37.2013,
+  "lon": 112.1749,
+  "by": {
+    "name": "ironadd",
+    "url": "https://github.com/ironadd"
+  },
+  "play": "https://ironadd.github.io/pingyao-3d/",
+  "source": "https://github.com/ironadd/pingyao-3d",
+  "license": "MIT",
+  "commit": "0fab0180ad84dd37c3d37a7b14cd50158b8a3c52",
+  "note": {
+    "en": "The walled city from Yingxun Gate to the Market Tower.",
+    "ko": "영훈문에서 시루까지, 성벽 도시 핑야오."
+  },
+  "added": "2027-01-01"
+}

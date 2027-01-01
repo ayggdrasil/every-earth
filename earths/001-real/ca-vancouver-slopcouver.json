@@ -1,0 +1,13 @@
+{
+  "title": "Slop Vancouver",
+  "city": "Vancouver",
+  "country": "CA",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "by": {
+    "name": "Slopcouver",
+    "url": "https://github.com/Slopcouver"
+  },
+  "play": "https://slopcouver.ca/",
+  "added": "2027-01-01"
+}

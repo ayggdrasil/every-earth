@@ -1,0 +1,16 @@
+{
+  "title": "Slop Barcelona",
+  "city": "Barcelona",
+  "country": "ES",
+  "lat": 41.3874,
+  "lon": 2.1686,
+  "by": {
+    "name": "biko8",
+    "url": "https://github.com/biko8"
+  },
+  "play": "https://biko8.github.io/slop-barcelona/",
+  "source": "https://github.com/biko8/slop-barcelona",
+  "license": "MIT",
+  "commit": "cf1d697d8bfedfc47efd61bf1c81ba9d37aea558",
+  "added": "2027-01-01"
+}

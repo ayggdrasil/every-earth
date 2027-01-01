@@ -1,0 +1,16 @@
+{
+  "title": "Riyadh 360",
+  "city": "Riyadh",
+  "country": "SA",
+  "lat": 24.7136,
+  "lon": 46.6753,
+  "by": {
+    "name": "Aymn74",
+    "url": "https://github.com/Aymn74"
+  },
+  "play": "https://aymn74.github.io/riyadh-360/",
+  "source": "https://github.com/Aymn74/riyadh-360",
+  "license": null,
+  "commit": "1af6937f565a49d56d88bd14c57994829270767e",
+  "added": "2027-01-01"
+}

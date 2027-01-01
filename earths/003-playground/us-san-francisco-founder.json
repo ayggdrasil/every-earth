@@ -1,0 +1,20 @@
+{
+  "title": "Founder Simulator",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7897,
+  "lon": -122.4,
+  "by": {
+    "name": "SimonSaysGiveMeSmile",
+    "url": "https://github.com/SimonSaysGiveMeSmile"
+  },
+  "play": "https://gtasf-lol.vercel.app",
+  "source": "https://github.com/SimonSaysGiveMeSmile/gtasf.lol",
+  "license": null,
+  "commit": "594ed99e0dfe51c4a90d7e73d4df2e39d6edffc8",
+  "note": {
+    "en": "Start a startup on the real streets of downtown San Francisco.",
+    "ko": "샌프란시스코 도심의 실제 거리에서 창업한다."
+  },
+  "added": "2027-01-01"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "Agent City",
+  "city": "Baku",
+  "country": "AZ",
+  "lat": 40.4093,
+  "lon": 49.8671,
+  "by": {
+    "name": "codeyev",
+    "url": "https://github.com/codeyev"
+  },
+  "source": "https://github.com/codeyev/agent-city",
+  "license": "MIT",
+  "commit": "ca0cedbc856d1861f463b4b4c87e7e22fbb14c5b",
+  "note": {
+    "en": "AI coding agents at work on a model of Baku.",
+    "ko": "AI 에이전트들이 함께 짓고 있는 바쿠."
+  },
+  "added": "2027-01-01"
+}

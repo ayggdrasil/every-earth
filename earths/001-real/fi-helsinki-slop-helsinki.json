@@ -1,0 +1,16 @@
+{
+  "title": "Slop Helsinki",
+  "city": "Helsinki",
+  "country": "FI",
+  "lat": 60.1695,
+  "lon": 24.9525,
+  "by": {
+    "name": "kinotus",
+    "url": "https://github.com/kinotus"
+  },
+  "play": "https://kinotus.github.io/slop-helsinki/",
+  "source": "https://github.com/kinotus/slop-helsinki",
+  "license": "MIT",
+  "commit": "3a57029d056ac7f1d0eafcb8869e8bcf1528a9bf",
+  "added": "2027-01-01"
+}

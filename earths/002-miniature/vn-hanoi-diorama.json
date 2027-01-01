@@ -1,0 +1,19 @@
+{
+  "title": "Hà Nội diorama",
+  "city": "Hanoi",
+  "country": "VN",
+  "lat": 21.0285,
+  "lon": 105.8542,
+  "by": {
+    "name": "rabbithunter0502",
+    "url": "https://github.com/rabbithunter0502"
+  },
+  "source": "https://github.com/rabbithunter0502/hanoi-diorama",
+  "license": null,
+  "commit": "a53ef2fa47e1c8dd9640327f3e124015b1be21c4",
+  "note": {
+    "en": "Hanoi as a miniature you can turn in your hands.",
+    "ko": "손안에서 돌려 보는 하노이 미니어처."
+  },
+  "added": "2027-01-01"
+}

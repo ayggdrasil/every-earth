@@ -1,0 +1,16 @@
+{
+  "title": "Slop Geneva",
+  "city": "Geneva",
+  "country": "CH",
+  "lat": 46.2044,
+  "lon": 6.1432,
+  "by": {
+    "name": "emmanpi",
+    "url": "https://github.com/emmanpi"
+  },
+  "play": "https://emmanpi.github.io/slop-geneva/",
+  "source": "https://github.com/emmanpi/slop-geneva",
+  "license": "MIT",
+  "commit": "94f8819bc6c75e99938b831f8d5fde7e1db13457",
+  "added": "2027-01-01"
+}

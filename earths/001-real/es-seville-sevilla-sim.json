@@ -1,0 +1,16 @@
+{
+  "title": "Sevilla Sim",
+  "city": "Seville",
+  "country": "ES",
+  "lat": 37.3891,
+  "lon": -5.9845,
+  "by": {
+    "name": "rnachoc",
+    "url": "https://github.com/rnachoc"
+  },
+  "play": "https://rnachoc.github.io/sevilla-sim/",
+  "source": "https://github.com/rnachoc/sevilla-sim",
+  "license": null,
+  "commit": "1ca5fba55c545aae69878dde576bd6e96cd5b1f9",
+  "added": "2027-01-01"
+}

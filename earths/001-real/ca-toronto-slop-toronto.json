@@ -1,0 +1,16 @@
+{
+  "title": "Slop Toronto",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "by": {
+    "name": "johnfewell",
+    "url": "https://x.com/johnfewell"
+  },
+  "play": "https://sloptoronto.ca/explore",
+  "source": "https://github.com/johnfewell/slop-toronto",
+  "license": "MIT",
+  "commit": "0faf7f5c038bf658019d87b46d94c0f0f3fdc091",
+  "added": "2027-01-01"
+}

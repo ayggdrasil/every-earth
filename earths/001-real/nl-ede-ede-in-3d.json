@@ -1,0 +1,16 @@
+{
+  "title": "Ede in 3d",
+  "city": "Ede",
+  "country": "NL",
+  "lat": 52.0402,
+  "lon": 5.6649,
+  "by": {
+    "name": "rolandsmeenk",
+    "url": "https://github.com/rolandsmeenk"
+  },
+  "play": "https://rolandsmeenk.github.io/ede-in-3d/",
+  "source": "https://github.com/rolandsmeenk/ede-in-3d",
+  "license": "MIT",
+  "commit": "397d73ad15f7caae0753c31aa19fb8b0dc65c9f6",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,6 @@
+{
+  "number": "001",
+  "name": { "en": "The real one", "ko": "실제 지구" },
+  "rule": { "en": "The city as it stands today, at true scale.", "ko": "지금 그 자리에 있는 도시를 실제 크기로." },
+  "look": { "ground": "#ffffff", "ink": "#10213a", "ocean": "#1d6fd8", "land": "#cfe6f7", "built": "#ffd000", "tower": "#e5322d", "empty": "#10213a" }
+}

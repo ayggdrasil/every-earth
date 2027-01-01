@@ -1,0 +1,16 @@
+{
+  "title": "Slop Santa Fe",
+  "city": "Santa Fe",
+  "country": "AR",
+  "lat": -31.6333,
+  "lon": -60.7,
+  "by": {
+    "name": "ArtoriasDelAbismo",
+    "url": "https://github.com/ArtoriasDelAbismo"
+  },
+  "play": "https://raw.githack.com/ArtoriasDelAbismo/slop-sf/santa-fe/index.html",
+  "source": "https://github.com/ArtoriasDelAbismo/slop-sf",
+  "license": "MIT",
+  "commit": "e0b20d5161178d35aadb3b86a486f867953a6d1c",
+  "added": "2027-01-01"
+}

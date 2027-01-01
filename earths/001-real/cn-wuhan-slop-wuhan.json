@@ -1,0 +1,16 @@
+{
+  "title": "Slop Wuhan",
+  "city": "Wuhan",
+  "country": "CN",
+  "lat": 30.5803,
+  "lon": 114.2913,
+  "by": {
+    "name": "LightYearZh",
+    "url": "https://github.com/LightYearZh"
+  },
+  "play": "https://lightyearzh.github.io/slop-wuhan/",
+  "source": "https://github.com/LightYearZh/slop-wuhan",
+  "license": "MIT",
+  "commit": "7a62402a81f3cb50b38e664323f2cf7e4e132eac",
+  "added": "2027-01-01"
+}

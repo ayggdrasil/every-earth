@@ -1,0 +1,15 @@
+{
+  "title": "Slop Las Palmas de Gran Canaria",
+  "city": "Las Palmas de Gran Canaria",
+  "country": "ES",
+  "lat": 28.1399,
+  "lon": -15.4366,
+  "by": {
+    "name": "henry94bt",
+    "url": "https://github.com/henry94bt"
+  },
+  "play": "https://henry94bt.github.io/slop-LPGC/",
+  "source": "https://github.com/henry94bt/slop-LPGC",
+  "license": null,
+  "added": "2027-01-01"
+}

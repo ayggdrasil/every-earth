@@ -1,0 +1,16 @@
+{
+  "title": "London Loop",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.5072,
+  "lon": -0.1276,
+  "by": {
+    "name": "Nelson_christof",
+    "url": "https://x.com/Nelson_christof"
+  },
+  "play": "https://nelsonchris1.github.io/london-loop/",
+  "source": "https://github.com/nelsonchris1/london-loop",
+  "license": "MIT",
+  "commit": "3c7525e03804322f9c957984c88020a00e447a51",
+  "added": "2027-01-01"
+}

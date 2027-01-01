@@ -1,0 +1,13 @@
+{
+  "title": "Isometric Toronto",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.6532,
+  "lon": -79.3832,
+  "by": {
+    "name": "johnfewell",
+    "url": "https://x.com/johnfewell"
+  },
+  "play": "https://iso.sloptoronto.ca/",
+  "added": "2027-01-01"
+}

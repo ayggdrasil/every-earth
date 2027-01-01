@@ -1,0 +1,6 @@
+{
+  "number": "005",
+  "name": { "en": "Yesterday", "ko": "옛날 지구" },
+  "rule": { "en": "The city as it once was. Every work names its year.", "ko": "한때 그랬던 도시. 작품마다 연도를 밝힌다." },
+  "look": { "ground": "#d8bd84", "ink": "#3a1d0e", "ocean": "#8a6a3a", "land": "#f3e3ba", "built": "#c4552d", "tower": "#5b1a10", "empty": "#3a1d0e" }
+}

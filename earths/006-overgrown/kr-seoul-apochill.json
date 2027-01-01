@@ -1,0 +1,19 @@
+{
+  "title": "Apochill",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.5512,
+  "lon": 126.9882,
+  "by": {
+    "name": "jujinghks3-svg",
+    "url": "https://github.com/jujinghks3-svg"
+  },
+  "source": "https://github.com/jujinghks3-svg/apochill-kit",
+  "license": null,
+  "commit": "c94d35b838087d7beab98c944770c6927e78ac81",
+  "note": {
+    "en": "A Seoul rooftop that nature has taken back.",
+    "ko": "자연이 되찾아 간 서울의 옥상."
+  },
+  "added": "2027-01-01"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Battle of Hong Kong, 1941",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.27,
+  "lon": 114.19,
+  "by": {
+    "name": "keithligh",
+    "url": "https://github.com/keithligh"
+  },
+  "play": "https://keithligh.github.io/battle-of-hong-kong-1941/",
+  "source": "https://github.com/keithligh/battle-of-hong-kong-1941",
+  "license": "MIT",
+  "commit": "8d5089c8f863c427836be110f815f79a399592e8",
+  "note": {
+    "en": "An interactive documentary of the 1941 battle on real-scale terrain.",
+    "ko": "1941년 홍콩 전투를 실제 축척의 지형 위에서 보여 주는 다큐멘터리."
+  },
+  "added": "2027-01-01"
+}

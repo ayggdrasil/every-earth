@@ -1,0 +1,20 @@
+{
+  "title": "Red Minibus Rush",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.308,
+  "lon": 114.1716,
+  "by": {
+    "name": "jackyson123",
+    "url": "https://github.com/jackyson123"
+  },
+  "play": "https://red-minibus-rush.vercel.app",
+  "source": "https://github.com/jackyson123/red-minibus-rush",
+  "license": "MIT",
+  "commit": "081699d99d2cb321a1e9a843671744160d7ca4c7",
+  "note": {
+    "en": "Race a red minibus through neon Hong Kong.",
+    "ko": "빨간 미니버스로 네온 빛 홍콩을 질주한다."
+  },
+  "added": "2027-01-01"
+}

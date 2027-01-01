@@ -1,0 +1,16 @@
+{
+  "title": "Slop Niseko",
+  "city": "Niseko",
+  "country": "JP",
+  "lat": 42.8636,
+  "lon": 140.6875,
+  "by": {
+    "name": "dash122",
+    "url": "https://github.com/dash122"
+  },
+  "play": "https://dash122.github.io/ski_map/",
+  "source": "https://github.com/dash122/ski_map",
+  "license": "MIT",
+  "commit": "3523e4cdb4f55c541b97e6e0fa203f0f1e9ce04a",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Drive Boston",
+  "city": "Boston",
+  "country": "US",
+  "lat": 42.3505,
+  "lon": -71.081,
+  "by": {
+    "name": "markleary",
+    "url": "https://github.com/markleary"
+  },
+  "play": "https://markleary.github.io/drive-boston/",
+  "source": "https://github.com/markleary/drive-boston",
+  "license": null,
+  "commit": "3474c3f24bef8b956e68e02c03c48fc5461ca738",
+  "added": "2027-01-01"
+}

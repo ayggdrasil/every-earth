@@ -1,0 +1,16 @@
+{
+  "title": "Go To Ann Arbor",
+  "city": "Ann Arbor",
+  "country": "US",
+  "lat": 42.2808,
+  "lon": -83.743,
+  "by": {
+    "name": "mrubens",
+    "url": "https://github.com/mrubens"
+  },
+  "play": "https://mrubens.github.io/go-to-ann-arbor/",
+  "source": "https://github.com/mrubens/go-to-ann-arbor",
+  "license": "MIT",
+  "commit": "92e679f8e66753ed89c7e7923f1448dd38c3871d",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Slop Zürich",
+  "city": "Zürich",
+  "country": "CH",
+  "lat": 47.3769,
+  "lon": 8.5417,
+  "by": {
+    "name": "colorfield",
+    "url": "https://github.com/colorfield"
+  },
+  "play": "https://zurich.pocketswitzerland.ch",
+  "source": "https://github.com/colorfield/slop-zurich",
+  "license": "MIT",
+  "commit": "d5957fd1ba081e0fa3835cca4b442f201e6a9506",
+  "added": "2027-01-01"
+}

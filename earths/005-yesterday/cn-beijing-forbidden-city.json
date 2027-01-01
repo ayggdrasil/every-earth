@@ -1,0 +1,20 @@
+{
+  "title": "Forbidden City",
+  "city": "Beijing",
+  "country": "CN",
+  "lat": 39.9163,
+  "lon": 116.3972,
+  "by": {
+    "name": "Gubao-tian",
+    "url": "https://github.com/Gubao-tian"
+  },
+  "play": "https://gubao-tian.github.io/forbidden-city-3d/",
+  "source": "https://github.com/Gubao-tian/forbidden-city-3d",
+  "license": "MIT",
+  "commit": "a94520e1526e90434efa3a9c423c9545d5432f97",
+  "note": {
+    "en": "The central axis of the Forbidden City, rebuilt in code.",
+    "ko": "자금성 중심축을 코드로 복원했다."
+  },
+  "added": "2027-01-01"
+}

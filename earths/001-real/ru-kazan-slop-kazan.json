@@ -1,0 +1,16 @@
+{
+  "title": "Slop Kazan",
+  "city": "Kazan",
+  "country": "RU",
+  "lat": 55.7963,
+  "lon": 49.1088,
+  "by": {
+    "name": "meoyawn",
+    "url": "https://github.com/meoyawn"
+  },
+  "play": "https://kazan.adelnz.com/",
+  "source": "https://github.com/meoyawn/slop-kazan",
+  "license": "MIT",
+  "commit": "339532158d4184bfaebd9a015b3e89bef33fcc75",
+  "added": "2027-01-01"
+}

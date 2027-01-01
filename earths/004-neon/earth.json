@@ -1,0 +1,6 @@
+{
+  "number": "004",
+  "name": { "en": "Neon", "ko": "네온 지구" },
+  "rule": { "en": "The city as its future: cyberpunk, megastructures, flying traffic.", "ko": "도시의 미래. 사이버펑크, 초거대 건물, 나는 차." },
+  "look": { "ground": "#1b0b2e", "ink": "#f6e9ff", "ocean": "#2a1150", "land": "#5a2a94", "built": "#ff2fb3", "tower": "#36f2e0", "empty": "#d9b8ff" }
+}

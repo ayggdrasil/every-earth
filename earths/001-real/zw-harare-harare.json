@@ -1,0 +1,16 @@
+{
+  "title": "Slop Harare",
+  "city": "Harare",
+  "country": "ZW",
+  "lat": -17.8292,
+  "lon": 31.0522,
+  "by": {
+    "name": "simandebvu",
+    "url": "https://github.com/simandebvu"
+  },
+  "play": "https://simandebvu.github.io/harare/",
+  "source": "https://github.com/simandebvu/harare",
+  "license": "MIT",
+  "commit": "fec6e24607a1f97f8dec1a07d49b120e16a20964",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,6 @@
+{
+  "number": "006",
+  "name": { "en": "Overgrown", "ko": "숲이 된 지구" },
+  "rule": { "en": "The people have left and nature has moved back in.", "ko": "사람이 떠나고 자연이 돌아온 도시." },
+  "look": { "ground": "#1f3a2a", "ink": "#eef7dc", "ocean": "#2f5a55", "land": "#7f9a4e", "built": "#d6ec6a", "tower": "#fff4cf", "empty": "#eef7dc" }
+}

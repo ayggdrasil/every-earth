@@ -1,0 +1,20 @@
+{
+  "title": "Tokyo Night Flight",
+  "city": "Tokyo",
+  "country": "JP",
+  "lat": 35.6812,
+  "lon": 139.7671,
+  "by": {
+    "name": "libraz",
+    "url": "https://github.com/libraz"
+  },
+  "play": "https://tokyo-nightflight.libraz.net/",
+  "source": "https://github.com/libraz/tokyo-nightflight",
+  "license": "MIT",
+  "commit": "18a12aa47c36010ee6c3b4091ce59445e77b5af8",
+  "note": {
+    "en": "Fly over Tokyo at night, on Japan's PLATEAU city models.",
+    "ko": "PLATEAU 도시 데이터로 만든 도쿄의 밤하늘을 난다."
+  },
+  "added": "2027-01-01"
+}

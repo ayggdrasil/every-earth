@@ -1,0 +1,16 @@
+name: Is every city still there
+on: { schedule: [{ cron: '20 3 * * 1' }], workflow_dispatch: {} }
+permissions: { contents: write }
+jobs:
+  links:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm run links
+      - run: |
+          git diff --quiet data/status.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Update which cities still answer' && git push

@@ -1,0 +1,15 @@
+{
+  "title": "Around Warsaw",
+  "city": "Warsaw",
+  "country": "PL",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "by": {
+    "name": "olshansky93",
+    "url": "https://x.com/olshansky93"
+  },
+  "source": "https://github.com/LubomirOlshansky/AroundWarsaw",
+  "license": null,
+  "commit": "69eab7992e928be2a752e12cf5a2c6ab4bd5adff",
+  "added": "2027-01-01"
+}

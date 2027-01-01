@@ -1,0 +1,16 @@
+{
+  "title": "EUC Thrills",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "by": {
+    "name": "VibezZzCoder",
+    "url": "https://github.com/VibezZzCoder"
+  },
+  "play": "https://vibezzzcoder.github.io/euc-sanfrancisco/",
+  "source": "https://github.com/VibezZzCoder/euc-sanfrancisco",
+  "license": "MIT",
+  "commit": "80dcba7f8507b9970975aa30e86daadeb6eb2325",
+  "added": "2027-01-01"
+}

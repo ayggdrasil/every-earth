@@ -1,0 +1,20 @@
+{
+  "title": "Gwangmyeong diorama",
+  "city": "Gwangmyeong",
+  "country": "KR",
+  "lat": 37.4786,
+  "lon": 126.8646,
+  "by": {
+    "name": "jeiel85",
+    "url": "https://github.com/jeiel85"
+  },
+  "play": "https://jeiel85.github.io/gm-city/",
+  "source": "https://github.com/jeiel85/gm-city",
+  "license": null,
+  "commit": "b6eea4747b84e2bfe3a36db43b2d10871d100ed4",
+  "note": {
+    "en": "A voxel Gwangmyeong with a timeline from 1960 to 2035.",
+    "ko": "1960년부터 2035년까지 시간을 돌려 보는 복셀 광명시."
+  },
+  "added": "2027-01-01"
+}

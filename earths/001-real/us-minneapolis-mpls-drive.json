@@ -1,0 +1,16 @@
+{
+  "title": "Mpls Drive",
+  "city": "Minneapolis",
+  "country": "US",
+  "lat": 44.9778,
+  "lon": -93.265,
+  "by": {
+    "name": "amaryland87",
+    "url": "https://github.com/amaryland87"
+  },
+  "play": "https://sometimesfunctional.com/mpls-drive/",
+  "source": "https://github.com/amaryland87/mpls-drive",
+  "license": "MIT",
+  "commit": "87d9424acbf6352acaa3aa9c4c4ca932a3564811",
+  "added": "2027-01-01"
+}

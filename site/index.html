@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Every Earth</title>
+<meta name="claude:search" content="A spinning 3D globe that collects the 3D cities people build with AI, sorted onto numbered parallel Earths by concept: real, miniature, playground, neon, yesterday, overgrown. Turn the globe, switch Earth, open a city, or find a major city nobody has built yet and claim it.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
+<style>/*css*/</style>
+</head>
+<body>
+<canvas id="globe" aria-label="Globe"></canvas>
+<div id="labels" aria-hidden="true"></div>
+<main>
+  <header>
+    <h1>Every Earth</h1>
+    <button id="lang" type="button"></button>
+  </header>
+  <section id="earth" aria-live="polite">
+    <p id="number"></p>
+    <h2 id="name"></h2>
+    <p id="rule"></p>
+    <div id="count"><b id="done"></b> <span id="of"></span><i><u id="bar"></u></i><span id="lands"></span></div>
+  </section>
+  <section id="panel">
+    <div id="find"><input id="q" type="search" autocomplete="off"><div id="tabs" role="group"><button id="t-built" type="button"></button><button id="t-empty" type="button"></button></div></div>
+    <ul id="list"></ul>
+    <article id="card" hidden></article>
+  </section>
+</main>
+<nav id="earths"></nav>
+<script type="application/json" id="data">/*data*/</script>
+<script>/*js*/</script>
+</body>
+</html>

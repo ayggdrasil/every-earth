@@ -1,0 +1,16 @@
+{
+  "title": "Slop Xining",
+  "city": "Xining",
+  "country": "CN",
+  "lat": 36.6171,
+  "lon": 101.7782,
+  "by": {
+    "name": "Liuzr-523",
+    "url": "https://github.com/Liuzr-523"
+  },
+  "play": "https://liuzr-523.github.io/slop-xining/",
+  "source": "https://github.com/Liuzr-523/slop-xining",
+  "license": "MIT",
+  "commit": "dd71cd2a5294def8f2e72d8e6492183395b19760",
+  "added": "2027-01-01"
+}

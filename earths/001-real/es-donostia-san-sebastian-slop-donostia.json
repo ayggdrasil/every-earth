@@ -1,0 +1,16 @@
+{
+  "title": "Slop Donostia / San Sebastián",
+  "city": "Donostia / San Sebastián",
+  "country": "ES",
+  "lat": 43.3183,
+  "lon": -1.9812,
+  "by": {
+    "name": "ginocingolani",
+    "url": "https://github.com/ginocingolani"
+  },
+  "play": "https://ginocingolani.github.io/slop-donostia/",
+  "source": "https://github.com/ginocingolani/slop-donostia",
+  "license": "MIT",
+  "commit": "cf6d885047a44e3573a69bd28e81a8a8a0e6e9b5",
+  "added": "2027-01-01"
+}

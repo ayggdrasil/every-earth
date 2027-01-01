@@ -1,0 +1,20 @@
+{
+  "title": "Two Sides",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.0082,
+  "lon": 28.9784,
+  "by": {
+    "name": "emnakyz",
+    "url": "https://github.com/emnakyz"
+  },
+  "play": "https://emnakyz.github.io/istanbul-two-sides/",
+  "source": "https://github.com/emnakyz/istanbul-two-sides",
+  "license": "MIT",
+  "commit": "ceb1336e1fde4290a47f986d809fb4b484a415a2",
+  "note": {
+    "en": "An open-world game across two continents.",
+    "ko": "두 대륙을 오가는 오픈월드 게임."
+  },
+  "added": "2027-01-01"
+}

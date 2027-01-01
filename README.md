@@ -1,0 +1,70 @@
+# Every Earth
+
+People all over the world are building their cities in 3D with AI, then losing them in a feed or deleting them. Every Earth gives each one a place on a globe, and keeps going until the whole world is built.
+
+[한국어](README.ko.md)
+
+There is not one globe but many. Each numbered Earth is a concept, and the same city can stand on all of them.
+
+| Earth | Concept | What belongs there |
+|---|---|---|
+| 001 | The real one | The city as it stands today, at true scale |
+| 002 | Miniature | Isometric, voxel, diorama |
+| 003 | Playground | A real city with a game in it |
+| 004 | Neon | The city as its future |
+| 005 | Yesterday | The city as it once was |
+| 006 | Overgrown | People gone, nature back |
+
+## Add a city
+
+Add one file, `earths/<earth>/<country>-<city>-<name>.json`, and open a pull request. Or open an issue with the *Add a city* form.
+
+```json
+{
+  "title": "Neon Zenith",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.3193,
+  "lon": 114.1694,
+  "by": { "name": "billpwchan", "url": "https://github.com/billpwchan" },
+  "play": "https://zenith.billpwchan.art/",
+  "source": "https://github.com/billpwchan/neon-zenith",
+  "license": "MIT",
+  "commit": "the full commit id to keep (optional)",
+  "note": { "en": "One line about it.", "ko": "한 줄 소개." },
+  "added": "2027-01-01"
+}
+```
+
+It needs `play` or `source`. Any tool and any engine is fine. One file per work means two people never edit the same file.
+
+## Open a new Earth
+
+Add a folder with the next free number and an `earth.json` holding its name, its rule and its seven colours. Copy an existing one to start.
+
+## How cities are kept from disappearing
+
+- **By default a work is only linked**, with its maker named. Nothing is copied.
+- **`npm run links`** asks every address weekly whether it still answers. What is missing stays on the globe, marked as gone.
+- **`npm run preserve`** keeps a copy, at the recorded commit, of works whose licence allows it. Works with no licence are never copied. Makers can opt out with `"preserve": false`, and can ask for their entry to be changed or removed.
+
+## What "finished" means
+
+The bar counts 492 major cities: national capitals, and cities of a million people or more in Natural Earth's list. A work within 45 km of one fills it. Smaller towns are welcome and get their own place on the globe.
+
+## Run it
+
+```
+npm ci
+npm test
+npm run build   # writes dist/index.html, a single page that opens by itself
+```
+
+## Thanks
+
+- [Slop New York](https://github.com/mrdoob/slop-newyork) by mrdoob, which set off much of this.
+- [Awesome Slop Cities](https://github.com/zz85/slop-cities) by zz85, where many of the first entries were found. Only names, makers, links and coordinates are used.
+- [Rebuilt Earth](https://github.com/cosmicparadox11/rebuilt-earth), a globe of realistic places, and [Slop Cities](https://github.com/huangyingting/slop-cities-globe), many cities in one engine.
+- Maps and city list: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+
+The code is MIT. Each city belongs to its maker, under its own licence.

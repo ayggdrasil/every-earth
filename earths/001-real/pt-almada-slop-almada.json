@@ -1,0 +1,20 @@
+{
+  "title": "Slop Almada",
+  "city": "Almada",
+  "country": "PT",
+  "lat": 38.679,
+  "lon": -9.1569,
+  "by": {
+    "name": "rafaelqfigueiredo",
+    "url": "https://github.com/rafaelqfigueiredo"
+  },
+  "play": "https://rafaelqfigueiredo.github.io/slop-almada/",
+  "source": "https://github.com/rafaelqfigueiredo/slop-almada",
+  "license": "MIT",
+  "commit": "3b566686eb83e4c2ae8246c37d8a762bc5340654",
+  "note": {
+    "en": "Walk and drive Almada, across the river from Lisbon.",
+    "ko": "리스본 강 건너 알마다를 걷고 달린다."
+  },
+  "added": "2027-01-01"
+}

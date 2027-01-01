@@ -1,0 +1,16 @@
+{
+  "title": "Slop Calgary",
+  "city": "Calgary",
+  "country": "CA",
+  "lat": 51.0447,
+  "lon": -114.0719,
+  "by": {
+    "name": "edwinzhng",
+    "url": "https://x.com/edwinzhng"
+  },
+  "play": "https://slop-calgary.edwinzhang.com",
+  "source": "https://github.com/edwinzhng/slop-calgary",
+  "license": "MIT",
+  "commit": "4831e7f026f50a91b341e924b86c81c604e20c42",
+  "added": "2027-01-01"
+}

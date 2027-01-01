@@ -1,0 +1,20 @@
+{
+  "title": "Dokuz Can",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.0256,
+  "lon": 28.9744,
+  "by": {
+    "name": "eraydmry",
+    "url": "https://github.com/eraydmry"
+  },
+  "play": "https://eraydmry.github.io/Dokuz-Can-Istanbul/",
+  "source": "https://github.com/eraydmry/Dokuz-Can-Istanbul",
+  "license": null,
+  "commit": "661fc442339a41db7b3ce5aafff8741afdfbdafc",
+  "note": {
+    "en": "Istanbul through the eyes of a stray cat.",
+    "ko": "길고양이의 눈으로 보는 이스탄불."
+  },
+  "added": "2027-01-01"
+}

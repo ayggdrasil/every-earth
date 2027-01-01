@@ -1,0 +1,12 @@
+{
+  "title": "Sweep SF",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7749,
+  "lon": -122.4194,
+  "by": {
+    "name": "unknown"
+  },
+  "play": "https://sweepsf.nicolas.dev/",
+  "added": "2027-01-01"
+}

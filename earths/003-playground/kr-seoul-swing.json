@@ -1,0 +1,20 @@
+{
+  "title": "Seoul Swing",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.4979,
+  "lon": 127.0276,
+  "by": {
+    "name": "izamaoi999-source",
+    "url": "https://github.com/izamaoi999-source"
+  },
+  "play": "https://izamaoi999-source.github.io/seoul-swing/",
+  "source": "https://github.com/izamaoi999-source/seoul-swing",
+  "license": null,
+  "commit": "e11b00a9e50a79d13ff58101be5fd5d541a184e4",
+  "note": {
+    "en": "Swing between the towers of Seoul.",
+    "ko": "서울의 빌딩 사이를 줄 타고 날아다닌다."
+  },
+  "added": "2027-01-01"
+}

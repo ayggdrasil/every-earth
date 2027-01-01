@@ -1,0 +1,20 @@
+{
+  "title": "North Point to Central",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.291,
+  "lon": 114.2,
+  "by": {
+    "name": "az9713",
+    "url": "https://github.com/az9713"
+  },
+  "play": "https://az9713.github.io/gpt-6.3-astra-persistent-mode-demo/",
+  "source": "https://github.com/az9713/gpt-6.3-astra-persistent-mode-demo",
+  "license": null,
+  "commit": "7f828869aa6903f21b231ee7402aeb83efac7d61",
+  "note": {
+    "en": "A 5.2 km walk along Hong Kong Island, built by an AI in 179 minutes.",
+    "ko": "홍콩섬 5.2km 산책로. AI가 179분 만에 지었다."
+  },
+  "added": "2027-01-01"
+}

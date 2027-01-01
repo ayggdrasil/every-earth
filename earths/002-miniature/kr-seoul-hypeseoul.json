@@ -1,0 +1,13 @@
+{
+  "title": "HypeSeoul",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.5665,
+  "lon": 126.978,
+  "by": {
+    "name": "bitjaru",
+    "url": "https://github.com/bitjaru"
+  },
+  "play": "https://hypeseoul.xyz/",
+  "added": "2027-01-01"
+}

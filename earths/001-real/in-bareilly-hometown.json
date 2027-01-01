@@ -1,0 +1,20 @@
+{
+  "title": "My hometown Bareilly",
+  "city": "Bareilly",
+  "country": "IN",
+  "lat": 28.367,
+  "lon": 79.4304,
+  "by": {
+    "name": "PrahladWebDev",
+    "url": "https://github.com/PrahladWebDev"
+  },
+  "play": "https://bareilly.prahladsingh.in/",
+  "source": "https://github.com/PrahladWebDev/my-hometown-bareilly",
+  "license": null,
+  "commit": "f0930b35f9e04773015989cd9547477a72fb261d",
+  "note": {
+    "en": "One maker's hometown, by foot, bus and train.",
+    "ko": "만든 사람의 고향을 걷고, 버스와 기차로 돈다."
+  },
+  "added": "2027-01-01"
+}

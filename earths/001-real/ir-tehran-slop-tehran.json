@@ -1,0 +1,16 @@
+{
+  "title": "Slop Tehran",
+  "city": "Tehran",
+  "country": "IR",
+  "lat": 35.6997,
+  "lon": 51.338,
+  "by": {
+    "name": "AmirRangerYr",
+    "url": "https://github.com/AmirRangerYr"
+  },
+  "play": "https://sloptehran.amirrangeryr.workers.dev/",
+  "source": "https://github.com/AmirRangerYr/slop-tehran",
+  "license": "MIT",
+  "commit": "d360064a57762bb564a142d8a4783837c904e854",
+  "added": "2027-01-01"
+}

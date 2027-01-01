@@ -1,0 +1,16 @@
+{
+  "title": "Slop Kahramanmaraş",
+  "city": "Kahramanmaraş",
+  "country": "TR",
+  "lat": 37.5753,
+  "lon": 36.9228,
+  "by": {
+    "name": "mhmmd5225",
+    "url": "https://github.com/mhmmd5225"
+  },
+  "play": "https://mhmmd5225.github.io/SLOPMARAS/",
+  "source": "https://github.com/mhmmd5225/SLOPMARAS",
+  "license": "MIT",
+  "commit": "fa2ed05259f8f0f14ab7c95858156a8d6cd0a88f",
+  "added": "2027-01-01"
+}

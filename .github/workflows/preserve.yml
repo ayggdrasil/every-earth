@@ -1,0 +1,13 @@
+name: Keep copies
+on: { workflow_dispatch: { inputs: { ids: { description: Works to keep (empty for all openly licensed ones), required: false } } } }
+permissions: { contents: write }
+jobs:
+  preserve:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/preserve.mjs $IDS
+        env: { GH_TOKEN: '${{ github.token }}', IDS: '${{ inputs.ids }}' }

@@ -1,0 +1,20 @@
+{
+  "title": "Lahore 3D",
+  "city": "Lahore",
+  "country": "PK",
+  "lat": 31.5497,
+  "lon": 74.3436,
+  "by": {
+    "name": "rayanjalil",
+    "url": "https://github.com/rayanjalil"
+  },
+  "play": "https://lahore3d.vercel.app",
+  "source": "https://github.com/rayanjalil/Lahore3D",
+  "license": null,
+  "commit": "1c7ad77b912d261a9f9320adf737b575c0616705",
+  "note": {
+    "en": "Walk, drive and trade in the real streets of Lahore.",
+    "ko": "라호르의 실제 거리를 걷고 달리고 장사한다."
+  },
+  "added": "2027-01-01"
+}

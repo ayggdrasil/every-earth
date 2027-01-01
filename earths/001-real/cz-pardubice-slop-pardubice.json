@@ -1,0 +1,16 @@
+{
+  "title": "Slop Pardubice",
+  "city": "Pardubice",
+  "country": "CZ",
+  "lat": 50.0379,
+  "lon": 15.779,
+  "by": {
+    "name": "selakavon",
+    "url": "https://github.com/selakavon"
+  },
+  "play": "https://selakavon.github.io/slop-pardubice/",
+  "source": "https://github.com/selakavon/slop-pardubice",
+  "license": "MIT",
+  "commit": "cad6ad1256223de20f21d6a80c88e4fd81fdc6c9",
+  "added": "2027-01-01"
+}

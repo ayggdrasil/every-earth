@@ -1,0 +1,16 @@
+{
+  "title": "Little Mississauga",
+  "city": "Mississauga",
+  "country": "CA",
+  "lat": 43.589,
+  "lon": -79.6441,
+  "by": {
+    "name": "moeealii",
+    "url": "https://github.com/moeealii"
+  },
+  "play": "https://sauga.mohameda.li",
+  "source": "https://github.com/moeealii/little-mississauga",
+  "license": null,
+  "commit": "da75f1fc869eef3e6a3f83142057b5c005b73afd",
+  "added": "2027-01-01"
+}

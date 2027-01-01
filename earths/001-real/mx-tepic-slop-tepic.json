@@ -1,0 +1,15 @@
+{
+  "title": "Slop Tepic",
+  "city": "Tepic",
+  "country": "MX",
+  "lat": 21.5042,
+  "lon": -104.8946,
+  "by": {
+    "name": "the-self",
+    "url": "https://github.com/the-self"
+  },
+  "source": "https://github.com/the-self/slop-tepic",
+  "license": "MIT",
+  "commit": "190b505bcbe0ebd3c95b01a34550b8b9c269db32",
+  "added": "2027-01-01"
+}

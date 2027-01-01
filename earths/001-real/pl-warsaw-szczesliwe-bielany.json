@@ -1,0 +1,16 @@
+{
+  "title": "Szczęśliwe Bielany",
+  "city": "Warsaw",
+  "country": "PL",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "by": {
+    "name": "keymaker2005",
+    "url": "https://github.com/keymaker2005"
+  },
+  "play": "https://raw.githack.com/keymaker2005/szczesliwe-bielany/main/index.html",
+  "source": "https://github.com/keymaker2005/szczesliwe-bielany",
+  "license": "MIT",
+  "commit": "a4cb43409688c8472135125685f7af10b5fddf6e",
+  "added": "2027-01-01"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Mini Ho Chi Minh 3D",
+  "city": "Ho Chi Minh City",
+  "country": "VN",
+  "lat": 10.7769,
+  "lon": 106.7009,
+  "by": {
+    "name": "datnpq",
+    "url": "https://github.com/datnpq"
+  },
+  "play": "https://datnpq.github.io/mini-hochiminh-3d/",
+  "source": "https://github.com/datnpq/mini-hochiminh-3d",
+  "license": "MIT",
+  "commit": "e5f6ef3c6c2a0ab318216d9f620ee91d0f0b2dba",
+  "note": {
+    "en": "The city's transit network as a live 3D map.",
+    "ko": "호찌민시 대중교통망을 실시간 3D 지도로."
+  },
+  "added": "2027-01-01"
+}

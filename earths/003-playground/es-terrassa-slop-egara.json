@@ -1,0 +1,16 @@
+{
+  "title": "Slop Terrassa",
+  "city": "Terrassa",
+  "country": "ES",
+  "lat": 41.5632,
+  "lon": 2.0089,
+  "by": {
+    "name": "oegea",
+    "url": "https://github.com/oegea"
+  },
+  "play": "https://raw.githack.com/oegea/slop-egara/main/index.html",
+  "source": "https://github.com/oegea/slop-egara",
+  "license": "MIT",
+  "commit": "679b50ff19a30c418d5ef6f1079632d0ef624832",
+  "added": "2027-01-01"
+}

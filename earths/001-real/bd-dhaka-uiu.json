@@ -1,0 +1,20 @@
+{
+  "title": "UIU and United City",
+  "city": "Dhaka",
+  "country": "BD",
+  "lat": 23.7979,
+  "lon": 90.4497,
+  "by": {
+    "name": "mdanikhasan-me",
+    "url": "https://github.com/mdanikhasan-me"
+  },
+  "play": "https://mdanikhasan.com/uiu-3d/",
+  "source": "https://github.com/mdanikhasan-me/UIU-3D",
+  "license": null,
+  "commit": "22a637edaec4bda1a3121304da9c1831f41208d7",
+  "note": {
+    "en": "A university campus and its traffic, on foot, by car or in the air.",
+    "ko": "대학 캠퍼스와 그 주변 교통을 걷고, 몰고, 난다."
+  },
+  "added": "2027-01-01"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Slop Zirndorf",
+  "city": "Zirndorf",
+  "country": "DE",
+  "lat": 49.4415,
+  "lon": 10.9576,
+  "by": {
+    "name": "Danny02",
+    "url": "https://github.com/Danny02"
+  },
+  "play": "https://zirndorf.nullzwo.dev/",
+  "added": "2027-01-01"
+}

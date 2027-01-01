@@ -1,0 +1,13 @@
+{
+  "title": "Petit Paris",
+  "city": "Paris",
+  "country": "FR",
+  "lat": 48.8566,
+  "lon": 2.3522,
+  "by": {
+    "name": "pierbapt",
+    "url": "https://x.com/pierbapt"
+  },
+  "play": "https://petitparis.app/",
+  "added": "2027-01-01"
+}

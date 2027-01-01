@@ -1,0 +1,16 @@
+{
+  "title": "Night Patrol",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.2988,
+  "lon": 114.1722,
+  "by": {
+    "name": "linxichen",
+    "url": "https://github.com/linxichen"
+  },
+  "play": "https://hkpolice.9chives.com/",
+  "source": "https://github.com/linxichen/sdu-night-patrol",
+  "license": null,
+  "commit": "c5b28da63e86dee634e307f328340d35e6268fd2",
+  "added": "2027-01-01"
+}

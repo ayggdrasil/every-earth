@@ -1,0 +1,13 @@
+{
+  "title": "Tokyo Shibuya",
+  "city": "Tokyo",
+  "country": "JP",
+  "lat": 35.6595,
+  "lon": 139.7005,
+  "by": {
+    "name": "sara_kumodeck",
+    "url": "https://x.com/sara_kumodeck"
+  },
+  "play": "https://shibuya.kumodeck.app/",
+  "added": "2027-01-01"
+}

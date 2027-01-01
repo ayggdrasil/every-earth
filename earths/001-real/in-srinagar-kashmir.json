@@ -1,0 +1,20 @@
+{
+  "title": "Srinagar on foot",
+  "city": "Srinagar",
+  "country": "IN",
+  "lat": 34.0837,
+  "lon": 74.7973,
+  "by": {
+    "name": "hellofaizan",
+    "url": "https://github.com/hellofaizan"
+  },
+  "play": "https://kashmir-eta-navy.vercel.app",
+  "source": "https://github.com/hellofaizan/kashmir",
+  "license": null,
+  "commit": "731c00084c446f08265dac23ad49feffcb019619",
+  "note": {
+    "en": "A walkable Srinagar.",
+    "ko": "걸어 다니는 스리나가르."
+  },
+  "added": "2027-01-01"
+}

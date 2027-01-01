@@ -1,0 +1,20 @@
+{
+  "title": "Chennai Metro 3D",
+  "city": "Chennai",
+  "country": "IN",
+  "lat": 13.0827,
+  "lon": 80.2707,
+  "by": {
+    "name": "madesh-ops",
+    "url": "https://github.com/madesh-ops"
+  },
+  "play": "https://madesh-ops.github.io/chennai-metro-3d/",
+  "source": "https://github.com/madesh-ops/chennai-metro-3d",
+  "license": "MIT",
+  "commit": "6381503880e6582800a1adbda103724ae0d40721",
+  "note": {
+    "en": "Ride all five metro lines through the real city.",
+    "ko": "실제 도시를 지나는 지하철 다섯 노선을 모두 탄다."
+  },
+  "added": "2027-01-01"
+}

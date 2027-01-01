@@ -1,0 +1,16 @@
+{
+  "title": "Slop Uruapan",
+  "city": "Uruapan",
+  "country": "MX",
+  "lat": 19.4167,
+  "lon": -102.0633,
+  "by": {
+    "name": "riantorres1975",
+    "url": "https://github.com/riantorres1975"
+  },
+  "play": "https://riantorres1975.github.io/slop-uruapan/",
+  "source": "https://github.com/riantorres1975/slop-uruapan",
+  "license": "MIT",
+  "commit": "ce59eecd9b546e32fd9153e87c3f12bd6dc4f716",
+  "added": "2027-01-01"
+}

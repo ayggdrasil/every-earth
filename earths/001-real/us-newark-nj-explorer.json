@@ -1,0 +1,20 @@
+{
+  "title": "NJ Explorer",
+  "city": "Newark",
+  "country": "US",
+  "lat": 40.7357,
+  "lon": -74.1724,
+  "by": {
+    "name": "jamditis",
+    "url": "https://github.com/jamditis"
+  },
+  "play": "https://jamditis.github.io/nj-explorer/",
+  "source": "https://github.com/jamditis/nj-explorer",
+  "license": "MIT",
+  "commit": "4d2174a2068943372b883c3cec62a8cce54b00e5",
+  "note": {
+    "en": "New Jersey towns from free public data, starting with Newark.",
+    "ko": "공공 데이터로 짓는 뉴저지. 뉴어크부터 시작했다."
+  },
+  "added": "2027-01-01"
+}

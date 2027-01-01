@@ -1,0 +1,20 @@
+{
+  "title": "Gugong tour",
+  "city": "Beijing",
+  "country": "CN",
+  "lat": 39.918,
+  "lon": 116.397,
+  "by": {
+    "name": "watsonbkeel",
+    "url": "https://github.com/watsonbkeel"
+  },
+  "play": "https://tour.bkeel.com/gugong/",
+  "source": "https://github.com/watsonbkeel/forbidden-city-3d",
+  "license": "MIT",
+  "commit": "eb8aa2697f4ab1de385e939845c4ba8fff6e036d",
+  "note": {
+    "en": "A first-person walk through the palaces of the Forbidden City.",
+    "ko": "자금성의 궁전들을 1인칭으로 걷는다."
+  },
+  "added": "2027-01-01"
+}

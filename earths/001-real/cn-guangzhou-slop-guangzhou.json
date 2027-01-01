@@ -1,0 +1,16 @@
+{
+  "title": "Slop Guangzhou",
+  "city": "Guangzhou",
+  "country": "CN",
+  "lat": 23.1196,
+  "lon": 113.321,
+  "by": {
+    "name": "dearfaint",
+    "url": "https://github.com/dearfaint"
+  },
+  "play": "https://blessxu.cn/project/zhujiang-city/",
+  "source": "https://github.com/dearfaint/slop-guangzhou",
+  "license": "MIT",
+  "commit": "a840c6b23917c20fc9592eddfdcb10ff8216b21d",
+  "added": "2027-01-01"
+}

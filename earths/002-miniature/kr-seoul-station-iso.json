@@ -1,0 +1,20 @@
+{
+  "title": "Seoul Station block model",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.5547,
+  "lon": 126.9707,
+  "by": {
+    "name": "lism0109",
+    "url": "https://github.com/lism0109"
+  },
+  "play": "https://seoul-station-iso.vercel.app",
+  "source": "https://github.com/lism0109/seoul-station-iso",
+  "license": null,
+  "commit": "592037d5dfc280da2bca6a7e9b5e8658640348d1",
+  "note": {
+    "en": "The streets around Seoul Station as an isometric block model.",
+    "ko": "서울역 일대를 담은 아이소메트릭 모형."
+  },
+  "added": "2027-01-01"
+}

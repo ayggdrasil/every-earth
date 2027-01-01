@@ -1,0 +1,16 @@
+{
+  "title": "Vancouver in code",
+  "city": "Vancouver",
+  "country": "CA",
+  "lat": 49.2827,
+  "lon": -123.1207,
+  "by": {
+    "name": "backmeupplz",
+    "url": "https://github.com/backmeupplz"
+  },
+  "play": "https://vancouver.borodutch.com",
+  "source": "https://github.com/backmeupplz/vancouver",
+  "license": null,
+  "commit": "65c14d28b51a1b15ca29834b29ad2f28d55a10f3",
+  "added": "2027-01-01"
+}

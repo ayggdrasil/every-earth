@@ -1,0 +1,16 @@
+{
+  "title": "Kaduna Need for Speed",
+  "city": "Kaduna",
+  "country": "NG",
+  "lat": 10.5105,
+  "lon": 7.4165,
+  "by": {
+    "name": "Akay-mighty",
+    "url": "https://github.com/Akay-mighty"
+  },
+  "play": "https://kaduna-need-for-speed.vercel.app",
+  "source": "https://github.com/Akay-mighty/Kaduna-need-for-speed-",
+  "license": null,
+  "commit": "c6f11358190c54f3b014d13c7f333bac50e22d7b",
+  "added": "2027-01-01"
+}

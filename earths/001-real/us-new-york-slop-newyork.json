@@ -1,0 +1,16 @@
+{
+  "title": "Slop New York",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.758,
+  "lon": -73.9855,
+  "by": {
+    "name": "mrdoob",
+    "url": "https://x.com/mrdoob"
+  },
+  "play": "https://mrdoob.github.io/slop-newyork/",
+  "source": "https://github.com/mrdoob/slop-newyork",
+  "license": "MIT",
+  "commit": "2199b23971b2974f67a167b10f1bff831b4b9455",
+  "added": "2027-01-01"
+}

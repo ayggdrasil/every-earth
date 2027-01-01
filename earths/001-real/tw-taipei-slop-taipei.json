@@ -1,0 +1,16 @@
+{
+  "title": "Slop Taipei",
+  "city": "Taipei",
+  "country": "TW",
+  "lat": 25.0375,
+  "lon": 121.5637,
+  "by": {
+    "name": "shwang1979",
+    "url": "https://github.com/shwang1979"
+  },
+  "play": "https://shwang1979.github.io/slop-taipei/",
+  "source": "https://github.com/shwang1979/slop-taipei",
+  "license": "MIT",
+  "commit": "1d70708fc92a088b779c8c0e22677adb64966a1b",
+  "added": "2027-01-01"
+}
