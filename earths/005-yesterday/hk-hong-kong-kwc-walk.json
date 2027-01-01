@@ -1,0 +1,24 @@
+{
+  "title": "Kowloon Walled City, about 1989",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.332,
+  "lon": 114.1903,
+  "by": {
+    "name": "clearmediaukltd",
+    "url": "https://github.com/clearmediaukltd"
+  },
+  "play": "https://clearmediaukltd.github.io/kowloon-walled-city/",
+  "source": "https://github.com/clearmediaukltd/kowloon-walled-city",
+  "license": null,
+  "commit": "510a781dccab1a51238878814d43df4548b0af65",
+  "note": {
+    "en": "Rebuilt from published plans and photographs, with its sources listed.",
+    "ko": "출판된 도면과 사진으로 복원했고 근거를 함께 밝혔다."
+  },
+  "years": [
+    1989,
+    1989
+  ],
+  "added": "2027-01-01"
+}

@@ -1,6 +1,6 @@
 name: Is every city still there
 on: { schedule: [{ cron: '20 3 * * 1' }], workflow_dispatch: {} }
-permissions: { contents: write }
+permissions: { contents: write, actions: write }
 jobs:
   links:
     runs-on: ubuntu-latest
@@ -9,8 +9,12 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: npm run links
+      - run: npm run stars
+        env: { GH_TOKEN: '${{ github.token }}' }
       - run: |
-          git diff --quiet data/status.json && exit 0
+          git diff --quiet data && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -am 'Update which cities still answer' && git push
+          git commit -am 'Update stars and which cities still answer' && git push
+          gh workflow run check.yml # a push by this job starts nothing by itself
+        env: { GH_TOKEN: '${{ github.token }}' }

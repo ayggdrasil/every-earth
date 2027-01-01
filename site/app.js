@@ -1,6 +1,8 @@
 import * as T from 'three';
 import { geoEquirectangular, geoPath } from 'd3-geo';
 import { feature, mesh } from 'topojson-client';
+import { ages, inAge, span, ageSpan } from './ages.js';
+import { ranked, top } from './rank.js';
 
 const $ = id => document.getElementById(id);
 const { earths, places, repo, atlas } = JSON.parse($('data').textContent);
@@ -11,11 +13,12 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* words */
 const josa = s => { const c = s.charCodeAt(s.length - 1) - 0xac00; return c >= 0 && c < 11172 ? c % 28 ? '이' : '가' : '이(가)'; };
 const W = {
-  en: { lang: '한국어', of: (n, c) => `of ${n} major cities built`, lands: (l, w) => `${w} works in ${l} countries and territories`, q: 'Find a city', built: n => `Built (${n})`, empty: n => `Still empty (${n})`, works: n => n > 1 ? `${n} works` : '', back: 'All cities', by: 'By', open: 'Open city', src: 'Source', lic: l => l ? `${l} licence` : 'No licence stated, so link only', gone: 'The source repository has disappeared.', down: 'The site did not answer at the last check.', none: (c, e) => `Nobody has put ${c} on Earth-${e} yet.`, claim: 'Add this city', add: 'Add another version', also: 'The same city on other Earths', nothing: 'No city matches.' },
-  ko: { lang: 'English', of: n => `/ 주요 도시 ${n}곳`, lands: (l, w) => `${l}개 나라와 지역, 작품 ${w}개`, q: '도시 찾기', built: n => `지어진 도시 (${n})`, empty: n => `비어 있는 도시 (${n})`, works: n => n > 1 ? `작품 ${n}개` : '', back: '도시 목록', by: '만든 이', open: '도시 들어가기', src: '소스 코드', lic: l => l ? `${l} 라이선스` : '라이선스 표기가 없어 링크만 둡니다', gone: '소스 저장소가 사라졌습니다.', down: '지난 점검 때 사이트가 응답하지 않았습니다.', none: (c, e) => `Earth-${e}에는 아직 ${c}${josa(c)} 없습니다.`, claim: '이 도시 등록하기', add: '다른 버전 등록하기', also: '다른 지구의 같은 도시', nothing: '맞는 도시가 없습니다.' }
+  en: { lang: '한국어', pc: 'of the major cities', pcn: (a, b) => `${a} of ${b} built`, pp: 'of their people', ppn: (a, b) => `${a} of ${b} million`, next: (c, n) => `Next challenge: ${c}, ${n} million people`, all: 'All of history', era: 'Choose a time', ranks: n => `No. ${n}`, star: n => `★ ${n}`, nostar: 'No star count', shows: y => `Shows ${y}`, first: 'Long ago', last: 'Today', q: 'Find a city', built: n => `Built (${n})`, empty: n => `Still empty (${n})`, works: n => n > 1 ? `${n} works` : '', back: 'All cities', by: 'By', open: 'Open city', src: 'Source', lic: l => l ? `${l} licence` : 'No licence stated, so link only', gone: 'The source repository has disappeared.', down: 'The site did not answer at the last check.', none: (c, e) => `Nobody has put ${c} on Earth-${e} yet.`, claim: 'Add this city', add: 'Add another version', also: 'The same city on other Earths', nothing: 'No city matches.' },
+  ko: { lang: 'English', pc: '주요 도시', pcn: (a, b) => `${b}곳 중 ${a}곳`, pp: '그 도시의 인구', ppn: (a, b) => `${(b / 100).toFixed(1)}억 명 중 ${(a / 100).toFixed(1)}억 명`, next: (c, n) => `다음 도전: ${c}, 인구 ${people(n)}`, all: '전체 시대', era: '시대 고르기', ranks: n => `${n}위`, star: n => `★ ${n}`, nostar: '별 집계 없음', shows: y => `${y}의 모습`, first: '먼 옛날', last: '현대', q: '도시 찾기', built: n => `지어진 도시 (${n})`, empty: n => `비어 있는 도시 (${n})`, works: n => n > 1 ? `작품 ${n}개` : '', back: '도시 목록', by: '만든 이', open: '도시 들어가기', src: '소스 코드', lic: l => l ? `${l} 라이선스` : '라이선스 표기가 없어 링크만 둡니다', gone: '소스 저장소가 사라졌습니다.', down: '지난 점검 때 사이트가 응답하지 않았습니다.', none: (c, e) => `Earth-${e}에는 아직 ${c}${josa(c)} 없습니다.`, claim: '이 도시 등록하기', add: '다른 버전 등록하기', also: '다른 지구의 같은 도시', nothing: '맞는 도시가 없습니다.' }
 };
 let lang = (navigator.language || 'en').startsWith('ko') ? 'ko' : 'en';
 try { lang = localStorage.getItem('lang') || lang; } catch {}
+const people = m => m >= 100 ? `${Math.floor(m / 100)}억${Math.round(m % 100) ? ` ${Math.round(m % 100) * 100}만` : ''} 명` : `${Math.round(m * 100).toLocaleString()}만 명`;
 const t = () => W[lang], say = o => o?.[lang] || o?.en || '';
 const nameOf = p => p[lang] || p.en;
 const land = c => { try { return new Intl.DisplayNames([lang], { type: 'region' }).of(c); } catch { return c; } };
@@ -23,8 +26,8 @@ const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.crea
 
 /* state */
 let cur = Math.max(0, earths.findIndex(e => '#earth-' + e.number === location.hash));
-let picked = null, tab = 'built';
-const on = (p, e = earths[cur]) => p.works.filter(w => w.earth === e.number);
+let picked = null, tab = 'built', era = 0; // era 0 is all of history, then one per slice
+const on = (p, e = earths[cur], a = era) => p.works.filter(w => w.earth === e.number && (!e.timeline || !a || inAge(w, ages[a - 1])));
 
 /* globes */
 const canvas = $('globe');
@@ -42,22 +45,27 @@ function paint(earth) {
   const c = document.createElement('canvas'), w = c.width = Math.min(4096, gl.capabilities.maxTextureSize); c.height = w / 2;
   const x = c.getContext('2d'), L = earth.look;
   const path = geoPath(geoEquirectangular().translate([w / 2, w / 4]).scale(w / 2 / Math.PI).precision(.2), x);
-  const lit = new Set(places.filter(p => p.land && on(p, earth).length).map(p => p.land));
+  // Today's borders mean nothing in the past, so a timeline Earth is drawn as bare land.
+  const lit = new Set(earth.timeline ? [] : places.filter(p => p.land && on(p, earth).length).map(p => p.land));
   x.fillStyle = L.ocean; x.fillRect(0, 0, w, w / 2);
-  for (const f of lands) { x.beginPath(); path(f); x.fillStyle = f.id && lit.has(f.id) ? L.built : L.land; x.fill(); }
-  x.beginPath(); path(borders); x.strokeStyle = L.ocean; x.globalAlpha = .45; x.lineWidth = w / 2600; x.stroke();
+  for (const f of lands) { x.beginPath(); path(f); x.fillStyle = f.id && lit.has(f.id) ? L.built : L.land; x.fill(); if (earth.timeline) { x.strokeStyle = L.land; x.lineWidth = w / 2600; x.stroke(); } }
+  if (!earth.timeline) { x.beginPath(); path(borders); x.strokeStyle = L.ocean; x.globalAlpha = .45; x.lineWidth = w / 2600; x.stroke(); }
   const tex = new T.CanvasTexture(c); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8; return tex;
 }
 // Every built city is a clump of towers, every missing one a flat dot.
 const plan = [[0, 0, 1], [1.15, .2, .62], [-1.1, .35, .74], [.25, 1.15, .5], [-.3, -1.15, .6], [1.2, -1, .36], [-1.25, -.85, .42], [1, 1.3, .3], [-1, 1.4, .34]];
+function fill(g) {
+  g.built = places.filter(p => on(p, g.earth).length); g.empty = places.filter(p => p.major && !on(p, g.earth).length);
+  g.towers.count = g.built.length * plan.length; g.dots.count = g.empty.length; g.size = 0;
+}
 const globes = earths.map(earth => {
   const tilt = new T.Group(), spin = new T.Group(); tilt.add(spin); scene.add(tilt);
-  const built = places.filter(p => on(p, earth).length), empty = places.filter(p => p.major && !on(p, earth).length);
+  const most = places.filter(p => on(p, earth, 0).length).length;
   const body = new T.Mesh(ball, new T.MeshStandardMaterial({ roughness: .85, map: paint(earth) })); spin.add(body);
-  const towers = new T.InstancedMesh(box, new T.MeshStandardMaterial({ color: earth.look.tower, roughness: .6 }), built.length * plan.length); towers.frustumCulled = false;
-  const dots = new T.InstancedMesh(dot, new T.MeshBasicMaterial({ color: earth.look.empty, transparent: true, opacity: .55 }), Math.max(1, empty.length)); dots.frustumCulled = false; dots.count = empty.length;
+  const towers = new T.InstancedMesh(box, new T.MeshStandardMaterial({ color: earth.look.tower, roughness: .6 }), most * plan.length); towers.frustumCulled = false;
+  const dots = new T.InstancedMesh(dot, new T.MeshBasicMaterial({ color: earth.look.empty, transparent: true, opacity: .55 }), places.length); dots.frustumCulled = false;
   spin.add(towers, dots);
-  return { earth, tilt, spin, towers, dots, built, empty, size: 0, at: null };
+  const g = { earth, tilt, spin, towers, dots, at: null }; fill(g); return g;
 });
 const o = new T.Object3D();
 function grow(g, size) { // towers shrink as you come closer, so dense regions open up
@@ -105,12 +113,12 @@ let hover = null;
 function label() {
   const g = globes[cur], used = []; let n = 0;
   const settled = g.at.length() < .2;
-  const left = X0, top = canvas.offsetTop, bottom = top + H0;
-  const order = [picked, hover, ...g.built.slice().sort((a, b) => on(b).length - on(a).length || b.pop - a.pop)];
+  const left = X0, roof = canvas.offsetTop, bottom = roof + H0;
+  const order = [picked, hover, ...g.built.slice().sort((a, b) => top(on(b)) - top(on(a)) || b.pop - a.pop)];
   const seen = new Set;
   for (const p of settled ? order : []) {
     if (!p || seen.has(p) || n >= (wide ? 14 : 6)) continue; seen.add(p);
-    const s = project(p); if (!s || s.x < left || s.y > bottom || s.y < top + 30 || s.x > X0 + W0 - 50) continue;
+    const s = project(p); if (!s || s.x < left || s.y > bottom || s.y < roof + 30 || s.x > X0 + W0 - 50) continue;
     const text = nameOf(p), w = text.length * (lang === 'ko' ? 13 : 8) + 22, b = { x: s.x + 10, y: s.y - 30, w, h: 26 };
     if (p !== picked && used.some(u => b.x < u.x + u.w && u.x < b.x + b.w && b.y < u.y + u.h && u.y < b.y + b.h)) continue;
     used.push(b); const e = pool[n++]; e.hidden = false; if (e.textContent !== text) e.textContent = text;
@@ -146,14 +154,16 @@ function pick(p, fly = true) {
   draw();
 }
 function go(i) { if (i === cur) return; cur = i; hover = null; if (!picked) aim.zoom = 1; history.replaceState(null, '', '#earth-' + earths[i].number); draw(); }
-const issue = p => `https://github.com/${repo}/issues/new?` + new URLSearchParams({ template: 'add-city.yml', title: `[Earth-${earths[cur].number}] ${p.en}`, earth: `Earth-${earths[cur].number}`, city: p.en, country: p.country, coords: `${p.lat}, ${p.lon}` });
+const issue = p => `https://github.com/${repo}/issues/new?` + new URLSearchParams({ template: 'add-city.yml', title: `[Earth-${earths[cur].number}] ${p.en}`, earth: `Earth-${earths[cur].number}`, city: p.en, country: p.country, coords: `${p.lat}, ${p.lon}`, ...(earths[cur].timeline && era ? { years: ageSpan(ages[era - 1], 'en') } : {}) });
 const link = (href, text, cls = '') => el('a', { href, textContent: text, className: cls, target: '_blank', rel: 'noopener' });
 function card() {
-  const p = picked, e = earths[cur], c = $('card'), w = on(p), others = earths.filter(x => x !== e && on(p, x).length);
+  const p = picked, e = earths[cur], c = $('card'), w = on(p), others = earths.filter(x => x !== e && on(p, x, 0).length);
   const back = el('button', { className: 'back', textContent: t().back, type: 'button' }); back.onclick = () => pick(null);
   c.replaceChildren(back, el('h3', { textContent: nameOf(p) }), el('p', { textContent: land(p.country) }));
-  for (const x of w) {
-    const s = x.status || {}, d = el('div', { className: 'work' }, el('h4', { textContent: x.title }), el('p', {}, `${t().by} `, x.by.url ? link(x.by.url, x.by.name) : x.by.name));
+  const order = ranked(w), many = order.length > 1;
+  for (const { w: x, place } of order) {
+    const s = x.status || {}, d = el('div', { className: 'work' }, el('p', { className: 'rank' }, ...(many && place ? [el('b', { textContent: t().ranks(place) })] : []), el('span', { textContent: x.stars === undefined ? t().nostar : t().star(x.stars.toLocaleString()) })), el('h4', { textContent: x.title }), el('p', {}, `${t().by} `, x.by.url ? link(x.by.url, x.by.name) : x.by.name));
+    if (x.years) d.append(el('p', { textContent: t().shows(span(x.years, lang)) }));
     if (x.note) d.append(el('p', { textContent: say(x.note) }));
     if (x.source) d.append(el('p', { textContent: t().lic(x.license) }));
     if (s.source === 'gone') d.append(el('p', { className: 'gone', textContent: t().gone }));
@@ -171,18 +181,29 @@ function card() {
 function list() {
   const q = $('q').value.trim().toLowerCase(), g = globes[cur];
   const hit = p => !q || [p.en, p.ko, land(p.country), ...on(p).flatMap(w => [w.title, w.by.name])].some(s => s.toLowerCase().includes(q));
-  const rows = (tab === 'built' ? g.built.slice().sort((a, b) => nameOf(a).localeCompare(nameOf(b), lang)) : g.empty).filter(hit);
-  $('list').replaceChildren(...rows.map(p => { const b = el('button', { type: 'button' }, el('b', { textContent: nameOf(p) }), el('span', { textContent: [land(p.country), t().works(on(p).length)].filter(Boolean).join(', ') })); b.onclick = () => pick(p); return el('li', {}, b); }));
+  const rows = (tab === 'built' ? g.built.slice().sort((a, b) => top(on(b)) - top(on(a)) || on(b).length - on(a).length || nameOf(a).localeCompare(nameOf(b), lang)) : g.empty).filter(hit);
+  $('list').replaceChildren(...rows.map(p => { const b = el('button', { type: 'button' }, el('b', { textContent: nameOf(p) }), el('span', { textContent: [land(p.country), t().works(on(p).length), top(on(p)) > 0 ? t().star(top(on(p)).toLocaleString()) : ''].filter(Boolean).join(', ') })); b.onclick = () => pick(p); return el('li', {}, b); }));
   if (!rows.length) $('list').append(el('li', { textContent: t().nothing }));
 }
 function draw() {
   const e = earths[cur], g = globes[cur], L = e.look, r = document.documentElement;
   for (const k of ['ground', 'ink', 'built', 'tower']) r.style.setProperty('--' + k, L[k]);
-  r.lang = lang; $('lang').textContent = t().lang;
+  r.lang = lang; r.style.setProperty('color-scheme', 'light'); $('lang').textContent = t().lang;
   $('number').textContent = 'Earth-' + e.number; $('name').textContent = say(e.name); $('rule').textContent = say(e.rule);
-  const total = places.filter(p => p.major).length, done = g.built.filter(p => p.major).length;
-  $('done').textContent = done; $('of').textContent = t().of(total); $('bar').style.width = Math.max(.6, done / total * 100) + '%';
-  $('lands').textContent = t().lands(new Set(g.built.map(p => p.country)).size, g.built.reduce((n, p) => n + on(p).length, 0));
+  $('goal').hidden = !!e.timeline; $('time').hidden = !e.timeline;
+  if (e.timeline) {
+    const text = era ? ageSpan(ages[era - 1], lang) : t().all;
+    $('year').textContent = text; $('era').max = ages.length; $('era').value = era; $('era').setAttribute('aria-label', t().era); $('era').setAttribute('aria-valuetext', text);
+    const counts = ages.map(a => places.reduce((n, p) => n + p.works.filter(w => w.earth === e.number && inAge(w, a)).length, 0)), high = Math.max(...counts);
+    $('ages').replaceChildren(...[0, ...counts].map((n, k) => { const b = el('i'); b.style.height = n ? 20 + n / high * 80 + '%' : '3px'; if (k === era || !era) b.className = 'on'; return b; }));
+    $('first').textContent = t().first; $('last').textContent = t().last;
+  } else {
+    const all = places.filter(p => p.major), done = all.filter(p => on(p).length), sum = l => l.reduce((n, p) => n + p.pop, 0) / 1e6, share = (a, b) => (a / b * 100).toFixed(1) + '%', m = n => lang === 'ko' ? n : Math.round(n).toLocaleString();
+    $('pc').textContent = share(done.length, all.length); $('pc-of').textContent = t().pc; $('pc-bar').style.width = share(done.length, all.length); $('pc-n').textContent = t().pcn(done.length, all.length);
+    $('pp').textContent = share(sum(done), sum(all)); $('pp-of').textContent = t().pp; $('pp-bar').style.width = share(sum(done), sum(all)); $('pp-n').textContent = t().ppn(m(sum(done)), m(sum(all)));
+    const n = all.filter(p => !on(p).length).sort((a, b) => b.pop - a.pop)[0];
+    $('next').hidden = !n; if (n) { $('next').textContent = t().next(nameOf(n), lang === 'ko' ? n.pop / 1e6 : (n.pop / 1e6).toFixed(1)); $('next').onclick = () => pick(n); }
+  }
   $('q').placeholder = t().q; $('q').setAttribute('aria-label', t().q);
   $('t-built').textContent = t().built(g.built.length); $('t-empty').textContent = t().empty(g.empty.length);
   $('t-built').setAttribute('aria-pressed', tab === 'built'); $('t-empty').setAttribute('aria-pressed', tab === 'empty');
@@ -197,6 +218,8 @@ function draw() {
 }
 $('lang').onclick = () => { lang = lang === 'ko' ? 'en' : 'ko'; try { localStorage.setItem('lang', lang); } catch {} draw(); };
 $('q').oninput = list;
+$('repo').href = `https://github.com/${repo}`;
+$('era').oninput = () => { era = +$('era').value; const g = globes.find(g => g.earth.timeline); if (g) fill(g); if (picked && !on(picked).length) picked = null; draw(); };
 $('t-built').onclick = () => { tab = 'built'; draw(); }; $('t-empty').onclick = () => { tab = 'empty'; draw(); };
 addEventListener('hashchange', () => { const i = earths.findIndex(e => '#earth-' + e.number === location.hash); if (i >= 0) go(i); });
 addEventListener('keydown', e => { if (e.target.tagName === 'INPUT') return; if (e.key === 'ArrowRight') go((cur + 1) % earths.length); if (e.key === 'ArrowLeft') go((cur + earths.length - 1) % earths.length); if (e.key === 'Escape' && picked) pick(null); });

@@ -1,0 +1,24 @@
+{
+  "title": "1204: The Sack of Constantinople",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.031,
+  "lon": 28.945,
+  "by": {
+    "name": "ryan-foo",
+    "url": "https://github.com/ryan-foo"
+  },
+  "play": "https://ryan-foo.github.io/sack-1204/",
+  "source": "https://github.com/ryan-foo/sack-1204",
+  "license": null,
+  "commit": "b6019de408a37730ebc470e83e3e82b34460cb1c",
+  "note": {
+    "en": "The Fourth Crusade at the sea walls, as a small game.",
+    "ko": "제4차 십자군이 바닷가 성벽을 넘던 날을 다룬 작은 게임."
+  },
+  "years": [
+    1204,
+    1204
+  ],
+  "added": "2027-01-01"
+}

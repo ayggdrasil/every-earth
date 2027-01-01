@@ -1,0 +1,23 @@
+{
+  "title": "Babylon, the Ishtar Gate",
+  "city": "Babylon",
+  "country": "IQ",
+  "lat": 32.5422,
+  "lon": 44.4214,
+  "by": {
+    "name": "Borq1000",
+    "url": "https://github.com/Borq1000"
+  },
+  "source": "https://github.com/Borq1000/babylon-ishtar-gate",
+  "license": null,
+  "commit": "a1a523fc2255cb1907518792d6b3fac01c9cb2e5",
+  "note": {
+    "en": "Walk the Processional Way into the city of Nebuchadnezzar II.",
+    "ko": "행렬의 길을 따라 네부카드네자르 2세의 도시로 들어간다."
+  },
+  "years": [
+    -575,
+    -575
+  ],
+  "added": "2027-01-01"
+}

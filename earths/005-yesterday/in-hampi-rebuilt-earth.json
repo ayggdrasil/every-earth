@@ -1,0 +1,21 @@
+{
+  "title": "Hampi, today and in its prime",
+  "city": "Hampi",
+  "country": "IN",
+  "lat": 15.335,
+  "lon": 76.46,
+  "by": {
+    "name": "CosmicParadox",
+    "url": "https://github.com/cosmicparadox11"
+  },
+  "play": "https://rebuilt-earth.pages.dev/#hampi",
+  "note": {
+    "en": "Slide through the years and watch Vijayanagara rise and fall.",
+    "ko": "연도를 밀며 비자야나가라가 일어서고 무너지는 모습을 본다."
+  },
+  "years": [
+    1336,
+    2026
+  ],
+  "added": "2027-01-01"
+}

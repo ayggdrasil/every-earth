@@ -2,6 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { load, checkWork, km } from '../scripts/registry.mjs';
 import { verdict, merge } from '../scripts/links.mjs';
+import { ages, inAge, ageSpan, span } from '../site/ages.js';
+import { ranked } from '../site/rank.js';
 import { allowed } from '../scripts/preserve.mjs';
 
 const good = { title: 'Slop Seoul', city: 'Seoul', country: 'KR', lat: 37.5, lon: 127, by: { name: 'a' }, play: 'https://a.example/', added: '2027-01-01' };
@@ -21,4 +23,18 @@ test('status keeps the first date and clears on recovery', () => {
 test('copies are kept only where the licence allows it', () => {
   const w = { source: 'https://github.com/a/b', commit: 'a'.repeat(40), license: 'MIT' };
   assert.ok(allowed(w)); assert.ok(!allowed({ ...w, license: null })); assert.ok(!allowed({ ...w, preserve: false }));
+});
+test('time slices join up and never widen towards today', () => {
+  for (let i = 1; i < ages.length; i++) { assert.equal(ages[i][0], ages[i - 1][1]); const wide = ([a, b]) => b - (a === 1 ? 0 : a) - (b === 1 ? 1 : 0); assert.ok(wide(ages[i]) <= wide(ages[i - 1]), String(ages[i])); }
+});
+test('a work falls in every slice it touches', () => {
+  const hit = y => ages.filter(a => inAge({ years: y }, a)).map(a => a[0]);
+  assert.deepEqual(hit([79, 79]), [1]); assert.deepEqual(hit([-49, -49]), [-1000]); assert.deepEqual(hit([1950, 1960]), [1950, 1960]); assert.deepEqual(hit([1500, 1500]), [1500]);
+});
+test('years read well', () => {
+  assert.equal(ageSpan([-1000, 1], 'en'), '1000 to 1 BC'); assert.equal(ageSpan([-3000, -1000], 'ko'), '기원전 3000~1001년');
+  assert.equal(span([-575, -575], 'ko'), '기원전 575년'); assert.equal(span([79, 79], 'en'), 'AD 79'); assert.equal(ageSpan([1950, 1960], 'ko'), '1950~1959년');
+});
+test('ranking: most stars first, ties share a place, no count comes last', () => {
+  assert.deepEqual(ranked([{ title: 'a' }, { title: 'b', stars: 0 }, { title: 'c', stars: 9 }, { title: 'd', stars: 9 }, { title: 'e', stars: 2 }]).map(r => r.w.title + r.place), ['c1', 'd1', 'e3', 'bnull', 'anull']);
 });

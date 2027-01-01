@@ -8,7 +8,7 @@ const read = p => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const https = u => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
 const colour = /^#[0-9a-f]{6}$/;
 const LOOK = ['ground', 'ink', 'ocean', 'land', 'built', 'tower', 'empty'];
-const FIELDS = ['title', 'city', 'country', 'lat', 'lon', 'by', 'play', 'source', 'license', 'commit', 'note', 'added', 'preserve'];
+const FIELDS = ['title', 'city', 'country', 'lat', 'lon', 'by', 'play', 'source', 'license', 'commit', 'note', 'years', 'added', 'preserve'];
 
 export function checkWork(w) {
   const e = [];
@@ -26,9 +26,13 @@ export function checkWork(w) {
   if (w.preserve !== undefined && typeof w.preserve !== 'boolean') e.push('"preserve" must be true or false');
   if (w.note !== undefined && (typeof w.note !== 'object' || !w.note?.en || Object.values(w.note).some(n => typeof n !== 'string' || n.length > 200))) e.push('"note" needs an "en" line, each line up to 200 characters');
   if (!/^\d{4}-\d\d-\d\d$/.test(w.added)) e.push('"added" must be a date such as "2027-01-01"');
+  if (w.years !== undefined && !(Array.isArray(w.years) && w.years.length === 2 && w.years.every(y => Number.isInteger(y) && y !== 0 && y >= -10000 && y <= 2100) && w.years[0] <= w.years[1])) e.push('"years" must be the first and last year shown, such as [79, 79] or [-575, -575] for 575 BC');
   for (const k of Object.keys(w)) if (!FIELDS.includes(k)) e.push(`unknown field "${k}"`);
   return e;
 }
+
+// 'owner/name' of a GitHub source, or null.
+export const repoOf = w => /^https:\/\/github\.com\/([^/]+\/[^/]+?)(?:\.git)?\/?$/.exec(w.source ?? '')?.[1] ?? null;
 
 export function km(a, b, c, d) {
   const r = Math.PI / 180, s = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2;
@@ -51,6 +55,7 @@ export function load() {
       if (!/^[a-z]{2}-[a-z0-9-]+\.json$/.test(f)) { errors.push(`${at}: name the file like kr-seoul-my-city.json`); continue; }
       let w; try { w = read(at); } catch (e) { errors.push(`${at}: not valid JSON (${e.message})`); continue; }
       errors.push(...checkWork(w).map(e => `${at}: ${e}`));
+      if (earth.timeline && !w.years) errors.push(`${at}: a work on Earth-${earth.number} must name its "years"`);
       if (w.country && !f.startsWith(w.country.toLowerCase() + '-')) errors.push(`${at}: the file name must start with "${w.country.toLowerCase()}-"`);
       if (ids.has(id)) errors.push(`${at}: same file name as ${ids.get(id)}`);
       if (w.play && plays.has(w.play)) errors.push(`${at}: same play address as ${plays.get(w.play)}`);
@@ -59,5 +64,5 @@ export function load() {
     }
   }
   const major = read('data/major-cities.json').map(([en, ko, country, lat, lon, pop]) => ({ en, ko, country, lat, lon, pop }));
-  return { errors, earths, works, major, status: read('data/status.json') };
+  return { errors, earths, works, major, status: read('data/status.json'), stars: read('data/stars.json') };
 }

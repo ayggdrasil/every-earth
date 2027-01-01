@@ -1,0 +1,24 @@
+{
+  "title": "Pompeii, summer AD 79",
+  "city": "Pompeii",
+  "country": "IT",
+  "lat": 40.7497,
+  "lon": 14.4869,
+  "by": {
+    "name": "YellowViking",
+    "url": "https://github.com/YellowViking"
+  },
+  "play": "https://yellowviking.github.io/pompeii-3d/",
+  "source": "https://github.com/YellowViking/pompeii-3d",
+  "license": "MIT",
+  "commit": "1268ca4bd23aa622fbb9ee2c5391c52c23614ce3",
+  "note": {
+    "en": "The town a few weeks before the eruption, on its surveyed street plan.",
+    "ko": "화산이 터지기 몇 주 전의 폼페이. 실측 도로 위에 세웠다."
+  },
+  "years": [
+    79,
+    79
+  ],
+  "added": "2027-01-01"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Constantinople, AD 789",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.0086,
+  "lon": 28.9802,
+  "by": {
+    "name": "RaaghavC",
+    "url": "https://github.com/RaaghavC"
+  },
+  "source": "https://github.com/RaaghavC/constantinople-789",
+  "license": null,
+  "commit": "ff69f9728717b8453a54e9e919d0f7089ae104f3",
+  "note": {
+    "en": "The Byzantine capital as a true-scale city and a printable diorama.",
+    "ko": "비잔티움의 수도를 실제 크기 도시와 출력용 디오라마로."
+  },
+  "years": [
+    789,
+    789
+  ],
+  "added": "2027-01-01"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Roma, about AD 320",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.8986,
+  "lon": 12.4769,
+  "by": {
+    "name": "xjq",
+    "url": "https://github.com/xjq"
+  },
+  "source": "https://github.com/xjq/Rome",
+  "license": null,
+  "commit": "ce92ae83580f787832396aae913c0060e72fb32e",
+  "note": {
+    "en": "Fourteen sites, each restored and as a ruin.",
+    "ko": "장소 14곳을 복원한 모습과 유적으로 나란히 본다."
+  },
+  "years": [
+    320,
+    320
+  ],
+  "added": "2027-01-01"
+}

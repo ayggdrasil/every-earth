@@ -1,0 +1,24 @@
+{
+  "title": "Kowloon Walled City, 1945 to 1998",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.332,
+  "lon": 114.1903,
+  "by": {
+    "name": "brianskcheng",
+    "url": "https://github.com/brianskcheng"
+  },
+  "play": "https://brianskcheng.github.io/kowloon-walled-city/",
+  "source": "https://github.com/brianskcheng/kowloon-walled-city",
+  "license": null,
+  "commit": "b49eb03b1001d88c33f7c4a68143dc94b0cd4fe3",
+  "note": {
+    "en": "Grown year by year from squatter huts to a 14-storey block.",
+    "ko": "판잣집에서 14층 덩어리가 되기까지 해마다 자란다."
+  },
+  "years": [
+    1945,
+    1998
+  ],
+  "added": "2027-01-01"
+}

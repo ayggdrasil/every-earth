@@ -1,0 +1,24 @@
+{
+  "title": "Kowloon Walled City 1989",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.332,
+  "lon": 114.1903,
+  "by": {
+    "name": "danyiimp",
+    "url": "https://github.com/danyiimp"
+  },
+  "play": "https://danyiimp.github.io/astra-worlds-2026-kowloon-1989/",
+  "source": "https://github.com/danyiimp/astra-worlds-2026-kowloon-1989",
+  "license": "MIT",
+  "commit": "507c8e82d80a3dde0d22c9a61c5845daabec30a3",
+  "note": {
+    "en": "Rewind from the 1989 skyline to a 1950s village, or walk the lanes.",
+    "ko": "1989년에서 1950년대 마을까지 되감거나, 골목을 직접 걷는다."
+  },
+  "years": [
+    1950,
+    1994
+  ],
+  "added": "2027-01-01"
+}

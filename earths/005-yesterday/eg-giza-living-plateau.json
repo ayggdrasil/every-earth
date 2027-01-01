@@ -1,0 +1,23 @@
+{
+  "title": "Giza, a day on the plateau",
+  "city": "Giza",
+  "country": "EG",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "by": {
+    "name": "raj-prabhu",
+    "url": "https://github.com/raj-prabhu"
+  },
+  "source": "https://github.com/raj-prabhu/giza-living-plateau",
+  "license": null,
+  "commit": "4fea2634d5b6a66a2de91ed2152c0b1e3022b12f",
+  "note": {
+    "en": "The people who built Khufu's pyramid, going about their day.",
+    "ko": "쿠푸의 피라미드를 짓던 사람들의 하루. 연도는 대략이다."
+  },
+  "years": [
+    -2600,
+    -2560
+  ],
+  "added": "2027-01-01"
+}

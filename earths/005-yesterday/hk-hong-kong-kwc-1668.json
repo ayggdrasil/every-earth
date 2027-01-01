@@ -1,0 +1,23 @@
+{
+  "title": "Kowloon Walled City, 1668 to today",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.332,
+  "lon": 114.1903,
+  "by": {
+    "name": "chesnokovivan",
+    "url": "https://github.com/chesnokovivan"
+  },
+  "source": "https://github.com/chesnokovivan/kowloon-walled-city",
+  "license": null,
+  "commit": "527c93cae088708ebff2a8439e72467c4b922069",
+  "note": {
+    "en": "The Walled City from its first fort to the park.",
+    "ko": "작은 요새에서 공원이 되기까지의 구룡성채."
+  },
+  "years": [
+    1668,
+    2026
+  ],
+  "added": "2027-01-01"
+}

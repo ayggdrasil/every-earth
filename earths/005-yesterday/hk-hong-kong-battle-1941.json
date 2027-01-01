@@ -16,5 +16,9 @@
     "en": "An interactive documentary of the 1941 battle on real-scale terrain.",
     "ko": "1941년 홍콩 전투를 실제 축척의 지형 위에서 보여 주는 다큐멘터리."
   },
+  "years": [
+    1941,
+    1941
+  ],
   "added": "2027-01-01"
 }

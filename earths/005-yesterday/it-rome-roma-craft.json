@@ -16,5 +16,9 @@
     "en": "Rome in AD 79 as a voxel world with 15 residents.",
     "ko": "서기 79년 로마를 복셀로 지었다. 주민 15명이 산다."
   },
+  "years": [
+    79,
+    79
+  ],
   "added": "2027-01-01"
 }

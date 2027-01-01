@@ -12,7 +12,7 @@ p,h1,h2,h3,ul{margin:0;padding:0}
 #labels{position:fixed;inset:0;pointer-events:none;overflow:hidden}
 #labels span{position:absolute;left:0;top:0;padding:1px 7px;border-radius:4px;background:var(--ground);color:var(--ink);font-size:13px;font-weight:600;white-space:nowrap}
 #labels span.on{background:var(--ink);color:var(--ground);font-size:15px}
-main{position:fixed;inset:0 auto 92px 0;width:400px;padding:24px 0 0 28px;display:flex;flex-direction:column;gap:18px;pointer-events:none}
+main{position:fixed;inset:0 auto 92px 0;width:400px;padding:24px 0 0 28px;display:flex;flex-direction:column;gap:12px;pointer-events:none}
 main>*{pointer-events:auto}
 header{display:flex;align-items:center;gap:16px}
 h1{font-size:18px;font-weight:800}
@@ -20,10 +20,26 @@ h1{font-size:18px;font-weight:800}
 #number{font-size:clamp(44px,5.2vw,68px);font-weight:900;font-stretch:78%;line-height:.95;font-variant-numeric:tabular-nums}
 h2{font-size:25px;line-height:1.15;font-weight:800;margin-top:6px}
 #rule{margin-top:6px;max-width:36ch}
-#count{margin-top:12px;font-size:15px}
-#count b{font-size:25px;font-weight:800}
-#count i{display:block;height:8px;margin:5px 0;background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:4px;overflow:hidden}
-#count u{display:block;height:100%;background:var(--tower);transition:width .6s}
+#goal{display:grid;grid-template-columns:1fr 1fr;gap:4px 20px;margin-top:12px;font-size:14px;line-height:1.35}
+#goal[hidden]{display:none}
+#goal b{font-size:27px;font-weight:800;font-variant-numeric:tabular-nums}
+#goal i{display:block;height:8px;margin:4px 0;background:color-mix(in srgb,var(--ink) 18%,transparent);border-radius:4px;overflow:hidden}
+#goal u{display:block;height:100%;background:var(--tower);transition:width .6s}
+#next{grid-column:1/-1;min-height:44px;text-align:left;font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+#time{margin-top:12px}
+#year{display:block;font-size:25px;font-weight:800;line-height:1.2;font-variant-numeric:tabular-nums}
+#ages{display:flex;align-items:flex-end;gap:2px;height:38px;margin-top:8px}
+#ages i{flex:1;background:var(--tower);opacity:.3}
+#ages i.on{opacity:1}
+#era{-webkit-appearance:none;appearance:none;display:block;width:100%;height:44px;margin:-8px 0 0;background:none;cursor:pointer}
+#era::-webkit-slider-runnable-track{height:8px;border-radius:4px;background:color-mix(in srgb,var(--ink) 25%,transparent)}
+#era::-moz-range-track{height:8px;border-radius:4px;background:color-mix(in srgb,var(--ink) 25%,transparent)}
+#era::-webkit-slider-thumb{-webkit-appearance:none;width:26px;height:26px;margin-top:-9px;border-radius:50%;background:var(--tower);border:3px solid var(--ground)}
+#era::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--tower);border:3px solid var(--ground)}
+#ends{display:flex;justify-content:space-between;font-size:14px;margin-top:-8px}
+.rank{display:flex;gap:10px;align-items:baseline;font-variant-numeric:tabular-nums}
+.rank b{font-size:20px;font-weight:800;color:var(--tower)}
+#repo{min-height:44px;display:inline-flex;align-items:center;font-size:14px;font-weight:600}
 #panel{flex:1;min-height:0;display:flex;flex-direction:column;gap:10px}
 #q{width:100%;height:44px;padding:0 12px;font-size:16px;border:2px solid var(--ink);border-radius:8px;background:var(--ground)}
 #q::placeholder{color:inherit;opacity:.65}
@@ -52,16 +68,19 @@ a.main{padding:0 18px;border-radius:8px;background:var(--ink);color:var(--ground
 #earths b{display:block;font-size:16px;font-weight:800;font-variant-numeric:tabular-nums}
 #earths svg{flex:none;width:38px;height:38px}
 @media(max-width:860px){
-#globe{left:0;top:172px;width:100%;height:calc(60% - 222px)}
+#globe{left:0;top:204px;width:100%;height:calc(62% - 254px)}
 main{inset:0 0 84px 0;width:auto;padding:12px 16px 0;gap:0;pointer-events:none}
 #earth{display:grid;grid-template-columns:auto 1fr;column-gap:14px;align-items:end;pointer-events:none}
 #number{font-size:38px}h2{font-size:19px;margin:0}
-#rule,#count{grid-column:1/-1;margin-top:6px;font-size:15px}
-#count i{margin:3px 0}#lands{display:none}
-#panel{flex:none;height:calc(40% + 50px - 84px);margin-top:auto;background:var(--ground);padding-top:10px;transition:background .6s}
+#rule,#goal,#time{grid-column:1/-1;margin-top:4px;pointer-events:auto}
+#rule{font-size:15px}#goal{font-size:13px}#goal b,#year{font-size:19px}#pc-n,#pp-n{display:none}#goal i{margin:2px 0}#ages{height:20px;margin-top:2px}#ends{display:none}
+#panel{flex:none;height:calc(38% + 50px - 84px);margin-top:auto;background:var(--ground);padding-top:10px;transition:background .6s}
 #find{display:grid;gap:2px}
 #card h3{font-size:25px}
-header{justify-content:space-between}
+header h1{margin-right:auto}
 #earths{height:84px;justify-content:flex-start;padding:0 8px}
 }
 [hidden]{display:none!important}
+#era:focus-visible{outline:none}
+#era:focus-visible::-webkit-slider-thumb{outline:3px solid var(--ink);outline-offset:2px}
+#era:focus-visible::-moz-range-thumb{outline:3px solid var(--ink);outline-offset:2px}

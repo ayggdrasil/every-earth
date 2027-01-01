@@ -2,7 +2,7 @@
 
 People all over the world are building their cities in 3D with AI, then losing them in a feed or deleting them. Every Earth gives each one a place on a globe, and keeps going until the whole world is built.
 
-[한국어](README.ko.md)
+**[Open the globe](https://ayggdrasil.github.io/every-earth/)** · [한국어](README.ko.md)
 
 There is not one globe but many. Each numbered Earth is a concept, and the same city can stand on all of them.
 
@@ -12,7 +12,7 @@ There is not one globe but many. Each numbered Earth is a concept, and the same 
 | 002 | Miniature | Isometric, voxel, diorama |
 | 003 | Playground | A real city with a game in it |
 | 004 | Neon | The city as its future |
-| 005 | Yesterday | The city as it once was |
+| 005 | Yesterday | The city as it once was, with a slider through the years |
 | 006 | Overgrown | People gone, nature back |
 
 ## Add a city
@@ -36,7 +36,7 @@ Add one file, `earths/<earth>/<country>-<city>-<name>.json`, and open a pull req
 }
 ```
 
-It needs `play` or `source`. Any tool and any engine is fine. One file per work means two people never edit the same file.
+It needs `play` or `source`. On Earth-005 a work must also say when it is set, as `"years": [79, 79]`, or `[-575, -575]` for 575 BC. Any tool and any engine is fine. One file per work means two people never edit the same file.
 
 ## Open a new Earth
 
@@ -48,9 +48,13 @@ Add a folder with the next free number and an `earth.json` holding its name, its
 - **`npm run links`** asks every address weekly whether it still answers. What is missing stays on the globe, marked as gone.
 - **`npm run preserve`** keeps a copy, at the recorded commit, of works whose licence allows it. Works with no licence are never copied. Makers can opt out with `"preserve": false`, and can ask for their entry to be changed or removed.
 
-## What "finished" means
+## Many versions of one city
 
-The bar counts 492 major cities: national capitals, and cities of a million people or more in Natural Earth's list. A work within 45 km of one fills it. Smaller towns are welcome and get their own place on the globe.
+They all stay, ranked by the GitHub stars of their source repository. The count is refreshed weekly. A work with no public repository has no count and comes last.
+
+## The challenge
+
+There are 492 major cities to fill: national capitals, and cities of a million people or more in Natural Earth's list. One bar shows how many are built, the other how many of those cities' people they cover. Population figures are Natural Earth's too, so they are some years old. A work within 45 km of a city fills it. Smaller towns are welcome and get their own place on the globe.
 
 ## Run it
 

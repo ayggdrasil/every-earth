@@ -1,0 +1,24 @@
+{
+  "title": "Kowloon Walled City 1988",
+  "city": "Hong Kong",
+  "country": "HK",
+  "lat": 22.332,
+  "lon": 114.1903,
+  "by": {
+    "name": "eating0123",
+    "url": "https://github.com/eating0123"
+  },
+  "play": "https://kowloon-1988.pages.dev/",
+  "source": "https://github.com/eating0123/kowloon-1988",
+  "license": null,
+  "commit": "cdc36234bd7735a9b050cd1ad185f55c1f695887",
+  "note": {
+    "en": "A cutaway you can slice open while you look around.",
+    "ko": "건물을 잘라 속을 들여다보는 단면 모형."
+  },
+  "years": [
+    1988,
+    1988
+  ],
+  "added": "2027-01-01"
+}

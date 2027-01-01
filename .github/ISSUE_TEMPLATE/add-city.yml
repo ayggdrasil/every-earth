@@ -6,6 +6,7 @@ body:
   - { type: input, id: city, attributes: { label: City / 도시, placeholder: Seoul }, validations: { required: true } }
   - { type: input, id: country, attributes: { label: Country code / 나라 코드, placeholder: KR }, validations: { required: true } }
   - { type: input, id: coords, attributes: { label: "Latitude, longitude / 위도, 경도", placeholder: "37.5665, 126.978" }, validations: { required: true } }
+  - { type: input, id: years, attributes: { label: "Year or years shown, for Earth-005 / 보여 주는 연도 (옛날 지구만)", placeholder: "1945-1998" } }
   - { type: input, id: play, attributes: { label: Where it opens / 열리는 주소, placeholder: "https://" } }
   - { type: input, id: source, attributes: { label: Source repository / 소스 저장소, placeholder: "https://github.com/" } }
   - { type: input, id: maker, attributes: { label: Maker / 만든 이 }, validations: { required: true } }
