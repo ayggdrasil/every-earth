@@ -1,0 +1,13 @@
+{
+  "title": "Haikou Bay",
+  "city": "Haikou",
+  "country": "CN",
+  "lat": 20.044,
+  "lon": 110.1983,
+  "by": {
+    "name": "Perry Lei",
+    "url": "https://haikou.leiping.dev/"
+  },
+  "play": "https://haikou.leiping.dev/viewer/",
+  "added": "2027-01-02"
+}

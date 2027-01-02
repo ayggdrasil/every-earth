@@ -1,0 +1,14 @@
+{
+  "title": "Grace Cathedral",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7919,
+  "lon": -122.4131,
+  "by": {
+    "name": "Vincent Woo",
+    "url": "https://vincentwoo.com/"
+  },
+  "play": "https://vincentwoo.com/3d/grace_cathedral/",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

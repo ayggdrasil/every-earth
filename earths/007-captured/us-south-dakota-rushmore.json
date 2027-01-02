@@ -1,0 +1,14 @@
+{
+  "title": "Mount Rushmore",
+  "city": "South Dakota",
+  "country": "US",
+  "lat": 43.8791,
+  "lon": -103.4591,
+  "by": {
+    "name": "CyArk",
+    "url": "https://sketchfab.com/CyArk"
+  },
+  "play": "https://sketchfab.com/3d-models/none-2b0516bd02094b0dbbf51fecf30b849e",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

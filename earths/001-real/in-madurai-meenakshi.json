@@ -1,0 +1,17 @@
+{
+  "title": "Meenakshi Temple",
+  "city": "Madurai",
+  "country": "IN",
+  "lat": 9.9195,
+  "lon": 78.1193,
+  "by": {
+    "name": "amananandrai",
+    "url": "https://github.com/amananandrai/monuments-of-india"
+  },
+  "play": "https://monuments-of-india-nu.vercel.app/#meenakshi-temple",
+  "source": "https://github.com/amananandrai/monuments-of-india",
+  "license": "MIT",
+  "commit": "eb3832215a77e8b137836dbc901dcddac89e4025",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

@@ -14,10 +14,15 @@ There is not one globe but many. Each numbered Earth is a concept, and the same 
 | 004 | Neon | The city as its future |
 | 005 | Yesterday | The city as it once was, with a slider through the years |
 | 006 | Overgrown | People gone, nature back |
+| 007 | Captured | Real places scanned with photos or lasers |
 
 ## Add a city
 
-Add one file, `earths/<earth>/<country>-<city>-<name>.json`, and open a pull request. Or open an issue with the *Add a city* form.
+Anyone can, in either of two ways.
+
+**By pull request.** Open the city on [the globe](https://ayggdrasil.github.io/every-earth/) and press *Add by pull request*. GitHub opens a file that is already filled in; replace the words in capitals and propose it. GitHub makes the fork for you. By hand, it is one new file, `earths/<earth>/<country>-<city>-<name>.json`. A check says on the file itself what to fix.
+
+**By Threads DM.** No GitHub account? Send the link to [@adhd.po](https://www.threads.com/@adhd.po) with the city and the maker's name.
 
 ```json
 {
@@ -36,7 +41,7 @@ Add one file, `earths/<earth>/<country>-<city>-<name>.json`, and open a pull req
 }
 ```
 
-It needs `play` or `source`. On Earth-005 a work must also say when it is set, as `"years": [79, 79]`, or `[-575, -575]` for 575 BC. Any tool and any engine is fine. One file per work means two people never edit the same file.
+It needs `play` or `source`. On Earth-005 a work must also say when it is set, as `"years": [79, 79]`, or `[-575, -575]` for 575 BC. A single building or site rather than a city takes `"scope": "landmark"`. Any tool and any engine is fine. One file per work means two people never edit the same file.
 
 ## Open a new Earth
 
@@ -54,7 +59,7 @@ They all stay, ranked by the GitHub stars of their source repository. The count 
 
 ## The challenge
 
-There are 492 major cities to fill: national capitals, and cities of a million people or more in Natural Earth's list. One bar shows how many are built, the other how many of those cities' people they cover. Population figures are Natural Earth's too, so they are some years old. A work within 45 km of a city fills it. Smaller towns are welcome and get their own place on the globe.
+There are 492 major cities to fill: national capitals, and cities of a million people or more in Natural Earth's list. One bar shows how many are built, the other how many of those cities' people they cover. Population figures are Natural Earth's too, so they are some years old. A work within 45 km of a city fills it, but a landmark does not. Earth-007 has no challenge. Smaller towns are welcome and get their own place on the globe.
 
 ## Run it
 
@@ -68,7 +73,8 @@ npm run build   # writes dist/index.html, a single page that opens by itself
 
 - [Slop New York](https://github.com/mrdoob/slop-newyork) by mrdoob, which set off much of this.
 - [Awesome Slop Cities](https://github.com/zz85/slop-cities) by zz85, where many of the first entries were found. Only names, makers, links and coordinates are used.
-- [Rebuilt Earth](https://github.com/cosmicparadox11/rebuilt-earth), a globe of realistic places, and [Slop Cities](https://github.com/huangyingting/slop-cities-globe), many cities in one engine.
+- [Rebuilt Earth](https://rebuilt-earth.pages.dev/) by cosmicparadox11, a globe of realistic places, where nearly all of Earth-007 and many landmarks were found. Only names, makers, links and coordinates are used.
+- [Slop Cities](https://github.com/huangyingting/slop-cities-globe), many cities in one engine.
 - Maps and city list: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 
 The code is MIT. Each city belongs to its maker, under its own licence.

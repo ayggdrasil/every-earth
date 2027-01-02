@@ -1,0 +1,17 @@
+{
+  "title": "Persepolis",
+  "city": "Marvdasht",
+  "country": "IR",
+  "lat": 29.9355,
+  "lon": 52.8916,
+  "by": {
+    "name": "orapom",
+    "url": "https://github.com/orapom"
+  },
+  "play": "https://orapom.github.io/iran-scenes/persepolis-site/",
+  "source": "https://github.com/orapom/iran-scenes",
+  "license": "CC0-1.0",
+  "commit": "f1fe99cde3befcf0acac5a407422689c4cdbe4c0",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

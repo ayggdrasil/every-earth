@@ -1,0 +1,16 @@
+{
+  "title": "Marine Drive",
+  "city": "Mumbai",
+  "country": "IN",
+  "lat": 18.944,
+  "lon": 72.823,
+  "by": {
+    "name": "parthgit0",
+    "url": "https://github.com/parthgit0"
+  },
+  "play": "https://parthgit0.github.io/marine-drive/",
+  "source": "https://github.com/parthgit0/marine-drive",
+  "license": "MIT",
+  "commit": "a62519a8bd4eb27274aeea1d191543f8877d59c1",
+  "added": "2027-01-02"
+}

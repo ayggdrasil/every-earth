@@ -1,0 +1,14 @@
+{
+  "title": "Theatre of Epidaurus",
+  "city": "Epidaurus",
+  "country": "GR",
+  "lat": 37.596,
+  "lon": 23.0792,
+  "by": {
+    "name": "Arqueomodel3D",
+    "url": "https://sketchfab.com/juanbrualla"
+  },
+  "play": "https://sketchfab.com/3d-models/none-8acb38c8c5384a2b977c3d31d0628172",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

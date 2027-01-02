@@ -1,0 +1,14 @@
+{
+  "title": "Theatre of Dougga",
+  "city": "Dougga",
+  "country": "TN",
+  "lat": 36.4225,
+  "lon": 9.2186,
+  "by": {
+    "name": "Arqueomodel3D",
+    "url": "https://sketchfab.com/juanbrualla"
+  },
+  "play": "https://sketchfab.com/3d-models/none-5aedf6ff66a948bb9e314d29c87d5bc3",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

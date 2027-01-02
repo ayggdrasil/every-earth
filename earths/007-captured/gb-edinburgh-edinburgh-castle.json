@@ -1,0 +1,14 @@
+{
+  "title": "Edinburgh Castle",
+  "city": "Edinburgh",
+  "country": "GB",
+  "lat": 55.9486,
+  "lon": -3.1999,
+  "by": {
+    "name": "Historic Environment Scotland",
+    "url": "https://sketchfab.com/HistoricEnvironmentScotland"
+  },
+  "play": "https://sketchfab.com/3d-models/none-b494fdf5e2754259bc90c536b18fcfff",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

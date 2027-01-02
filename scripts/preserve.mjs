@@ -27,9 +27,9 @@ if (import.meta.url === pathToFileURL(process.argv[1]).href) {
   catch { gh('release', 'create', 'archive', '--title', 'Archive', '--notes', 'Copies of openly licensed works, each under its own licence, kept in case the original disappears.'); have = []; }
   const failed = [];
   for (const w of works.filter(w => allowed(w) && (!only.length || only.includes(w.id)))) {
-    if (have.includes(fileName(w))) continue;
+    if (have.some(n => n.endsWith(`--${w.commit.slice(0, 8)}.tar.gz`))) continue; // several works can share one repository
     const dir = mkdtempSync(join(tmpdir(), 'keep-'));
-    try { const f = pack(w, dir), mb = statSync(f).size / 1e6; if (mb * 1e6 > MAX) throw new Error(`too large, ${mb.toFixed(0)} MB`); gh('release', 'upload', 'archive', f); console.log(`kept ${w.id}, ${mb.toFixed(1)} MB`); }
+    try { const f = pack(w, dir), mb = statSync(f).size / 1e6; if (mb * 1e6 > MAX) throw new Error(`too large, ${mb.toFixed(0)} MB`); gh('release', 'upload', 'archive', f); have.push(fileName(w)); console.log(`kept ${w.id}, ${mb.toFixed(1)} MB`); }
     catch (e) { failed.push(w.id); console.error(`${w.id}: ${String(e.stderr || e.message).trim()}`); }
     finally { rmSync(dir, { recursive: true, force: true }); }
   }

@@ -1,0 +1,13 @@
+{
+  "title": "A ride through London",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.5079,
+  "lon": -0.1281,
+  "by": {
+    "name": "altan tutar",
+    "url": "https://x.com/altantutar"
+  },
+  "play": "https://borisbikes.terminum.ai/",
+  "added": "2027-01-02"
+}

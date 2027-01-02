@@ -1,0 +1,14 @@
+{
+  "title": "Castel del Monte",
+  "city": "Andria",
+  "country": "IT",
+  "lat": 41.0848,
+  "lon": 16.2709,
+  "by": {
+    "name": "Archéomatique",
+    "url": "https://sketchfab.com/archeomatique"
+  },
+  "play": "https://sketchfab.com/3d-models/none-b91b4c67ae3d44ad9b1b4f7489a3f2e4",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

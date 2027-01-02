@@ -1,0 +1,13 @@
+{
+  "title": "Delhi from the air",
+  "city": "New Delhi",
+  "country": "IN",
+  "lat": 28.5562,
+  "lon": 77.1,
+  "by": {
+    "name": "Brrown_Coffee",
+    "url": "https://x.com/Brrown_Coffee"
+  },
+  "play": "https://delhi-supersonic.vercel.app/",
+  "added": "2027-01-02"
+}

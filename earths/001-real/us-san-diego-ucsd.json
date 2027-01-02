@@ -1,0 +1,14 @@
+{
+  "title": "UC San Diego campus",
+  "city": "San Diego",
+  "country": "US",
+  "lat": 32.8811,
+  "lon": -117.2376,
+  "by": {
+    "name": "Brian Liu",
+    "url": "https://x.com/brianzliu"
+  },
+  "play": "https://ucsdsimulator.com/",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

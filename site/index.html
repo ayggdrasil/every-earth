@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Every Earth</title>
-<meta name="claude:search" content="A spinning 3D globe that collects the 3D cities people build with AI, sorted onto numbered parallel Earths by concept: real, miniature, playground, neon, yesterday with a slider through the years, overgrown. Turn the globe, switch Earth, open a city, or find a major city nobody has built yet and claim it.">
+<meta name="claude:search" content="A spinning 3D globe that collects the 3D cities people build with AI, sorted onto numbered parallel Earths by concept: real, miniature, playground, neon, yesterday with a slider through the years, overgrown, captured. Turn the globe, switch Earth, open a city, or find a major city nobody has built yet and claim it.">
 <meta name="description" content="The 3D cities people build with AI, collected on numbered parallel Earths. Find yours, or claim a city nobody has built yet.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap">
@@ -16,6 +16,7 @@
   <header>
     <h1>Every Earth</h1>
     <button id="lang" type="button"></button>
+    <a id="ask" target="_blank" rel="noopener"></a>
     <a id="repo" target="_blank" rel="noopener">GitHub</a>
   </header>
   <section id="earth" aria-live="polite">
@@ -27,6 +28,7 @@
       <div><b id="pp"></b> <span id="pp-of"></span><i><u id="pp-bar"></u></i><span id="pp-n"></span></div>
       <button id="next" type="button"></button>
     </div>
+    <p id="tally"></p>
     <div id="time">
       <b id="year"></b>
       <div id="ages" aria-hidden="true"></div>

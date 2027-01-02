@@ -1,0 +1,16 @@
+{
+  "title": "My hometown",
+  "city": "Chongqing",
+  "country": "CN",
+  "lat": 29.563,
+  "lon": 106.5516,
+  "by": {
+    "name": "karlmoriaty",
+    "url": "https://github.com/karlmoriaty"
+  },
+  "play": "https://karlmoriaty.github.io/3d-map-everywhere/play/myhometown-chongqing/",
+  "source": "https://github.com/karlmoriaty/3d-map-everywhere",
+  "license": "MIT",
+  "commit": "36752708e772d5c1b647892a2fb3d8f47c98834d",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Ride a bike through New York",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.7336,
+  "lon": -74.0027,
+  "by": {
+    "name": "Anmol Tukrel",
+    "url": "https://x.com/anmoltukrel"
+  },
+  "play": "https://bikenyc.netlify.app/",
+  "added": "2027-01-02"
+}

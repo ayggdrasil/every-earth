@@ -1,0 +1,14 @@
+{
+  "title": "Loket Castle",
+  "city": "Loket",
+  "country": "CZ",
+  "lat": 50.1869,
+  "lon": 12.754,
+  "by": {
+    "name": "Arqueomodel3D",
+    "url": "https://sketchfab.com/juanbrualla"
+  },
+  "play": "https://sketchfab.com/3d-models/none-45216ce648354bf5810c14cb75cdca97",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

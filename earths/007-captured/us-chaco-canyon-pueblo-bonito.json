@@ -1,0 +1,14 @@
+{
+  "title": "Pueblo Bonito",
+  "city": "Chaco Canyon",
+  "country": "US",
+  "lat": 36.0605,
+  "lon": -107.9615,
+  "by": {
+    "name": "John Toeppen",
+    "url": "https://sketchfab.com/toeppen"
+  },
+  "play": "https://sketchfab.com/3d-models/none-f8b60836d63043b6a403935e43b10738",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

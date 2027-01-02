@@ -1,0 +1,17 @@
+{
+  "title": "Morumbi Stadium",
+  "city": "São Paulo",
+  "country": "BR",
+  "lat": -23.6001,
+  "lon": -46.7201,
+  "by": {
+    "name": "Soturine",
+    "url": "https://github.com/Soturine"
+  },
+  "play": "https://soturine.github.io/Morumbi360/",
+  "source": "https://github.com/Soturine/Morumbi360",
+  "license": "MIT",
+  "commit": "e327b6b719dd6d987e136b9910f99c375a118bcb",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

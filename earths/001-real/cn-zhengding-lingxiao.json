@@ -1,0 +1,17 @@
+{
+  "title": "Lingxiao Pagoda",
+  "city": "Zhengding",
+  "country": "CN",
+  "lat": 38.1436,
+  "lon": 114.5757,
+  "by": {
+    "name": "zhangyize044-cyber",
+    "url": "https://github.com/zhangyize044-cyber"
+  },
+  "play": "https://zhangyize044-cyber.github.io/Central-mast-Pagoda-Temples/",
+  "source": "https://github.com/zhangyize044-cyber/Central-mast-Pagoda-Temples",
+  "license": null,
+  "commit": "d451d15c591330d17d8dffc427e0086e8fc441d4",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

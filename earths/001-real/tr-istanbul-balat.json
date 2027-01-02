@@ -1,0 +1,16 @@
+{
+  "title": "Pedal Istanbul",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.0295,
+  "lon": 28.948,
+  "by": {
+    "name": "hwbates",
+    "url": "https://github.com/hwbates"
+  },
+  "play": "https://pedal-istanbul-4529b9.up.flect.run/",
+  "source": "https://github.com/hwbates/pedal-istanbul",
+  "license": "MIT",
+  "commit": "04fabf6e674b832c02a36b6adfe73c4d1b7034a0",
+  "added": "2027-01-02"
+}

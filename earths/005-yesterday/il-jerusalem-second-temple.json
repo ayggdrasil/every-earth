@@ -1,0 +1,20 @@
+{
+  "title": "The Second Temple",
+  "city": "Jerusalem",
+  "country": "IL",
+  "lat": 31.778,
+  "lon": 35.2354,
+  "by": {
+    "name": "ethanpil",
+    "url": "https://github.com/ethanpil"
+  },
+  "play": "https://mikdash.net/",
+  "source": "https://github.com/ethanpil/mikdash",
+  "license": null,
+  "commit": "9697cf50c5768e9e6710aa8b90d13392538a420d",
+  "years": [
+    -516,
+    70
+  ],
+  "added": "2027-01-02"
+}

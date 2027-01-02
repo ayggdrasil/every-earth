@@ -1,0 +1,14 @@
+{
+  "title": "Ferstel Passage",
+  "city": "Vienna",
+  "country": "AT",
+  "lat": 48.2137,
+  "lon": 16.3655,
+  "by": {
+    "name": "art3k",
+    "url": "https://superspl.at/user/art3k"
+  },
+  "play": "https://superspl.at/scene/642da410",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

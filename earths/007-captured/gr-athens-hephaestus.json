@@ -1,0 +1,14 @@
+{
+  "title": "Temple of Hephaestus",
+  "city": "Athens",
+  "country": "GR",
+  "lat": 37.9756,
+  "lon": 23.7215,
+  "by": {
+    "name": "Arqueomodel3D",
+    "url": "https://sketchfab.com/juanbrualla"
+  },
+  "play": "https://sketchfab.com/3d-models/none-c555606679524519b69e31394fd5299b",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

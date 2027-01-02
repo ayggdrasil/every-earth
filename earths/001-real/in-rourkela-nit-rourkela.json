@@ -1,0 +1,17 @@
+{
+  "title": "NIT Rourkela campus",
+  "city": "Rourkela",
+  "country": "IN",
+  "lat": 22.2533,
+  "lon": 84.9012,
+  "by": {
+    "name": "CandiedOutlaw763",
+    "url": "https://github.com/CandiedOutlaw763"
+  },
+  "play": "https://nitr-campus-ride.vercel.app",
+  "source": "https://github.com/CandiedOutlaw763/nitr-campus-ride",
+  "license": null,
+  "commit": "f2eaac7449dc45fa46bcb46ed320389bdf5e670d",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

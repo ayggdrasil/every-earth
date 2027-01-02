@@ -1,0 +1,17 @@
+{
+  "title": "The pyramids, block by block",
+  "city": "Giza",
+  "country": "EG",
+  "lat": 29.9792,
+  "lon": 31.1342,
+  "by": {
+    "name": "crafter-station",
+    "url": "https://github.com/crafter-station"
+  },
+  "play": "https://giza.crafter.run",
+  "source": "https://github.com/crafter-station/GIZA",
+  "license": null,
+  "commit": "9766784ef787a74a3eb71b0fa9fb8ab4c96995a4",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

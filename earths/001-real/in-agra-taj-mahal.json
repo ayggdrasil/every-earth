@@ -1,0 +1,17 @@
+{
+  "title": "Taj Mahal",
+  "city": "Agra",
+  "country": "IN",
+  "lat": 27.1751,
+  "lon": 78.0421,
+  "by": {
+    "name": "wtfdivyanshh",
+    "url": "https://x.com/wtfdivyanshh"
+  },
+  "play": "https://3dtajmahal.pages.dev/",
+  "source": "https://github.com/wtfdivyanshh/3dtajmahal",
+  "license": null,
+  "commit": "edfc47a97d001b2e4236bc8c3f3babb980b75cc9",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

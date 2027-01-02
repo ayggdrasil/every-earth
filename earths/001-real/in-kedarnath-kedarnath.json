@@ -1,0 +1,17 @@
+{
+  "title": "Kedarnath Temple",
+  "city": "Kedarnath",
+  "country": "IN",
+  "lat": 30.7352,
+  "lon": 79.0669,
+  "by": {
+    "name": "amananandrai",
+    "url": "https://github.com/amananandrai/monuments-of-india"
+  },
+  "play": "https://monuments-of-india-nu.vercel.app/#kedarnath-temple",
+  "source": "https://github.com/amananandrai/monuments-of-india",
+  "license": "MIT",
+  "commit": "eb3832215a77e8b137836dbc901dcddac89e4025",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

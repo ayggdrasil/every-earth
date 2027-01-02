@@ -1,0 +1,17 @@
+{
+  "title": "Lotus Tower",
+  "city": "Colombo",
+  "country": "LK",
+  "lat": 6.927,
+  "lon": 79.8583,
+  "by": {
+    "name": "Bishrul Haq",
+    "url": "https://bishrulhaq.com/"
+  },
+  "play": "https://bishrulhaq.com/demos/lotus-tower-3d.html",
+  "source": "https://github.com/bishrulhaq/placeforge-landmark",
+  "license": "MIT",
+  "commit": "b1b373e728a451b4202ecc83c8593b82adb736f8",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

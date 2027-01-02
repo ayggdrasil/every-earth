@@ -1,0 +1,14 @@
+{
+  "title": "San Francisco Airport, live",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.6213,
+  "lon": -122.379,
+  "by": {
+    "name": "Neel Satyavolu",
+    "url": "https://discourse.threejs.org/t/99290"
+  },
+  "play": "https://sfo.airports3d.com",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

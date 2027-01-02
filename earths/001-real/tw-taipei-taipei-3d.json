@@ -1,0 +1,16 @@
+{
+  "title": "Taipei, the whole city",
+  "city": "Taipei",
+  "country": "TW",
+  "lat": 25.0375,
+  "lon": 121.5637,
+  "by": {
+    "name": "ハンク",
+    "url": "https://github.com/hanku652"
+  },
+  "play": "https://hanku652.github.io/taipei-city-3d/",
+  "source": "https://github.com/hanku652/taipei-city-3d",
+  "license": null,
+  "commit": "f3a2af77c9ed64566c1f6b1cff2c6d4f740396e6",
+  "added": "2027-01-02"
+}

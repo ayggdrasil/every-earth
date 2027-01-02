@@ -1,0 +1,14 @@
+{
+  "title": "Malbork Castle",
+  "city": "Malbork",
+  "country": "PL",
+  "lat": 54.0397,
+  "lon": 19.0281,
+  "by": {
+    "name": "Archéomatique",
+    "url": "https://sketchfab.com/archeomatique"
+  },
+  "play": "https://sketchfab.com/3d-models/none-d17653ad9e674a92bb1eac7f718dd555",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

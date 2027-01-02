@@ -1,0 +1,14 @@
+{
+  "title": "Kage",
+  "city": "Kyoto",
+  "country": "JP",
+  "lat": 35.0116,
+  "lon": 135.7681,
+  "by": {
+    "name": "Meng To",
+    "url": "https://x.com/MengTo"
+  },
+  "play": "https://mengto.github.io/kage/",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

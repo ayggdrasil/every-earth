@@ -1,0 +1,14 @@
+{
+  "title": "The Great Wall",
+  "city": "Northern China",
+  "country": "CN",
+  "lat": 40.4319,
+  "lon": 116.5704,
+  "by": {
+    "name": "DroneScan China",
+    "url": "https://sketchfab.com/Scandinavian"
+  },
+  "play": "https://sketchfab.com/3d-models/none-eb94be2c56a14f009e6f0f2533c996d7",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

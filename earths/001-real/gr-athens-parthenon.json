@@ -1,0 +1,17 @@
+{
+  "title": "The Parthenon",
+  "city": "Athens",
+  "country": "GR",
+  "lat": 37.9715,
+  "lon": 23.7267,
+  "by": {
+    "name": "Jesús Gabriel Ahumada",
+    "url": "https://jesusgabriel.dev/"
+  },
+  "play": "https://visitcivitas.com/athens",
+  "source": "https://github.com/jesusgabri3l/civitas",
+  "license": "MIT",
+  "commit": "c2033178ee0c407e33fa1bd26f6cc6865e142e71",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

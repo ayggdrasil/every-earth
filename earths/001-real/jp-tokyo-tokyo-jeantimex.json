@@ -1,0 +1,16 @@
+{
+  "title": "Procedural Tokyo",
+  "city": "Tokyo",
+  "country": "JP",
+  "lat": 35.6762,
+  "lon": 139.6503,
+  "by": {
+    "name": "jeantimex",
+    "url": "https://github.com/jeantimex"
+  },
+  "play": "https://jeantimex.github.io/tokyo/",
+  "source": "https://github.com/jeantimex/tokyo",
+  "license": "MIT",
+  "commit": "1984760653e4800adeadcb3505b1e92347415dc3",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,21 @@
+{
+  "number": "007",
+  "goal": false,
+  "name": {
+    "en": "Captured",
+    "ko": "스캔 지구"
+  },
+  "rule": {
+    "en": "Real places scanned with photos or lasers, by the people who stood there.",
+    "ko": "사진과 레이저로 그대로 떠 온 실제 장소."
+  },
+  "look": {
+    "ground": "#f26b3a",
+    "ink": "#2b0d05",
+    "ocean": "#7a1f2b",
+    "land": "#ffd9b8",
+    "built": "#ffffff",
+    "tower": "#2b0d05",
+    "empty": "#2b0d05"
+  }
+}

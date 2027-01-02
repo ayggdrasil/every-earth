@@ -1,0 +1,17 @@
+{
+  "title": "Wat Arun at golden hour",
+  "city": "Bangkok",
+  "country": "TH",
+  "lat": 13.7437,
+  "lon": 100.4889,
+  "by": {
+    "name": "piyaster11",
+    "url": "https://github.com/piyaster11"
+  },
+  "play": "https://piyaster11.github.io/wat-arun-threejs/",
+  "source": "https://github.com/piyaster11/wat-arun-threejs",
+  "license": null,
+  "commit": "be017c9822a153001939d350ee3e45943762b763",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

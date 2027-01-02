@@ -1,0 +1,14 @@
+{
+  "title": "Kailasa Temple",
+  "city": "Ellora",
+  "country": "IN",
+  "lat": 20.0239,
+  "lon": 75.1792,
+  "by": {
+    "name": "CosmicParadox",
+    "url": "https://github.com/cosmicparadox11"
+  },
+  "play": "https://rebuilt-earth.pages.dev/#kailasa",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

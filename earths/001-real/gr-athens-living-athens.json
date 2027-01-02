@@ -1,0 +1,16 @@
+{
+  "title": "Living Athens",
+  "city": "Athens",
+  "country": "GR",
+  "lat": 37.9838,
+  "lon": 23.7275,
+  "by": {
+    "name": "Georgios Kyritsis",
+    "url": "https://living-athens.georgekiritsis.com/"
+  },
+  "play": "https://living-athens.georgekiritsis.com/",
+  "source": "https://github.com/GeorgeKiritsis/Living-Athens",
+  "license": "MIT",
+  "commit": "c93269359132ac5a6e29093f485a4d1d015f32bc",
+  "added": "2027-01-02"
+}

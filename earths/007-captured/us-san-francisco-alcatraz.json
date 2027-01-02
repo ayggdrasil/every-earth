@@ -1,0 +1,14 @@
+{
+  "title": "Alcatraz Island",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.8267,
+  "lon": -122.423,
+  "by": {
+    "name": "Vincent Woo",
+    "url": "https://superspl.at/user/vwoo"
+  },
+  "play": "https://superspl.at/scene/6fd4ec6c",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

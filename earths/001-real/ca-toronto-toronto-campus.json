@@ -1,0 +1,17 @@
+{
+  "title": "University of Toronto",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.6629,
+  "lon": -79.3957,
+  "by": {
+    "name": "FelixJiashengFu",
+    "url": "https://github.com/FelixJiashengFu"
+  },
+  "play": "https://felixjiashengfu.github.io/uoft-digital-twin/",
+  "source": "https://github.com/FelixJiashengFu/uoft-digital-twin",
+  "license": null,
+  "commit": "84ffa444871aa97c9ccfd4c7f67a8ac9bd1fbeac",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

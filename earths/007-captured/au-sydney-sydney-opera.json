@@ -1,0 +1,14 @@
+{
+  "title": "Sydney Opera House",
+  "city": "Sydney",
+  "country": "AU",
+  "lat": -33.8568,
+  "lon": 151.2153,
+  "by": {
+    "name": "CyArk",
+    "url": "https://sketchfab.com/CyArk"
+  },
+  "play": "https://sketchfab.com/3d-models/none-00f98d9438a8449192990b8dc76add1b",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

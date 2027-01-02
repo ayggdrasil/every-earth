@@ -1,0 +1,17 @@
+{
+  "title": "Twenty-four monuments of India",
+  "city": "New Delhi",
+  "country": "IN",
+  "lat": 28.6129,
+  "lon": 77.2295,
+  "by": {
+    "name": "Dr Sohil Momin",
+    "url": "https://drsamonline.github.io/"
+  },
+  "play": "https://drsamonline.github.io/INDIA/play/",
+  "source": "https://github.com/drsamonline/INDIA",
+  "license": null,
+  "commit": "c0133cbca4d4668daf17419e7abc337e744f5b6c",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

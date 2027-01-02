@@ -1,0 +1,14 @@
+{
+  "title": "Roman Theatre",
+  "city": "Djémila",
+  "country": "DZ",
+  "lat": 36.3206,
+  "lon": 5.7367,
+  "by": {
+    "name": "Zamani Project-UCT",
+    "url": "https://sketchfab.com/zamaniproject"
+  },
+  "play": "https://sketchfab.com/3d-models/none-0a1fa827b46f45a483944146b4a7253d",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

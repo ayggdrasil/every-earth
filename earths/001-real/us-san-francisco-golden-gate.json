@@ -1,0 +1,17 @@
+{
+  "title": "Golden Gate Bridge",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.8199,
+  "lon": -122.4783,
+  "by": {
+    "name": "Jesús Gabriel Ahumada",
+    "url": "https://jesusgabriel.dev/"
+  },
+  "play": "https://visitcivitas.com/san-francisco",
+  "source": "https://github.com/jesusgabri3l/civitas",
+  "license": "MIT",
+  "commit": "c2033178ee0c407e33fa1bd26f6cc6865e142e71",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

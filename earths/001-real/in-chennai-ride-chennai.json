@@ -1,0 +1,13 @@
+{
+  "title": "Ride Chennai",
+  "city": "Chennai",
+  "country": "IN",
+  "lat": 13.0827,
+  "lon": 80.2755,
+  "by": {
+    "name": "Chrisondesk",
+    "url": "https://x.com/Chrisondesk"
+  },
+  "play": "https://ride-chennai.vercel.app/",
+  "added": "2027-01-02"
+}

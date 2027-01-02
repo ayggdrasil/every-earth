@@ -1,0 +1,20 @@
+{
+  "title": "Beer Sheva, 1917 to 1948",
+  "city": "Beer Sheva",
+  "country": "IL",
+  "lat": 31.24,
+  "lon": 34.788,
+  "by": {
+    "name": "Negev Urban Research",
+    "url": "https://github.com/NegevUrbanResearch"
+  },
+  "play": "https://oldbr7.nurlab.org/",
+  "source": "https://github.com/NegevUrbanResearch/beer-sheva-old-city",
+  "license": null,
+  "commit": "e62213b686e6a2187b165c316fd874c646bc3c46",
+  "years": [
+    1917,
+    1948
+  ],
+  "added": "2027-01-02"
+}

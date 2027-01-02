@@ -1,0 +1,17 @@
+{
+  "title": "DGIST campus",
+  "city": "Daegu",
+  "country": "KR",
+  "lat": 35.7062,
+  "lon": 128.4562,
+  "by": {
+    "name": "Jaeyeong-CHOI",
+    "url": "https://github.com/Jaeyeong-CHOI"
+  },
+  "play": "https://jaeyeong-choi.github.io/dgist-campus-3d/viewer/",
+  "source": "https://github.com/Jaeyeong-CHOI/dgist-campus-3d",
+  "license": null,
+  "commit": "be85171d40a58d45a3eae7b3c0a4c031c13f3155",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

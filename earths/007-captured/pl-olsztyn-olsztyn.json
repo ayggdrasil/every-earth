@@ -1,0 +1,14 @@
+{
+  "title": "Olsztyn Castle",
+  "city": "Olsztyn",
+  "country": "PL",
+  "lat": 53.7779,
+  "lon": 20.4739,
+  "by": {
+    "name": "iris_digital",
+    "url": "https://superspl.at/user/iris_digital"
+  },
+  "play": "https://superspl.at/scene/0ec77180",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

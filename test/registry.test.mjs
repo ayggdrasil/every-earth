@@ -10,9 +10,10 @@ const good = { title: 'Slop Seoul', city: 'Seoul', country: 'KR', lat: 37.5, lon
 test('the registry is valid', () => assert.deepEqual(load().errors, []));
 test('a good work passes', () => assert.deepEqual(checkWork(good), []));
 test('bad works are refused', () => {
-  for (const bad of [{ country: 'Korea' }, { lat: 120 }, { lon: '127' }, { by: {} }, { play: 'http://a.example/' }, { play: 'javascript:alert(1)' }, { play: undefined }, { commit: 'abc' }, { note: { ko: '안녕' } }, { extra: 1 }])
+  for (const bad of [{ country: 'Korea' }, { lat: 120 }, { lon: '127' }, { by: {} }, { play: 'http://a.example/' }, { play: 'javascript:alert(1)' }, { play: undefined }, { commit: 'abc' }, { note: { ko: '안녕' } }, { extra: 1 }, { scope: 'city' }, { title: 'NAME OF THE WORK' }, { source: 'https://github.com/MAKER/REPOSITORY' }])
     assert.ok(checkWork({ ...good, ...bad }).length, JSON.stringify(bad));
 });
+test('a landmark passes', () => assert.deepEqual(checkWork({ ...good, scope: 'landmark' }), []));
 test('distance', () => assert.ok(Math.abs(km(37.5665, 126.978, 35.1796, 129.0756) - 325) < 5));
 test('link verdicts', () => assert.deepEqual([200, 301, 403, 429, 404, 503, 0].map(verdict), ['ok', 'ok', null, null, 'down', 'down', 'down']));
 test('status keeps the first date and clears on recovery', () => {

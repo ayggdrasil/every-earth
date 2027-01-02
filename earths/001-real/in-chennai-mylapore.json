@@ -1,0 +1,13 @@
+{
+  "title": "People of Chennai",
+  "city": "Chennai",
+  "country": "IN",
+  "lat": 13.0337,
+  "lon": 80.2697,
+  "by": {
+    "name": "Bharathi Senthil",
+    "url": "https://x.com/Bharathi19145"
+  },
+  "play": "https://people-of-chennai.vercel.app/",
+  "added": "2027-01-02"
+}

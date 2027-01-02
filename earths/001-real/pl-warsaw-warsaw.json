@@ -1,0 +1,16 @@
+{
+  "title": "Warsaw",
+  "city": "Warsaw",
+  "country": "PL",
+  "lat": 52.2297,
+  "lon": 21.0122,
+  "by": {
+    "name": "the0kan",
+    "url": "https://github.com/the0kan"
+  },
+  "play": "https://the0kan.github.io/warszawa-3d/",
+  "source": "https://github.com/the0kan/warszawa-3d",
+  "license": null,
+  "commit": "5bfe156178124a75f47656d92aedcf1cc9ac618d",
+  "added": "2027-01-02"
+}

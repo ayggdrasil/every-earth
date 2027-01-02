@@ -17,9 +17,9 @@ const config = JSON.parse(readFileSync(join(root, 'config.json'), 'utf8'));
 const places = major.map(m => ({ ...m, major: true, works: [] }));
 for (const w of works) {
   const old = earths.find(e => e.number === w.earth).timeline; // Pompeii is not Naples: on a timeline only the same name counts
-  let best, near = 45;
-  for (const p of places) if (p.major && (!old || p.en === w.city)) { const d = km(w.lat, w.lon, p.lat, p.lon); if (d < near) { near = d; best = p; } }
-  best ??= places.find(p => !p.major && p.country === w.country && p.en === w.city);
+  let best, near = 45; // a landmark belongs to a major city only when it is really in it, or says it is
+  for (const p of places) if (p.major && (!old || p.en === w.city)) { const d = km(w.lat, w.lon, p.lat, p.lon); if (d < near && (!w.scope || d < 15 || p.en === w.city)) { near = d; best = p; } }
+  best ??= places.find(p => !p.major && p.country === w.country && p.en === w.city && km(w.lat, w.lon, p.lat, p.lon) < 45);
   if (!best) places.push(best = { en: w.city, ko: korean[w.city] ?? w.city, country: w.country, lat: w.lat, lon: w.lon, pop: 0, works: [] });
   best.works.push(w);
 }
@@ -32,7 +32,7 @@ const js = (await build({ entryPoints: [join(root, 'site/app.js')], bundle: true
 const safe = o => JSON.stringify(o).replace(/</g, '\\u003c');
 const html = readFileSync(join(root, 'site/index.html'), 'utf8')
   .replace('/*css*/', () => readFileSync(join(root, 'site/style.css'), 'utf8'))
-  .replace('/*data*/', () => safe({ earths, places, repo: config.repo, atlas: atlas('110m') }))
+  .replace('/*data*/', () => safe({ earths, places, ...config, atlas: atlas('110m') }))
   .replace('/*js*/', () => js.replace(/<\/script/g, '<\\/script'));
 mkdirSync(join(root, 'dist'), { recursive: true });
 writeFileSync(join(root, 'dist/index.html'), html);

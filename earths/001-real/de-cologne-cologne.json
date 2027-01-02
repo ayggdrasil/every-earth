@@ -1,0 +1,17 @@
+{
+  "title": "Cologne Cathedral",
+  "city": "Cologne",
+  "country": "DE",
+  "lat": 50.9413,
+  "lon": 6.9583,
+  "by": {
+    "name": "karlmoriaty",
+    "url": "https://github.com/karlmoriaty"
+  },
+  "play": "https://karlmoriaty.github.io/3d-map-everywhere/play/colognecathedral-germanylegacy/",
+  "source": "https://github.com/karlmoriaty/3d-map-everywhere",
+  "license": "MIT",
+  "commit": "36752708e772d5c1b647892a2fb3d8f47c98834d",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

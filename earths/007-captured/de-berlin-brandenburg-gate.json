@@ -1,0 +1,14 @@
+{
+  "title": "Brandenburg Gate",
+  "city": "Berlin",
+  "country": "DE",
+  "lat": 52.5163,
+  "lon": 13.3777,
+  "by": {
+    "name": "Fovea",
+    "url": "https://sketchfab.com/3dfovea"
+  },
+  "play": "https://sketchfab.com/3d-models/none-1df210f3fec941768ceb50c375856c10",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

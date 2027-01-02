@@ -1,0 +1,14 @@
+{
+  "title": "Temples of Baalbek",
+  "city": "Baalbek",
+  "country": "LB",
+  "lat": 34.0069,
+  "lon": 36.2039,
+  "by": {
+    "name": "Arqueomodel3D",
+    "url": "https://sketchfab.com/juanbrualla"
+  },
+  "play": "https://sketchfab.com/3d-models/none-6a61b4a19fad4b579a6852df145b2360",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

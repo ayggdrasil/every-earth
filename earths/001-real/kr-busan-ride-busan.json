@@ -1,0 +1,16 @@
+{
+  "title": "Ride through Busan",
+  "city": "Busan",
+  "country": "KR",
+  "lat": 35.1577,
+  "lon": 129.059,
+  "by": {
+    "name": "Flamingo Inc.",
+    "url": "https://github.com/brucedata"
+  },
+  "play": "https://localworld.datamingo.com/?city=busan",
+  "source": "https://github.com/brucedata/localworld",
+  "license": "AGPL-3.0",
+  "commit": "e850921b3c9f13ff62baa3dcbdf2930f05178cbc",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Stonehenge at solstice",
+  "city": "Wiltshire",
+  "country": "GB",
+  "lat": 51.1789,
+  "lon": -1.8262,
+  "by": {
+    "name": "MeltTheManual",
+    "url": "https://github.com/MeltTheManual"
+  },
+  "play": "https://meltthemanual.github.io/stonehenge-solstice/",
+  "source": "https://github.com/MeltTheManual/stonehenge-solstice",
+  "license": "MIT",
+  "commit": "fa8720e58d437c9aee07043b21b7658d536e669e",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

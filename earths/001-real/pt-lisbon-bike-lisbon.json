@@ -1,0 +1,16 @@
+{
+  "title": "Bike Lisbon",
+  "city": "Lisbon",
+  "country": "PT",
+  "lat": 38.7075,
+  "lon": -9.1365,
+  "by": {
+    "name": "drcollect",
+    "url": "https://github.com/drcollect"
+  },
+  "play": "https://drcollect.github.io/bike-lisbon/",
+  "source": "https://github.com/drcollect/bike-lisbon",
+  "license": "MIT",
+  "commit": "fb90549aa2f5b703eea88e360f9db6485a3380e3",
+  "added": "2027-01-02"
+}

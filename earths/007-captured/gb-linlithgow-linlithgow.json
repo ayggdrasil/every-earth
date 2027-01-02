@@ -1,0 +1,14 @@
+{
+  "title": "Linlithgow Palace",
+  "city": "Linlithgow",
+  "country": "GB",
+  "lat": 55.9786,
+  "lon": -3.6012,
+  "by": {
+    "name": "Historic Environment Scotland",
+    "url": "https://sketchfab.com/HistoricEnvironmentScotland"
+  },
+  "play": "https://sketchfab.com/3d-models/none-4021c380a70d4770a027c40f01db0fa7",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

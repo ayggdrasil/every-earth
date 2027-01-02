@@ -1,0 +1,17 @@
+{
+  "title": "Taj Mahal, an interactive journey",
+  "city": "Agra",
+  "country": "IN",
+  "lat": 27.1751,
+  "lon": 78.0421,
+  "by": {
+    "name": "aryamthecodebreaker",
+    "url": "https://github.com/aryamthecodebreaker"
+  },
+  "play": "https://open-taj-mahal-3d.vercel.app",
+  "source": "https://github.com/aryamthecodebreaker/open-taj-mahal-3d",
+  "license": "MIT",
+  "commit": "abf9df2a1aec0ab417baec1806572e8476e1b357",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

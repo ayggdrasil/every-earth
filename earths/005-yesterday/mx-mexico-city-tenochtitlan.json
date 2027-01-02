@@ -1,0 +1,20 @@
+{
+  "title": "Tenochtitlan and Mexico City",
+  "city": "Mexico City",
+  "country": "MX",
+  "lat": 19.4326,
+  "lon": -99.1332,
+  "by": {
+    "name": "CoyStan",
+    "url": "https://github.com/CoyStan"
+  },
+  "play": "https://coystan.github.io/cdmx-time-travel-eagle/",
+  "source": "https://github.com/CoyStan/cdmx-time-travel-eagle",
+  "license": "MIT",
+  "commit": "feb32ca8c637dea511e387c020c879d8ffc04289",
+  "years": [
+    1519,
+    1519
+  ],
+  "added": "2027-01-02"
+}

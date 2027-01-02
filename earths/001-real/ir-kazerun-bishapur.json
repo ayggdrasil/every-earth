@@ -1,0 +1,17 @@
+{
+  "title": "Bishapur",
+  "city": "Kazerun",
+  "country": "IR",
+  "lat": 29.7775,
+  "lon": 51.5703,
+  "by": {
+    "name": "orapom",
+    "url": "https://github.com/orapom"
+  },
+  "play": "https://orapom.github.io/iran-scenes/bishapur/",
+  "source": "https://github.com/orapom/iran-scenes",
+  "license": "CC0-1.0",
+  "commit": "f1fe99cde3befcf0acac5a407422689c4cdbe4c0",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

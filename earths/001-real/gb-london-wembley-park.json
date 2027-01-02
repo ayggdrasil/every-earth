@@ -1,0 +1,16 @@
+{
+  "title": "Wembley Park",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.5588,
+  "lon": -0.2817,
+  "by": {
+    "name": "Parth Maheshwari",
+    "url": "https://github.com/parthpm"
+  },
+  "play": "https://parthpm.github.io/wembley-park-3d/",
+  "source": "https://github.com/parthpm/wembley-park-3d",
+  "license": null,
+  "commit": "5bc381dbae7b7462813115f536436d6eba36e523",
+  "added": "2027-01-02"
+}

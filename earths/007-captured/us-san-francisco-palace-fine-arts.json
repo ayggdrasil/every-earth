@@ -1,0 +1,14 @@
+{
+  "title": "Palace of Fine Arts",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.8029,
+  "lon": -122.4484,
+  "by": {
+    "name": "Vincent Woo",
+    "url": "https://superspl.at/user/vwoo"
+  },
+  "play": "https://superspl.at/scene/b13d1c15",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

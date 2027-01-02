@@ -8,7 +8,7 @@ const read = p => JSON.parse(readFileSync(join(root, p), 'utf8'));
 const https = u => { try { return new URL(u).protocol === 'https:'; } catch { return false; } };
 const colour = /^#[0-9a-f]{6}$/;
 const LOOK = ['ground', 'ink', 'ocean', 'land', 'built', 'tower', 'empty'];
-const FIELDS = ['title', 'city', 'country', 'lat', 'lon', 'by', 'play', 'source', 'license', 'commit', 'note', 'years', 'added', 'preserve'];
+const FIELDS = ['title', 'city', 'country', 'lat', 'lon', 'by', 'play', 'source', 'license', 'commit', 'note', 'years', 'scope', 'added', 'preserve'];
 
 export function checkWork(w) {
   const e = [];
@@ -27,6 +27,8 @@ export function checkWork(w) {
   if (w.note !== undefined && (typeof w.note !== 'object' || !w.note?.en || Object.values(w.note).some(n => typeof n !== 'string' || n.length > 200))) e.push('"note" needs an "en" line, each line up to 200 characters');
   if (!/^\d{4}-\d\d-\d\d$/.test(w.added)) e.push('"added" must be a date such as "2027-01-01"');
   if (w.years !== undefined && !(Array.isArray(w.years) && w.years.length === 2 && w.years.every(y => Number.isInteger(y) && y !== 0 && y >= -10000 && y <= 2100) && w.years[0] <= w.years[1])) e.push('"years" must be the first and last year shown, such as [79, 79] or [-575, -575] for 575 BC');
+  if (w.scope !== undefined && w.scope !== 'landmark') e.push('"scope" can only be "landmark", for one building or site rather than a city');
+  if (/NAME OF THE WORK|WHERE-IT-OPENS|MAKER/.test(JSON.stringify([w.title, w.by, w.play, w.source]))) e.push('replace the words in capitals, or delete the lines you do not need');
   for (const k of Object.keys(w)) if (!FIELDS.includes(k)) e.push(`unknown field "${k}"`);
   return e;
 }
@@ -48,7 +50,7 @@ export function load() {
     if (earths.some(e => e.number === earth.number)) errors.push(`earths/${dir}: Earth-${earth.number} already exists`);
     for (const k of ['name', 'rule']) if (!earth[k]?.en) errors.push(`earths/${dir}: "${k}.en" is missing`);
     for (const k of LOOK) if (!colour.test(earth.look?.[k])) errors.push(`earths/${dir}: "look.${k}" must be a colour such as "#1d6fd8"`);
-    earths.push(earth);
+    earths.push({ dir, ...earth });
     for (const f of readdirSync(join(root, 'earths', dir)).sort()) {
       if (f === 'earth.json') continue;
       const at = `earths/${dir}/${f}`, id = f.replace(/\.json$/, '');

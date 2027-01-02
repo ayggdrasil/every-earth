@@ -1,0 +1,13 @@
+{
+  "title": "Ride Around SF",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.792,
+  "lon": -122.4075,
+  "by": {
+    "name": "asadbek",
+    "url": "https://x.com/asadbek"
+  },
+  "play": "https://ridearoundsf.com",
+  "added": "2027-01-02"
+}

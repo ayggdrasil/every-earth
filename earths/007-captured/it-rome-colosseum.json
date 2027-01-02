@@ -1,0 +1,14 @@
+{
+  "title": "The Colosseum",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.8902,
+  "lon": 12.4922,
+  "by": {
+    "name": "Néstor F. Marqués",
+    "url": "https://sketchfab.com/NestorMarques"
+  },
+  "play": "https://sketchfab.com/3d-models/none-544c64b6445e4899a17350c949b7766a",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

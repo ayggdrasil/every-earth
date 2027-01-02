@@ -1,0 +1,17 @@
+{
+  "title": "Venkateswara Temple",
+  "city": "Tirumala",
+  "country": "IN",
+  "lat": 13.6833,
+  "lon": 79.3474,
+  "by": {
+    "name": "amananandrai",
+    "url": "https://github.com/amananandrai/monuments-of-india"
+  },
+  "play": "https://monuments-of-india-nu.vercel.app/#tirumala-venkateswara-temple",
+  "source": "https://github.com/amananandrai/monuments-of-india",
+  "license": "MIT",
+  "commit": "eb3832215a77e8b137836dbc901dcddac89e4025",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

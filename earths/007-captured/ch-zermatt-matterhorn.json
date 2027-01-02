@@ -1,0 +1,14 @@
+{
+  "title": "The Matterhorn",
+  "city": "Zermatt",
+  "country": "CH",
+  "lat": 45.9766,
+  "lon": 7.6585,
+  "by": {
+    "name": "Pix4D SA.",
+    "url": "https://sketchfab.com/pix4d"
+  },
+  "play": "https://sketchfab.com/3d-models/none-a4fac92f8b6044fe94eafad0b009e625",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,14 @@
+{
+  "title": "The Forum",
+  "city": "Pompeii",
+  "country": "IT",
+  "lat": 40.7495,
+  "lon": 14.4848,
+  "by": {
+    "name": "CyArk",
+    "url": "https://superspl.at/user/cyark1"
+  },
+  "play": "https://superspl.at/scene/93845a93",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

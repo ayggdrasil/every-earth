@@ -1,0 +1,14 @@
+{
+  "title": "Jedburgh Abbey",
+  "city": "Jedburgh",
+  "country": "GB",
+  "lat": 55.4766,
+  "lon": -2.5548,
+  "by": {
+    "name": "Historic Environment Scotland",
+    "url": "https://sketchfab.com/HistoricEnvironmentScotland"
+  },
+  "play": "https://sketchfab.com/3d-models/none-9a170535ab67421f89464e4c1ab96f75",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

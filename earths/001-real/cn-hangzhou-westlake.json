@@ -1,0 +1,17 @@
+{
+  "title": "Westlake University",
+  "city": "Hangzhou",
+  "country": "CN",
+  "lat": 30.1347,
+  "lon": 120.0757,
+  "by": {
+    "name": "Tesla-SHT",
+    "url": "https://github.com/Tesla-SHT"
+  },
+  "play": "https://tesla-sht.github.io/westlake-yungu-3d/",
+  "source": "https://github.com/Tesla-SHT/westlake-yungu-3d",
+  "license": null,
+  "commit": "06ec68f16b677fafffaa212f86143764e2c42039",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

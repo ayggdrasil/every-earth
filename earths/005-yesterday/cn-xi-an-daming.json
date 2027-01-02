@@ -1,0 +1,17 @@
+{
+  "title": "Daming Palace",
+  "city": "Xi'an",
+  "country": "CN",
+  "lat": 34.2936,
+  "lon": 108.9597,
+  "by": {
+    "name": "Glen Gao",
+    "url": "https://github.com/glengao1222"
+  },
+  "play": "https://glengao1222.github.io/gongque-millennium-community/local-index.html",
+  "years": [
+    663,
+    896
+  ],
+  "added": "2027-01-02"
+}

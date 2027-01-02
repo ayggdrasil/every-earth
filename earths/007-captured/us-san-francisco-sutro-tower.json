@@ -1,0 +1,14 @@
+{
+  "title": "Sutro Tower",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.7552,
+  "lon": -122.4528,
+  "by": {
+    "name": "Vincent Woo",
+    "url": "https://vincentwoo.com/"
+  },
+  "play": "https://vincentwoo.com/3d/sutro_tower",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

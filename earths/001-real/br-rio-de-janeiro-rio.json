@@ -1,0 +1,17 @@
+{
+  "title": "Christ the Redeemer",
+  "city": "Rio de Janeiro",
+  "country": "BR",
+  "lat": -22.9519,
+  "lon": -43.2105,
+  "by": {
+    "name": "Jesús Gabriel Ahumada",
+    "url": "https://jesusgabriel.dev/"
+  },
+  "play": "https://visitcivitas.com/rio-de-janeiro",
+  "source": "https://github.com/jesusgabri3l/civitas",
+  "license": "MIT",
+  "commit": "c2033178ee0c407e33fa1bd26f6cc6865e142e71",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

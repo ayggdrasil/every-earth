@@ -1,0 +1,13 @@
+{
+  "title": "Ride around Jerusalem",
+  "city": "Jerusalem",
+  "country": "IL",
+  "lat": 31.7767,
+  "lon": 35.2345,
+  "by": {
+    "name": "Hod",
+    "url": "https://x.com/HodTzdaka"
+  },
+  "play": "https://jerusalem3d.com/",
+  "added": "2027-01-02"
+}

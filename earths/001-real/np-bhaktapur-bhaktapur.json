@@ -1,0 +1,17 @@
+{
+  "title": "Bhaktapur Durbar Square",
+  "city": "Bhaktapur",
+  "country": "NP",
+  "lat": 27.6722,
+  "lon": 85.4281,
+  "by": {
+    "name": "Basilisk2061",
+    "url": "https://github.com/Basilisk2061"
+  },
+  "play": "https://bhaktapurxr.basilisk2061.workers.dev",
+  "source": "https://github.com/Basilisk2061/BhaktapurXR",
+  "license": null,
+  "commit": "5539f486fdea71183b5843843a1a5121a7c2aeb0",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}
