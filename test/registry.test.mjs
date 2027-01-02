@@ -17,7 +17,7 @@ test('bad works are refused', () => {
 });
 test('a landmark passes', () => assert.deepEqual(checkWork({ ...good, scope: 'landmark' }), []));
 test('distance', () => assert.ok(Math.abs(km(37.5665, 126.978, 35.1796, 129.0756) - 325) < 5));
-test('link verdicts', () => assert.deepEqual([200, 301, 403, 429, 404, 503, 0].map(verdict), ['ok', 'ok', null, null, 'down', 'down', 'down']));
+test('link verdicts', () => assert.deepEqual([200, 301, 403, 429, 402, 404, 503, 0].map(verdict), ['ok', 'ok', null, null, 'down', 'down', 'down', 'down']));
 test('status keeps the first date and clears on recovery', () => {
   assert.deepEqual(merge({ play: 'down', since: '2027-01-01' }, { play: 'down', source: 'ok' }, '2027-02-01'), { play: 'down', since: '2027-01-01' });
   assert.equal(merge({ play: 'down', since: '2027-01-01' }, { play: 'ok', source: 'ok' }, '2027-02-01'), undefined);

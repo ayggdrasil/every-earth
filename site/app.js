@@ -206,7 +206,7 @@ function card() {
     if (s.play === 'down') d.append(el('p', { className: 'gone', textContent: t().down }));
     if (s.unsafe) d.append(el('p', { className: 'gone', textContent: t().unsafe }));
     const g = el('div', { className: 'go' }), flag = el('button', { type: 'button', className: 'flag', textContent: t().report }); flag.onclick = () => report(x);
-    if (x.play && !s.unsafe) g.append(away(x.play, t().open, 'main')); if (x.source && s.source !== 'gone' && !s.unsafe) g.append(away(x.source, t().src)); g.append(flag); d.append(g); c.append(d);
+    if (x.play && s.play !== 'down' && !s.unsafe) g.append(away(x.play, t().open, 'main')); if (x.source && s.source !== 'gone' && !s.unsafe) g.append(away(x.source, t().src)); g.append(flag); d.append(g); c.append(d);
   }
   if (!w.length) c.append(el('div', { className: 'work' }, el('p', { textContent: t().none(nameOf(p), e.number) })));
   c.append(el('div', { className: 'go' }, link(propose(p), w.length ? t().add : t().claim, w.length ? '' : 'main'), link(dm, t().dm)), el('p', { className: 'how', textContent: t().how(threads) }));

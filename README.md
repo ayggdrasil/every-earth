@@ -22,7 +22,7 @@ Anyone can, in either of two ways.
 
 **By pull request.** Open the city on [the globe](https://ayggdrasil.github.io/every-earth/) and press *Add by pull request*. GitHub opens a file that is already filled in; replace the words in capitals and propose it. GitHub makes the fork for you. By hand, it is one new file, `earths/<earth>/<country>-<city>-<name>.json`. A check says on the file itself what to fix.
 
-**By Threads DM.** No GitHub account? Send the link to [@adhd.po](https://www.threads.com/@adhd.po) with the city and the maker's name.
+**By Threads DM.** No GitHub account? Send the link to [@adhdpo](https://www.threads.com/@adhdpo) with the city and the maker's name.
 
 ```json
 {
@@ -50,7 +50,7 @@ Add a folder with the next free number and an `earth.json` holding its name, its
 ## How cities are kept from disappearing
 
 - **By default a work is only linked**, with its maker named. Nothing is copied.
-- **`npm run links`** asks every address weekly whether it still answers. What is missing stays on the globe, marked as gone.
+- **`npm run links`** asks every address weekly whether it still answers. What is missing stays on the globe, marked as gone and without its link.
 - **`npm run preserve`** keeps a copy, at the recorded commit, of works whose licence allows it. Works with no licence are never copied. Makers can opt out with `"preserve": false`, and can ask for their entry to be changed or removed.
 
 ## Safety
@@ -59,7 +59,7 @@ Works open on their makers' own sites, which nobody here runs, so nothing can pr
 
 - Before a link leaves for a maker's site, the globe says so and asks you not to sign in, pay or connect a wallet.
 - **`npm run safety`** looks every address up weekly in Cloudflare's malware-blocking DNS and the OpenPhish community feed. A listed work keeps its place but loses its links until a person clears it. New or unlisted bad sites can slip through.
-- *Report* on any work opens a public issue or a Threads DM to [@adhd.po](https://www.threads.com/@adhd.po).
+- *Report* on any work opens a public issue or a Threads DM to [@adhdpo](https://www.threads.com/@adhdpo).
 - A pull request from outside that touches anything but new city files, edits an existing entry or links to a listed address gets a warning comment, the label *needs a look* and a red mark. Nothing in it is executed by that check.
 
 ## Many versions of one city

@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 import { load, root } from './registry.mjs';
 
 // 'ok', 'down', or null when the answer proves nothing (blocked, rate limited, sign-in wall).
-export const verdict = code => code >= 200 && code < 400 ? 'ok' : [404, 410, 451].includes(code) || code >= 500 ? 'down' : code ? null : 'down';
+export const verdict = code => code >= 200 && code < 400 ? 'ok' : [402, 404, 410, 451].includes(code) || code >= 500 ? 'down' : code ? null : 'down';
 // Keeps the date a problem was first seen, and forgets it once the address answers again.
 export function merge(old = {}, now, today) {
   const out = {};
