@@ -1,0 +1,16 @@
+{
+  "title": "Guangzhou 3D",
+  "city": "Guangzhou",
+  "country": "CN",
+  "lat": 23.147,
+  "lon": 113.323,
+  "by": {
+    "name": "Tsdsj",
+    "url": "https://github.com/Tsdsj"
+  },
+  "play": "https://tsdsj.github.io/guangzhou-3d/",
+  "source": "https://github.com/Tsdsj/guangzhou-3d",
+  "license": null,
+  "commit": "8e985efd338e85692b78c28c163c77e3daf08342",
+  "added": "2027-01-02"
+}

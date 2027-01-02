@@ -1,0 +1,19 @@
+{
+  "title": "Nyelip! TB Simatupang",
+  "city": "Jakarta",
+  "country": "ID",
+  "lat": -6.172,
+  "lon": 106.827,
+  "by": {
+    "name": "Dhany Indraswara"
+  },
+  "play": "https://insyntive.com/tbsimatupang",
+  "reaction": {
+    "count": 1400000,
+    "unit": "players",
+    "on": "detikInet",
+    "url": "https://inet.detik.com/games-news/d-8818498/mengulik-game-nyelip-yang-viral-bikinnya-tak-hanya-mengandalkan-ai",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

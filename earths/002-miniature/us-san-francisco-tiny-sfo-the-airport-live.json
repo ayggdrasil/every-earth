@@ -1,0 +1,21 @@
+{
+  "title": "Tiny SFO, the airport live",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.6213,
+  "lon": -122.379,
+  "by": {
+    "name": "eiiot",
+    "url": "https://github.com/eiiot"
+  },
+  "play": "https://tinysfo.com/",
+  "scope": "landmark",
+  "reaction": {
+    "count": 634,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://launchindex.ai/breakouts/tiny-sfo",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

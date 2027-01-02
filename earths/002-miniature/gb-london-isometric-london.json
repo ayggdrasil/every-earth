@@ -1,0 +1,15 @@
+{
+  "title": "Isometric London",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.502,
+  "lon": -0.119,
+  "by": {
+    "name": "arikhanacademic-cpu"
+  },
+  "play": "https://arikhanacademic-cpu.github.io/isometric-london/",
+  "source": "https://github.com/arikhanacademic-cpu/isometric-london",
+  "license": null,
+  "commit": "24667b4266e0fe278a03288b1af0d5209d9d26b3",
+  "added": "2027-01-02"
+}

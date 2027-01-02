@@ -1,0 +1,15 @@
+{
+  "title": "Valdrada",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "mkturkcan",
+    "url": "https://github.com/mkturkcan"
+  },
+  "source": "https://github.com/mkturkcan/valdrada",
+  "license": "MIT",
+  "commit": "30009f588ae152f3e193cea253b10b42450b7a00",
+  "added": "2027-01-02"
+}

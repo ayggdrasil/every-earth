@@ -1,0 +1,12 @@
+{
+  "title": "Isometric LA",
+  "city": "Los Angeles",
+  "country": "US",
+  "lat": 33.992,
+  "lon": -118.182,
+  "by": {
+    "name": "William Gibson"
+  },
+  "play": "https://isometric.la/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Pixel Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "lat": 52.524,
+  "lon": 13.4,
+  "by": {
+    "name": "Rupert Hoffschmidt-McDonnell"
+  },
+  "play": "https://pixelberlin.com/",
+  "added": "2027-01-02"
+}

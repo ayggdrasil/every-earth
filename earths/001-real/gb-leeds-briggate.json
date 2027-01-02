@@ -1,0 +1,12 @@
+{
+  "title": "Briggate",
+  "city": "Leeds",
+  "country": "GB",
+  "lat": 53.8,
+  "lon": -1.549,
+  "by": {
+    "name": "briggate"
+  },
+  "play": "https://briggate.vercel.app/",
+  "added": "2027-01-02"
+}

@@ -9,5 +9,12 @@
     "url": "https://x.com/anmoltukrel"
   },
   "play": "https://bikenyc.netlify.app/",
+  "reaction": {
+    "count": 3900000,
+    "unit": "views",
+    "on": "X",
+    "url": "https://www.aigamer.gg/games/bike-around-nyc",
+    "seen": "2027-01-02"
+  },
   "added": "2027-01-02"
 }

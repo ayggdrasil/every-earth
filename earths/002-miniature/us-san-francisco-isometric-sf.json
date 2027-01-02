@@ -1,0 +1,19 @@
+{
+  "title": "Isometric SF",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.769,
+  "lon": -122.417,
+  "by": {
+    "name": "Justin Chavez"
+  },
+  "play": "https://isometricsf.com/",
+  "reaction": {
+    "count": 257,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50487228",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

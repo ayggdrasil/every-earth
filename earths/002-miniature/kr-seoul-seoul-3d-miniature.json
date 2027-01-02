@@ -1,0 +1,15 @@
+{
+  "title": "Seoul 3D Miniature",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.568,
+  "lon": 126.998,
+  "by": {
+    "name": "taekie",
+    "url": "https://github.com/taekie"
+  },
+  "source": "https://github.com/taekie/seoul-3d",
+  "license": null,
+  "commit": "d6f3e3f732c722c15ac14c4e43ce6cc2c2401cad",
+  "added": "2027-01-02"
+}

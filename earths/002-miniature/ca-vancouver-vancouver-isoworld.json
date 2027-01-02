@@ -1,0 +1,12 @@
+{
+  "title": "Vancouver isoworld",
+  "city": "Vancouver",
+  "country": "CA",
+  "lat": 49.275,
+  "lon": -123.124,
+  "by": {
+    "name": "Daniel"
+  },
+  "play": "https://vancouver.isoworld.xyz/",
+  "added": "2027-01-02"
+}

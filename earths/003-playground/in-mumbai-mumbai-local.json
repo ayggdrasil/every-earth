@@ -1,0 +1,13 @@
+{
+  "title": "Mumbai Local",
+  "city": "Mumbai",
+  "country": "IN",
+  "lat": 19.019,
+  "lon": 72.855,
+  "by": {
+    "name": "Swapnil Dubey",
+    "url": "https://x.com/swpnldubey"
+  },
+  "play": "https://mumbai-local-game.vercel.app/",
+  "added": "2027-01-02"
+}

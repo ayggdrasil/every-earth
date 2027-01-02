@@ -1,0 +1,16 @@
+{
+  "title": "UGA campus, isometric",
+  "city": "Athens",
+  "country": "US",
+  "lat": 33.948,
+  "lon": -83.377,
+  "by": {
+    "name": "Brendan Sudol"
+  },
+  "play": "https://brendansudol.github.io/uga-iso-campus/",
+  "source": "https://github.com/brendansudol/uga-iso-campus",
+  "license": null,
+  "commit": "811ea04f9ee8d3d64db4291aba8c7d76c6ae0d17",
+  "scope": "landmark",
+  "added": "2027-01-02"
+}

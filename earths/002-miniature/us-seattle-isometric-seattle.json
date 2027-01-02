@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Seattle",
+  "city": "Seattle",
+  "country": "US",
+  "lat": 47.572,
+  "lon": -122.342,
+  "by": {
+    "name": "Dylan Martin"
+  },
+  "play": "https://isometricseattle.fun/",
+  "added": "2027-01-02"
+}

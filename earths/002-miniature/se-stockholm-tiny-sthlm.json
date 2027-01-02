@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Sthlm",
+  "city": "Stockholm",
+  "country": "SE",
+  "lat": 59.353,
+  "lon": 18.095,
+  "by": {
+    "name": "Audrius"
+  },
+  "play": "https://tinysthlm.com/",
+  "added": "2027-01-02"
+}

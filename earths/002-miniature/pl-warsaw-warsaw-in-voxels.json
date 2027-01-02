@@ -1,0 +1,19 @@
+{
+  "title": "Warsaw in voxels",
+  "city": "Warsaw",
+  "country": "PL",
+  "lat": 52.252,
+  "lon": 20.998,
+  "by": {
+    "name": "Piotr Migdał"
+  },
+  "play": "https://p.migdal.pl/warsaw-vibe-voxel/",
+  "reaction": {
+    "count": 328,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50339221",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

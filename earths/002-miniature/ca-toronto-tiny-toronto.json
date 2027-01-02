@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Toronto",
+  "city": "Toronto",
+  "country": "CA",
+  "lat": 43.702,
+  "lon": -79.422,
+  "by": {
+    "name": "Ahmed Nadar"
+  },
+  "play": "https://tinytoronto.ca/",
+  "added": "2027-01-02"
+}

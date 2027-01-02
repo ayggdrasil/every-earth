@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Rome",
+  "city": "Rome",
+  "country": "IT",
+  "lat": 41.898,
+  "lon": 12.481,
+  "by": {
+    "name": "Dr Ozgur Kesici"
+  },
+  "play": "https://tinyrome.com/",
+  "added": "2027-01-02"
+}

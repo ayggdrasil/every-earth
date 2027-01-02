@@ -1,0 +1,16 @@
+{
+  "title": "Mini Tokyo 3D",
+  "city": "Tokyo",
+  "country": "JP",
+  "lat": 35.687,
+  "lon": 139.749,
+  "by": {
+    "name": "nagix",
+    "url": "https://github.com/nagix"
+  },
+  "play": "https://minitokyo3d.com/",
+  "source": "https://github.com/nagix/mini-tokyo-3d",
+  "license": "MIT",
+  "commit": "aad9e63a8cb6ab7ff148814276fc43c885e3bf4b",
+  "added": "2027-01-02"
+}

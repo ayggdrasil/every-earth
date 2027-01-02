@@ -55,7 +55,13 @@ Add a folder with the next free number and an `earth.json` holding its name, its
 
 ## Many versions of one city
 
-They all stay, ranked by the GitHub stars of their source repository. The count is refreshed weekly. A work with no public repository has no count and comes last.
+They all stay, and the best received come first, in the city and in the list of cities. Two things count: the GitHub stars of the source repository, refreshed weekly, and one public `reaction` number with the page that shows it:
+
+```json
+"reaction": { "count": 1325, "unit": "points", "on": "Hacker News", "url": "https://news.ycombinator.com/item?id=46721802", "seen": "2027-01-02" }
+```
+
+Units are not equal, so 1 star counts as 1 upvote (`points`), 20 `likes`, 200 `players` or 2,000 `views`. These rates are a judgement, kept in `site/rank.js`. Works nobody has counted come last. Fetched numbers can be wrong or out of date; corrections are welcome.
 
 ## The challenge
 
@@ -75,6 +81,7 @@ npm run build   # writes dist/index.html, a single page that opens by itself
 - [Awesome Slop Cities](https://github.com/zz85/slop-cities) by zz85, where many of the first entries were found. Only names, makers, links and coordinates are used.
 - [Rebuilt Earth](https://rebuilt-earth.pages.dev/) by cosmicparadox11, a globe of realistic places, where nearly all of Earth-007 and many landmarks were found. Only names, makers, links and coordinates are used.
 - [Slop Cities](https://github.com/huangyingting/slop-cities-globe), many cities in one engine.
+- [Isometric Map Finder](https://10015.io/tools/isometric-map-finder), [Isometric Cities](https://isometriccities.com/) and [CityHop](https://cityhop.vercel.app/), where many of Earth-002's maps and other works were found. Only names, makers and links are used.
 - Maps and city list: [Natural Earth](https://www.naturalearthdata.com/), public domain.
 
 The code is MIT. Each city belongs to its maker, under its own licence.

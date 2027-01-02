@@ -1,0 +1,19 @@
+{
+  "title": "Melbourne in 3D, live",
+  "city": "Melbourne",
+  "country": "AU",
+  "lat": -37.818,
+  "lon": 144.973,
+  "by": {
+    "name": "imshuhao"
+  },
+  "play": "https://melb.now/",
+  "reaction": {
+    "count": 144,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51099219",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

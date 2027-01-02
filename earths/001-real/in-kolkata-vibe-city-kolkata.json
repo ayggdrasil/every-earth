@@ -1,0 +1,15 @@
+{
+  "title": "Vibe City Kolkata",
+  "city": "Kolkata",
+  "country": "IN",
+  "lat": 22.497,
+  "lon": 88.323,
+  "by": {
+    "name": "shreyaghorui222004",
+    "url": "https://github.com/shreyaghorui222004"
+  },
+  "source": "https://github.com/shreyaghorui222004/vibe-city",
+  "license": null,
+  "commit": "6430782c71349ce09f5e2f1ea9d9434fcfa6c3b1",
+  "added": "2027-01-02"
+}

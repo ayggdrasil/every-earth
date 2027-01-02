@@ -1,0 +1,13 @@
+{
+  "title": "GTA Barcelona",
+  "city": "Barcelona",
+  "country": "ES",
+  "lat": 41.385,
+  "lon": 2.181,
+  "by": {
+    "name": "DavidHolarte",
+    "url": "https://x.com/DavidHolarte"
+  },
+  "play": "https://bcn-drift.pages.dev/",
+  "added": "2027-01-02"
+}

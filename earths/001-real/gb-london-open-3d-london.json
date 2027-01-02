@@ -1,0 +1,19 @@
+{
+  "title": "Open 3D London",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.502,
+  "lon": -0.119,
+  "by": {
+    "name": "Max Harrison"
+  },
+  "play": "https://open-3d-london.maxharrison.me/",
+  "reaction": {
+    "count": 9,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51073855",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

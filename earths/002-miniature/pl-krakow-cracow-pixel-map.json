@@ -1,0 +1,12 @@
+{
+  "title": "Cracow Pixel Map",
+  "city": "Kraków",
+  "country": "PL",
+  "lat": 50.061,
+  "lon": 19.937,
+  "by": {
+    "name": "Michał Pietralik"
+  },
+  "play": "https://cracowpixelmap.com/",
+  "added": "2027-01-02"
+}

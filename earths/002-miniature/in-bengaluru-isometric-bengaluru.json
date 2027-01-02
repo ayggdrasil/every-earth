@@ -1,0 +1,15 @@
+{
+  "title": "Isometric Bengaluru",
+  "city": "Bengaluru",
+  "country": "IN",
+  "lat": 12.97,
+  "lon": 77.56,
+  "by": {
+    "name": "vinaydotblog"
+  },
+  "play": "https://vinaydotblog.github.io/isometric-bengaluru/",
+  "source": "https://github.com/vinaydotblog/isometric-bengaluru",
+  "license": null,
+  "commit": "20e3dc9bcb627af70112111b40d682fe195b3b49",
+  "added": "2027-01-02"
+}

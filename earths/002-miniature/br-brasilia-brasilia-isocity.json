@@ -1,0 +1,12 @@
+{
+  "title": "Brasília isocity",
+  "city": "Brasília",
+  "country": "BR",
+  "lat": -15.781,
+  "lon": -47.918,
+  "by": {
+    "name": "Igor Azevedo and Breno Kern"
+  },
+  "play": "https://brasilia.isocity.fyi/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Lütt Hamburg",
+  "city": "Hamburg",
+  "country": "DE",
+  "lat": 53.552,
+  "lon": 9.998,
+  "by": {
+    "name": "Michael Meierhoff"
+  },
+  "play": "https://luett-hamburg.de/",
+  "added": "2027-01-02"
+}

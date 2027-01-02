@@ -1,0 +1,12 @@
+{
+  "title": "Pixel Sydney",
+  "city": "Sydney",
+  "country": "AU",
+  "lat": -33.918,
+  "lon": 151.183,
+  "by": {
+    "name": "Grigory Frolov"
+  },
+  "play": "https://pixelsydney.com/",
+  "added": "2027-01-02"
+}

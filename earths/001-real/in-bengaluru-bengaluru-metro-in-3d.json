@@ -1,0 +1,12 @@
+{
+  "title": "Bengaluru Metro in 3D",
+  "city": "Bengaluru",
+  "country": "IN",
+  "lat": 12.97,
+  "lon": 77.56,
+  "by": {
+    "name": "bangalore-metro"
+  },
+  "play": "https://bangalore-metro.pages.dev/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Isometric Montréal",
+  "city": "Montréal",
+  "country": "CA",
+  "lat": 45.5,
+  "lon": -73.567,
+  "by": {
+    "name": "sam10155"
+  },
+  "play": "https://sam10155.github.io/isometric-cities/montreal/",
+  "source": "https://github.com/sam10155/isometric-cities",
+  "license": null,
+  "commit": "43e939595f1bce0082dc47fcb501bbfcc023ccf2",
+  "added": "2027-01-02"
+}

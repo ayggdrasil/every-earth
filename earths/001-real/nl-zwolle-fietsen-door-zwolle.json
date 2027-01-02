@@ -1,0 +1,13 @@
+{
+  "title": "Fietsen door Zwolle",
+  "city": "Zwolle",
+  "country": "NL",
+  "lat": 52.516,
+  "lon": 6.083,
+  "by": {
+    "name": "Explorator10",
+    "url": "https://x.com/Explorator10"
+  },
+  "play": "https://fietsendoorzwolle.nl/",
+  "added": "2027-01-02"
+}

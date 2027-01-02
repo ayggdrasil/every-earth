@@ -1,0 +1,12 @@
+{
+  "title": "Paris en pixels",
+  "city": "Paris",
+  "country": "FR",
+  "lat": 48.869,
+  "lon": 2.331,
+  "by": {
+    "name": "parisenpixels"
+  },
+  "play": "https://parisenpixels.fr/",
+  "added": "2027-01-02"
+}

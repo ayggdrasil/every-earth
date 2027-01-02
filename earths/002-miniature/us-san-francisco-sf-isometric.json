@@ -1,0 +1,12 @@
+{
+  "title": "SF, isometric",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.769,
+  "lon": -122.417,
+  "by": {
+    "name": "wolfie"
+  },
+  "play": "https://sfiso.wolfie.gg/",
+  "added": "2027-01-02"
+}

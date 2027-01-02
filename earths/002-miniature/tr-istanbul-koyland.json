@@ -1,0 +1,12 @@
+{
+  "title": "Köyland",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.107,
+  "lon": 29.008,
+  "by": {
+    "name": "Semih Silistre"
+  },
+  "play": "https://koyland.tr/",
+  "added": "2027-01-02"
+}

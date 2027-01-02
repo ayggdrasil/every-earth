@@ -10,7 +10,7 @@ const good = { title: 'Slop Seoul', city: 'Seoul', country: 'KR', lat: 37.5, lon
 test('the registry is valid', () => assert.deepEqual(load().errors, []));
 test('a good work passes', () => assert.deepEqual(checkWork(good), []));
 test('bad works are refused', () => {
-  for (const bad of [{ country: 'Korea' }, { lat: 120 }, { lon: '127' }, { by: {} }, { play: 'http://a.example/' }, { play: 'javascript:alert(1)' }, { play: undefined }, { commit: 'abc' }, { note: { ko: '안녕' } }, { extra: 1 }, { scope: 'city' }, { title: 'NAME OF THE WORK' }, { source: 'https://github.com/MAKER/REPOSITORY' }])
+  for (const bad of [{ country: 'Korea' }, { lat: 120 }, { lon: '127' }, { by: {} }, { play: 'http://a.example/' }, { play: 'javascript:alert(1)' }, { play: undefined }, { commit: 'abc' }, { note: { ko: '안녕' } }, { extra: 1 }, { scope: 'city' }, { reaction: { count: 5 } }, { reaction: { count: 5, unit: 'views', on: 'X', url: 'http://x.com/', seen: '2027-01-02' } }, { title: 'NAME OF THE WORK' }, { source: 'https://github.com/MAKER/REPOSITORY' }])
     assert.ok(checkWork({ ...good, ...bad }).length, JSON.stringify(bad));
 });
 test('a landmark passes', () => assert.deepEqual(checkWork({ ...good, scope: 'landmark' }), []));
@@ -37,5 +37,7 @@ test('years read well', () => {
   assert.equal(span([-575, -575], 'ko'), '기원전 575년'); assert.equal(span([79, 79], 'en'), 'AD 79'); assert.equal(ageSpan([1950, 1960], 'ko'), '1950~1959년');
 });
 test('ranking: most stars first, ties share a place, no count comes last', () => {
-  assert.deepEqual(ranked([{ title: 'a' }, { title: 'b', stars: 0 }, { title: 'c', stars: 9 }, { title: 'd', stars: 9 }, { title: 'e', stars: 2 }]).map(r => r.w.title + r.place), ['c1', 'd1', 'e3', 'bnull', 'anull']);
+  assert.deepEqual(ranked([{ title: 'a' }, { title: 'b', stars: 0 }, { title: 'c', stars: 9 }, { title: 'd', stars: 9 }, { title: 'e', stars: 2 }]).map(r => r.w.title + r.place), ['c1', 'd1', 'e3', 'anull', 'bnull']);
+  const r = (count, unit) => ({ reaction: { count, unit } });
+  assert.deepEqual(ranked([{ title: 'seen', ...r(4000, 'views') }, { title: 'played', ...r(4000, 'players') }, { title: 'starred', stars: 9 }]).map(x => x.w.title), ['played', 'starred', 'seen']);
 });

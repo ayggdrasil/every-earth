@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Lisbon",
+  "city": "Lisbon",
+  "country": "PT",
+  "lat": 38.725,
+  "lon": -9.147,
+  "by": {
+    "name": "Fernando Amaral"
+  },
+  "play": "https://tinylisbon.com/",
+  "added": "2027-01-02"
+}

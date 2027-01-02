@@ -1,0 +1,12 @@
+{
+  "title": "Tiny SP",
+  "city": "São Paulo",
+  "country": "BR",
+  "lat": -23.557,
+  "lon": -46.627,
+  "by": {
+    "name": "Lucas Guerras"
+  },
+  "play": "https://tinysp.vercel.app/",
+  "added": "2027-01-02"
+}

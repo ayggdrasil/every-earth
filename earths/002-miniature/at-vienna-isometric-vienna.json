@@ -1,0 +1,13 @@
+{
+  "title": "Isometric Vienna",
+  "city": "Vienna",
+  "country": "AT",
+  "lat": 48.202,
+  "lon": 16.365,
+  "by": {
+    "name": "Isometric Cities",
+    "url": "https://isometriccities.com/"
+  },
+  "play": "https://isometriccities.com/maps/vienna/",
+  "added": "2027-01-02"
+}

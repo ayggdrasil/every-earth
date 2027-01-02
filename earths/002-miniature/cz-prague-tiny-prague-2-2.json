@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Prague",
+  "city": "Prague",
+  "country": "CZ",
+  "lat": 50.085,
+  "lon": 14.464,
+  "by": {
+    "name": "Aleš Sršeň"
+  },
+  "play": "https://tinyprague.srsen.me/",
+  "added": "2027-01-02"
+}

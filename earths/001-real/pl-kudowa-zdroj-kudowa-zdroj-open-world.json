@@ -1,0 +1,19 @@
+{
+  "title": "Kudowa-Zdrój open world",
+  "city": "Kudowa-Zdrój",
+  "country": "PL",
+  "lat": 50.443,
+  "lon": 16.244,
+  "by": {
+    "name": "Bartosz Kotrys"
+  },
+  "play": "https://kudowa-zdroj.kotrys.dev/",
+  "reaction": {
+    "count": 1000,
+    "unit": "players",
+    "on": "Quesma",
+    "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

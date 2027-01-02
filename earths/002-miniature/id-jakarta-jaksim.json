@@ -1,0 +1,16 @@
+{
+  "title": "JakSim",
+  "city": "Jakarta",
+  "country": "ID",
+  "lat": -6.172,
+  "lon": 106.827,
+  "by": {
+    "name": "alexandephilia",
+    "url": "https://github.com/alexandephilia"
+  },
+  "play": "https://jaksim-chi.vercel.app/",
+  "source": "https://github.com/alexandephilia/JakSim",
+  "license": "MIT",
+  "commit": "dc8f46d77480456005161fbe507603d5df3f0e4c",
+  "added": "2027-01-02"
+}

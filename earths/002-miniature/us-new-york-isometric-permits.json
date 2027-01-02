@@ -1,0 +1,16 @@
+{
+  "title": "Isometric permits",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "ziggy2socks",
+    "url": "https://github.com/ziggy2socks"
+  },
+  "play": "https://isometric-permits.vercel.app/",
+  "source": "https://github.com/ziggy2socks/isometric-permits",
+  "license": "MIT",
+  "commit": "e91e220059faa8265d3ff37f1427bc6f55abbae2",
+  "added": "2027-01-02"
+}

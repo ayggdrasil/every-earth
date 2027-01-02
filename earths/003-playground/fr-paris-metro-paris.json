@@ -1,0 +1,12 @@
+{
+  "title": "Métro Paris",
+  "city": "Paris",
+  "country": "FR",
+  "lat": 48.869,
+  "lon": 2.331,
+  "by": {
+    "name": "Thomas Ricouard"
+  },
+  "play": "https://metro-paris-simulator.openai.chatgpt.site/",
+  "added": "2027-01-02"
+}

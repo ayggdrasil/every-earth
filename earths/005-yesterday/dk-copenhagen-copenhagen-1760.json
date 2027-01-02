@@ -1,0 +1,17 @@
+{
+  "title": "Copenhagen 1760",
+  "city": "Copenhagen",
+  "country": "DK",
+  "lat": 55.676,
+  "lon": 12.568,
+  "by": {
+    "name": "Worldhood",
+    "url": "https://github.com/worldhood"
+  },
+  "play": "https://worldhood.org/?city=copenhagen-1760&start=nyhavn",
+  "years": [
+    1760,
+    1760
+  ],
+  "added": "2027-01-02"
+}

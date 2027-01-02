@@ -1,0 +1,15 @@
+{
+  "title": "Imperatriz em miniatura",
+  "city": "Imperatriz",
+  "country": "BR",
+  "lat": -5.526,
+  "lon": -47.476,
+  "by": {
+    "name": "expedito-barroso"
+  },
+  "play": "https://expedito-barroso.github.io/imperatriz-miniatura/",
+  "source": "https://github.com/expedito-barroso/imperatriz-miniatura",
+  "license": null,
+  "commit": "4e9489560a9356f06ae82d696c551a9b617eae1a",
+  "added": "2027-01-02"
+}

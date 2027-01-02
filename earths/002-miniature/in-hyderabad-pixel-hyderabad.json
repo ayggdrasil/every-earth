@@ -1,0 +1,16 @@
+{
+  "title": "Pixel Hyderabad",
+  "city": "Hyderabad",
+  "country": "IN",
+  "lat": 17.402,
+  "lon": 78.478,
+  "by": {
+    "name": "nutanc",
+    "url": "https://github.com/nutanc"
+  },
+  "play": "https://nutanc.github.io/pixel-hyderabad/",
+  "source": "https://github.com/nutanc/pixel-hyderabad",
+  "license": null,
+  "commit": "3721c3316bff69cfe7246b4683a3f0c60eab6440",
+  "added": "2027-01-02"
+}

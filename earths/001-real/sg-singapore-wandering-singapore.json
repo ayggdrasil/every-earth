@@ -1,0 +1,12 @@
+{
+  "title": "Wandering Singapore",
+  "city": "Singapore",
+  "country": "SG",
+  "lat": 1.295,
+  "lon": 103.854,
+  "by": {
+    "name": "wander-singapore"
+  },
+  "play": "https://wander-singapore.vercel.app/",
+  "added": "2027-01-02"
+}

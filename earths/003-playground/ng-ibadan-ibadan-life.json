@@ -1,0 +1,19 @@
+{
+  "title": "Ibadan Life",
+  "city": "Ibadan",
+  "country": "NG",
+  "lat": 7.382,
+  "lon": 3.928,
+  "by": {
+    "name": "David Oladeji"
+  },
+  "play": "https://ibadanlife.app/",
+  "reaction": {
+    "count": 6031,
+    "unit": "players",
+    "on": "Charge",
+    "url": "https://charge.africa/games-like-lagos-life/",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

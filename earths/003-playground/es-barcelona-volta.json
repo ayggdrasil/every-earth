@@ -1,0 +1,13 @@
+{
+  "title": "Volta",
+  "city": "Barcelona",
+  "country": "ES",
+  "lat": 41.385,
+  "lon": 2.181,
+  "by": {
+    "name": "Jan Carbonell",
+    "url": "https://x.com/ironcarbs"
+  },
+  "play": "https://tourbarcelona.live/",
+  "added": "2027-01-02"
+}

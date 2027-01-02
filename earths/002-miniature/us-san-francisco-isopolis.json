@@ -1,0 +1,20 @@
+{
+  "title": "Isopolis",
+  "city": "San Francisco",
+  "country": "US",
+  "lat": 37.769,
+  "lon": -122.417,
+  "by": {
+    "name": "nuwandavek",
+    "url": "https://github.com/nuwandavek"
+  },
+  "play": "https://sf.isopolis.city/",
+  "reaction": {
+    "count": 350,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=49149966",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

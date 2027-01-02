@@ -1,0 +1,12 @@
+{
+  "title": "SimRosario",
+  "city": "Rosario",
+  "country": "AR",
+  "lat": -32.949,
+  "lon": -60.668,
+  "by": {
+    "name": "Agustín Abraham"
+  },
+  "play": "https://urbagus.com/simrosario/",
+  "added": "2027-01-02"
+}

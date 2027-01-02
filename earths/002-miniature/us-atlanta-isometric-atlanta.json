@@ -1,0 +1,15 @@
+{
+  "title": "Isometric Atlanta",
+  "city": "Atlanta",
+  "country": "US",
+  "lat": 33.832,
+  "lon": -84.402,
+  "by": {
+    "name": "dgbenner"
+  },
+  "play": "https://dgbenner.github.io/isometric-atlanta/",
+  "source": "https://github.com/dgbenner/isometric-atlanta",
+  "license": "MIT",
+  "commit": "ec81ff120b2a6c97621ee61d68566096950c7d00",
+  "added": "2027-01-02"
+}

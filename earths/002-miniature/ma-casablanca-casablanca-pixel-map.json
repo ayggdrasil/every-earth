@@ -1,0 +1,15 @@
+{
+  "title": "Casablanca Pixel Map",
+  "city": "Casablanca",
+  "country": "MA",
+  "lat": 33.602,
+  "lon": -7.618,
+  "by": {
+    "name": "loumizhu"
+  },
+  "play": "https://loumizhu.github.io/casablanca-pixel-map/",
+  "source": "https://github.com/loumizhu/casablanca-pixel-map",
+  "license": "MIT",
+  "commit": "4e5b30b54ab76f81234fe9a9744b1b32b25ecb59",
+  "added": "2027-01-02"
+}

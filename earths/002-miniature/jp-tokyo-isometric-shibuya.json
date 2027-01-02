@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Shibuya",
+  "city": "Tokyo",
+  "country": "JP",
+  "lat": 35.687,
+  "lon": 139.749,
+  "by": {
+    "name": "Yoshiki Inoue"
+  },
+  "play": "https://isometric-shibuya.ino-yoshiki.workers.dev/",
+  "added": "2027-01-02"
+}

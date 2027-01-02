@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Seoul",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.568,
+  "lon": 126.998,
+  "by": {
+    "name": "tinyseoul"
+  },
+  "play": "https://tinyseoul.com/",
+  "added": "2027-01-02"
+}

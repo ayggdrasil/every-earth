@@ -1,0 +1,19 @@
+{
+  "title": "MuniSim",
+  "city": "Buenos Aires",
+  "country": "AR",
+  "lat": -34.601,
+  "lon": -58.399,
+  "by": {
+    "name": "Luciano Ramagnano"
+  },
+  "play": "https://munisim.com.ar/",
+  "reaction": {
+    "count": 200000,
+    "unit": "players",
+    "on": "Particle News",
+    "url": "https://particle.news/story/hundreds-of-thousands-play-munisim-browser-game-that-lets-users-run-real-argentine-towns",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

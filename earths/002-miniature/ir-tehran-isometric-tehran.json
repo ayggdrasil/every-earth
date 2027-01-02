@@ -1,0 +1,15 @@
+{
+  "title": "Isometric Tehran",
+  "city": "Tehran",
+  "country": "IR",
+  "lat": 35.674,
+  "lon": 51.422,
+  "by": {
+    "name": "Amirhossein Daraee"
+  },
+  "play": "https://amirdaraee.github.io/isometric-tehran/",
+  "source": "https://github.com/amirdaraee/isometric-tehran",
+  "license": "MIT",
+  "commit": "0dc95725e93297f33c4b90c42b52cbaa289b5a22",
+  "added": "2027-01-02"
+}

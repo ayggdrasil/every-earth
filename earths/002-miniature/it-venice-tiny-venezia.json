@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Venezia",
+  "city": "Venice",
+  "country": "IT",
+  "lat": 45.438,
+  "lon": 12.327,
+  "by": {
+    "name": "Max Rohowsky"
+  },
+  "play": "https://tiny-venezia.vercel.app/",
+  "added": "2027-01-02"
+}

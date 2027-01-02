@@ -1,0 +1,16 @@
+{
+  "title": "Manhattan free roam",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "huangserva",
+    "url": "https://github.com/huangserva"
+  },
+  "play": "https://huangserva.github.io/manhattan-free-roam/",
+  "source": "https://github.com/huangserva/manhattan-free-roam",
+  "license": null,
+  "commit": "cd48cd22a2effe241184d7521f5c358027579631",
+  "added": "2027-01-02"
+}

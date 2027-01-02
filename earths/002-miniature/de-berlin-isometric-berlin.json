@@ -1,0 +1,16 @@
+{
+  "title": "Isometric Berlin",
+  "city": "Berlin",
+  "country": "DE",
+  "lat": 52.524,
+  "lon": 13.4,
+  "by": {
+    "name": "Klotzkette",
+    "url": "https://github.com/klotzkette"
+  },
+  "play": "https://klotzkette.github.io/isometric-berlin/",
+  "source": "https://github.com/Klotzkette/isometric-berlin",
+  "license": null,
+  "commit": "3f3e84c1aa7993f8609414ed846954519f9acb97",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,23 @@
+{
+  "title": "Isometric NYC",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "Andy Coenen",
+    "url": "https://x.com/_coenen"
+  },
+  "play": "https://isometric.nyc/",
+  "source": "https://github.com/cannoneyed/isometric-nyc",
+  "license": "MIT",
+  "commit": "008446357ec67512c4329d25edefb6c508c7b24d",
+  "reaction": {
+    "count": 1325,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=46721802",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

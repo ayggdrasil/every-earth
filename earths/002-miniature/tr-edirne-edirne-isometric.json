@@ -1,0 +1,15 @@
+{
+  "title": "Edirne, isometric",
+  "city": "Edirne",
+  "country": "TR",
+  "lat": 41.677,
+  "lon": 26.556,
+  "by": {
+    "name": "Burak Göl"
+  },
+  "play": "https://bozukartr.github.io/edirne-isometric/",
+  "source": "https://github.com/bozukartr/edirne-isometric",
+  "license": null,
+  "commit": "e7261ab52786d196aa71679ae109abb4e9e01ea4",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Brussels",
+  "city": "Brussels",
+  "country": "BE",
+  "lat": 50.835,
+  "lon": 4.331,
+  "by": {
+    "name": "tiny.brussels"
+  },
+  "play": "https://tiny.brussels/",
+  "added": "2027-01-02"
+}

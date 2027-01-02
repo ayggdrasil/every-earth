@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Detroit",
+  "city": "Detroit",
+  "country": "US",
+  "lat": 42.332,
+  "lon": -83.082,
+  "by": {
+    "name": "Gabriel"
+  },
+  "play": "https://tinydetroit.com/",
+  "added": "2027-01-02"
+}

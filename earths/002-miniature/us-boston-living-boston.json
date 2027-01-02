@@ -1,0 +1,16 @@
+{
+  "title": "Living Boston",
+  "city": "Boston",
+  "country": "US",
+  "lat": 42.332,
+  "lon": -71.072,
+  "by": {
+    "name": "RealMithrandir",
+    "url": "https://github.com/RealMithrandir"
+  },
+  "play": "https://boston.pja.fyi/",
+  "source": "https://github.com/RealMithrandir/living-boston",
+  "license": "MIT",
+  "commit": "a0ba8ba50f7724fda38c9d2cc91703f7df4dee53",
+  "added": "2027-01-02"
+}

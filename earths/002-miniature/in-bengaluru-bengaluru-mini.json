@@ -1,0 +1,12 @@
+{
+  "title": "Bengaluru mini",
+  "city": "Bengaluru",
+  "country": "IN",
+  "lat": 12.97,
+  "lon": 77.56,
+  "by": {
+    "name": "Rithvik"
+  },
+  "play": "https://blrmini.vercel.app/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,13 @@
+{
+  "title": "Isophilly",
+  "city": "Philadelphia",
+  "country": "US",
+  "lat": 40.002,
+  "lon": -75.172,
+  "by": {
+    "name": "h0rv",
+    "url": "https://github.com/h0rv"
+  },
+  "play": "https://isophilly.horv.co/",
+  "added": "2027-01-02"
+}

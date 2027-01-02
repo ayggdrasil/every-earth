@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Ottawa",
+  "city": "Ottawa",
+  "country": "CA",
+  "lat": 45.419,
+  "lon": -75.702,
+  "by": {
+    "name": "Michael Sun"
+  },
+  "play": "https://tinyottawa.com/",
+  "added": "2027-01-02"
+}

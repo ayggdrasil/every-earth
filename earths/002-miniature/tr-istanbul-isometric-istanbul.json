@@ -1,0 +1,20 @@
+{
+  "title": "Isometric Istanbul",
+  "city": "Istanbul",
+  "country": "TR",
+  "lat": 41.107,
+  "lon": 29.008,
+  "by": {
+    "name": "Yahya Bedirhan Pak",
+    "url": "https://x.com/yahyabedirhan"
+  },
+  "play": "https://isometricistanbul.com/",
+  "reaction": {
+    "count": 200000,
+    "unit": "players",
+    "on": "X",
+    "url": "https://x.com/yahyabedirhan/status/2117047414490009636",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Tiny College",
+  "city": "State College",
+  "country": "US",
+  "lat": 40.793,
+  "lon": -77.86,
+  "by": {
+    "name": "Pranav Karra"
+  },
+  "play": "https://tiny.college/",
+  "added": "2027-01-02"
+}

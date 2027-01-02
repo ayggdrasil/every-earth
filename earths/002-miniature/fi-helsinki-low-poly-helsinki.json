@@ -1,0 +1,20 @@
+{
+  "title": "Low-poly Helsinki",
+  "city": "Helsinki",
+  "country": "FI",
+  "lat": 60.178,
+  "lon": 24.932,
+  "by": {
+    "name": "wyozi",
+    "url": "https://github.com/wyozi"
+  },
+  "play": "https://helsinki.catjam.fi/",
+  "reaction": {
+    "count": 158,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50792969",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

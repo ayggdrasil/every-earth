@@ -1,0 +1,15 @@
+{
+  "title": "Tiny Orindiúva",
+  "city": "Orindiúva",
+  "country": "BR",
+  "lat": -20.18,
+  "lon": -49.35,
+  "by": {
+    "name": "Mateus Freitas"
+  },
+  "play": "https://mateusfrmacedo.github.io/tiny_orindiuva/",
+  "source": "https://github.com/mateusfrmacedo/tiny_orindiuva",
+  "license": null,
+  "commit": "06f9683e629a76b9c0469cc88b83197b18554f85",
+  "added": "2027-01-02"
+}

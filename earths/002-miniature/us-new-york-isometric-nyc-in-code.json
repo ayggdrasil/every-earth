@@ -1,0 +1,12 @@
+{
+  "title": "Isometric NYC, in code",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "internetphysics"
+  },
+  "play": "https://nyc.infinite.games/",
+  "added": "2027-01-02"
+}

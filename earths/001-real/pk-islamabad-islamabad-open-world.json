@@ -1,0 +1,16 @@
+{
+  "title": "Islamabad open world",
+  "city": "Islamabad",
+  "country": "PK",
+  "lat": 33.702,
+  "lon": 73.165,
+  "by": {
+    "name": "anoushahwasif",
+    "url": "https://github.com/anoushahwasif"
+  },
+  "play": "https://anoushahwasif.github.io/islamabad-open-world/",
+  "source": "https://github.com/AnoushahWasif/islamabad-open-world",
+  "license": "MIT",
+  "commit": "e85cd085bbc732328657ef72dfa2bb2f61257d75",
+  "added": "2027-01-02"
+}

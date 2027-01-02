@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Albuquerque",
+  "city": "Albuquerque",
+  "country": "US",
+  "lat": 35.084,
+  "lon": -106.65,
+  "by": {
+    "name": "Jon Hebert"
+  },
+  "play": "https://huggingface.co/spaces/jonhebert/isometric-albuquerque",
+  "added": "2027-01-02"
+}

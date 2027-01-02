@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Belgrade",
+  "city": "Belgrade",
+  "country": "RS",
+  "lat": 44.821,
+  "lon": 20.466,
+  "by": {
+    "name": "Tümay Sönmez and Buse Turgay Sönmez"
+  },
+  "play": "https://tinybelgrade.com/",
+  "added": "2027-01-02"
+}

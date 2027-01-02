@@ -1,0 +1,12 @@
+{
+  "title": "Isometric CABA",
+  "city": "Buenos Aires",
+  "country": "AR",
+  "lat": -34.601,
+  "lon": -58.399,
+  "by": {
+    "name": "Nicolás Poore"
+  },
+  "play": "https://caba.nicolaspoore.com/",
+  "added": "2027-01-02"
+}

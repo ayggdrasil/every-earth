@@ -1,0 +1,20 @@
+{
+  "title": "Lisboa walk",
+  "city": "Lisbon",
+  "country": "PT",
+  "lat": 38.725,
+  "lon": -9.147,
+  "by": {
+    "name": "R1C4RD098",
+    "url": "https://x.com/R1C4RD098"
+  },
+  "play": "https://lisboa-walk-production.up.railway.app/",
+  "reaction": {
+    "count": 241,
+    "unit": "points",
+    "on": "PromptShipped",
+    "url": "https://www.promptshipped.com/app/lisboa-3d-city-explorer-vibe-coded",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

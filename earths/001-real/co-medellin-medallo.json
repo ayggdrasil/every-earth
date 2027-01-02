@@ -1,0 +1,16 @@
+{
+  "title": "Medallo",
+  "city": "Medellín",
+  "country": "CO",
+  "lat": 6.277,
+  "lon": -75.577,
+  "by": {
+    "name": "darvcodev",
+    "url": "https://github.com/darvcodev"
+  },
+  "play": "https://darvcodev.github.io/medallo/",
+  "source": "https://github.com/darvcodev/medallo",
+  "license": "MIT",
+  "commit": "39ea41a4ea26d52be5952edf5224a49c89d5af31",
+  "added": "2027-01-02"
+}

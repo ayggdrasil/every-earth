@@ -1,0 +1,12 @@
+{
+  "title": "MiniMississauga",
+  "city": "Mississauga",
+  "country": "CA",
+  "lat": 43.589,
+  "lon": -79.644,
+  "by": {
+    "name": "Ishan Vaid"
+  },
+  "play": "https://minimississauga.pages.dev/",
+  "added": "2027-01-02"
+}

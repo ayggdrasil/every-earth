@@ -1,0 +1,13 @@
+{
+  "title": "Raipur Rush",
+  "city": "Raipur",
+  "country": "IN",
+  "lat": 21.25,
+  "lon": 81.63,
+  "by": {
+    "name": "ayushualthinker",
+    "url": "https://x.com/ayushualthinker"
+  },
+  "play": "https://raipur-bike-3d.vercel.app/",
+  "added": "2027-01-02"
+}

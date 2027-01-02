@@ -1,0 +1,15 @@
+{
+  "title": "London field atlas",
+  "city": "London",
+  "country": "GB",
+  "lat": 51.502,
+  "lon": -0.119,
+  "by": {
+    "name": "gorapaduck"
+  },
+  "play": "https://yjyj41.github.io/london-field-atlas/",
+  "source": "https://github.com/yjyj41/london-field-atlas",
+  "license": null,
+  "commit": "c287f872896c7d989e217779b03b5a551d37660a",
+  "added": "2027-01-02"
+}

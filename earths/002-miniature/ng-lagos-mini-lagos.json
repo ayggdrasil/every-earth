@@ -1,0 +1,12 @@
+{
+  "title": "Mini Lagos",
+  "city": "Lagos",
+  "country": "NG",
+  "lat": 6.445,
+  "lon": 3.39,
+  "by": {
+    "name": "gift56"
+  },
+  "play": "https://minilagosmap.netlify.app/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "臺北狂飆 Taipei Rush",
+  "city": "Taipei",
+  "country": "TW",
+  "lat": 25.036,
+  "lon": 121.568,
+  "by": {
+    "name": "aicodewithme",
+    "url": "https://www.threads.com/@aicodewithme"
+  },
+  "play": "https://www.taipei-rush.app/",
+  "reaction": {
+    "count": 26000,
+    "unit": "likes",
+    "on": "Threads",
+    "url": "https://www.4gamers.com.tw/news/detail/82352/taiwan-taipei-gta-browser-game-ai-token-mobile-101-ximending-dongqu",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Amsterdam",
+  "city": "Amsterdam",
+  "country": "NL",
+  "lat": 52.352,
+  "lon": 4.915,
+  "by": {
+    "name": "sezer"
+  },
+  "play": "https://sezlab.dev/amsterdam/",
+  "added": "2027-01-02"
+}

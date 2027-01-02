@@ -1,0 +1,13 @@
+{
+  "title": "Isometric Tel Aviv",
+  "city": "Tel Aviv-Yafo",
+  "country": "IL",
+  "lat": 32.08,
+  "lon": 34.78,
+  "by": {
+    "name": "Dmytro Krasun",
+    "url": "https://github.com/krasun"
+  },
+  "play": "https://isometricworld.dmytrokrasun.com/tel-aviv-yafo",
+  "added": "2027-01-02"
+}

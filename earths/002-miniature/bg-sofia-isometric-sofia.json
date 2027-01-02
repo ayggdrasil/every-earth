@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Sofia",
+  "city": "Sofia",
+  "country": "BG",
+  "lat": 42.685,
+  "lon": 23.315,
+  "by": {
+    "name": "Ivan Roussev"
+  },
+  "play": "https://isosofia.com/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "SimLeón",
+  "city": "León",
+  "country": "MX",
+  "lat": 21.152,
+  "lon": -101.702,
+  "by": {
+    "name": "Enrique"
+  },
+  "play": "https://enrique-am.github.io/simleon/",
+  "source": "https://github.com/enrique-am/simleon",
+  "license": null,
+  "commit": "9b29fbaf47de4a995bbf43a7d7353d62ffb67a41",
+  "added": "2027-01-02"
+}

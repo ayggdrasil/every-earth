@@ -1,0 +1,16 @@
+{
+  "title": "Seoul Miniature",
+  "city": "Seoul",
+  "country": "KR",
+  "lat": 37.568,
+  "lon": 126.998,
+  "by": {
+    "name": "midagedev",
+    "url": "https://github.com/midagedev"
+  },
+  "play": "https://midagedev.github.io/seoul-miniature/",
+  "source": "https://github.com/midagedev/seoul-miniature",
+  "license": null,
+  "commit": "83e5a7a22d9bcbb619fe3e995190a30460e26145",
+  "added": "2027-01-02"
+}

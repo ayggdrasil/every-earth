@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Prague",
+  "city": "Prague",
+  "country": "CZ",
+  "lat": 50.085,
+  "lon": 14.464,
+  "by": {
+    "name": "Tomáš Kapler"
+  },
+  "play": "https://tinyprague.cz/",
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Burlington",
+  "city": "Burlington",
+  "country": "US",
+  "lat": 44.476,
+  "lon": -73.212,
+  "by": {
+    "name": "Morgan"
+  },
+  "play": "https://isoburlington.com/",
+  "added": "2027-01-02"
+}

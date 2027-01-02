@@ -1,0 +1,15 @@
+{
+  "title": "Tiny Athens",
+  "city": "Athens",
+  "country": "GR",
+  "lat": 37.985,
+  "lon": 23.731,
+  "by": {
+    "name": "angelopoulosk"
+  },
+  "play": "https://angelopoulosk.github.io/tiny-athens/",
+  "source": "https://github.com/angelopoulosk/tiny-athens",
+  "license": null,
+  "commit": "25f3e2ece0fe54b03907275b6650edff6ea1df68",
+  "added": "2027-01-02"
+}

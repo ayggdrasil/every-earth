@@ -1,0 +1,19 @@
+{
+  "title": "Gaviota Simulator Gijón",
+  "city": "Gijón",
+  "country": "ES",
+  "lat": 43.532,
+  "lon": -5.661,
+  "by": {
+    "name": "Imanol Iglesias"
+  },
+  "play": "https://gijon3d.com/",
+  "reaction": {
+    "count": 100000,
+    "unit": "views",
+    "on": "HardZone",
+    "url": "https://hardzone.es/noticias/juegos/gijon-soria-mostoles-ciudades-videojuegos-ia/",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

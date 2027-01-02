@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Vix",
+  "city": "Vila Velha",
+  "country": "BR",
+  "lat": -20.33,
+  "lon": -40.292,
+  "by": {
+    "name": "Matt Vicent"
+  },
+  "play": "https://tinyvix.chamatt.dev/",
+  "added": "2027-01-02"
+}

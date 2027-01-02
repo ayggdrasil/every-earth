@@ -1,0 +1,19 @@
+{
+  "title": "Tiny Valencia",
+  "city": "València",
+  "country": "ES",
+  "lat": 39.47,
+  "lon": -0.376,
+  "by": {
+    "name": "Miguel Beltrán Sanz"
+  },
+  "play": "https://www.tinyvalencia.com/",
+  "reaction": {
+    "count": 262,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50441518",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

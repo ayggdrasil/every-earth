@@ -1,0 +1,12 @@
+{
+  "title": "Isometric Beijing",
+  "city": "Beijing",
+  "country": "CN",
+  "lat": 39.931,
+  "lon": 116.386,
+  "by": {
+    "name": "isometric-beijing"
+  },
+  "play": "https://isometric-beijing.pages.dev/",
+  "added": "2027-01-02"
+}

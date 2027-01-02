@@ -1,0 +1,19 @@
+{
+  "title": "NYC Overworld",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "volkopat"
+  },
+  "play": "https://nycoverworld.volkopat.me/",
+  "reaction": {
+    "count": 15,
+    "unit": "points",
+    "on": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=51065080",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

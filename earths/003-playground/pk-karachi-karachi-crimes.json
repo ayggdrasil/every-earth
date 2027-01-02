@@ -1,0 +1,20 @@
+{
+  "title": "Karachi Crimes",
+  "city": "Karachi",
+  "country": "PK",
+  "lat": 24.872,
+  "lon": 66.988,
+  "by": {
+    "name": "Syed Abdur Rehman Kazmi",
+    "url": "https://x.com/abdur_rehman26"
+  },
+  "play": "https://karachicrimes.com/",
+  "reaction": {
+    "count": 26,
+    "unit": "points",
+    "on": "GameHunt",
+    "url": "https://gamehunt.lol/",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

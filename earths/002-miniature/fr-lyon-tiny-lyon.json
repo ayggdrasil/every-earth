@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Lyon",
+  "city": "Lyon",
+  "country": "FR",
+  "lat": 45.772,
+  "lon": 4.828,
+  "by": {
+    "name": "Anir"
+  },
+  "play": "https://tinylyon.com/",
+  "added": "2027-01-02"
+}

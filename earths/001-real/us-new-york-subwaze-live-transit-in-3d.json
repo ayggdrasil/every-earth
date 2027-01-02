@@ -1,0 +1,19 @@
+{
+  "title": "Subwaze, live transit in 3D",
+  "city": "New York",
+  "country": "US",
+  "lat": 40.752,
+  "lon": -73.982,
+  "by": {
+    "name": "gritty_grossman"
+  },
+  "play": "https://subwaze.io/",
+  "reaction": {
+    "count": 200000,
+    "unit": "players",
+    "on": "Dealroom",
+    "url": "https://dealroom.co/news/184853-solo-built-subwaze-hits-200k-users-in-36-hours-pitches-mayor-mamdani/",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Madrid",
+  "city": "Madrid",
+  "country": "ES",
+  "lat": 40.402,
+  "lon": -3.685,
+  "by": {
+    "name": "Shinferencia"
+  },
+  "play": "https://tinymadrid.app/",
+  "added": "2027-01-02"
+}

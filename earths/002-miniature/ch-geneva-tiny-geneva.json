@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Geneva",
+  "city": "Geneva",
+  "country": "CH",
+  "lat": 46.204,
+  "lon": 6.143,
+  "by": {
+    "name": "Onat Behic"
+  },
+  "play": "https://tiny-geneva.pages.dev/",
+  "added": "2027-01-02"
+}

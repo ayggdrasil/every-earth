@@ -1,0 +1,15 @@
+{
+  "title": "Hakodate in four seasons",
+  "city": "Hakodate",
+  "country": "JP",
+  "lat": 41.769,
+  "lon": 140.729,
+  "by": {
+    "name": "ctsqadepart-cyber"
+  },
+  "play": "https://ctsqadepart-cyber.github.io/hakodate-city-3d/",
+  "source": "https://github.com/ctsqadepart-cyber/hakodate-city-3d",
+  "license": null,
+  "commit": "b89526f75995ca34ea1610385066d6830343f87f",
+  "added": "2027-01-02"
+}

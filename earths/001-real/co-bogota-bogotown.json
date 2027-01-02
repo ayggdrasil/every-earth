@@ -1,0 +1,23 @@
+{
+  "title": "Bogotown",
+  "city": "Bogota",
+  "country": "CO",
+  "lat": 4.598,
+  "lon": -74.085,
+  "by": {
+    "name": "Julián Núñez Barrero",
+    "url": "https://github.com/juliannunezbarrero"
+  },
+  "play": "https://bogo.town/",
+  "source": "https://github.com/juliannunezbarrero/bogotown",
+  "license": "MIT",
+  "commit": "a9717f8c9bbb611c8793b37cdd2dc238a3fb2f50",
+  "reaction": {
+    "count": 150000,
+    "unit": "players",
+    "on": "Web of Geeks",
+    "url": "https://webofgeeks.com/news/1590948/bogotown-a-browser-based-open-world-bogota-built-with-ai",
+    "seen": "2027-01-02"
+  },
+  "added": "2027-01-02"
+}

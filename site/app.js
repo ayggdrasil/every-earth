@@ -2,7 +2,7 @@ import * as T from 'three';
 import { geoEquirectangular, geoPath } from 'd3-geo';
 import { feature, mesh } from 'topojson-client';
 import { ages, inAge, span, ageSpan } from './ages.js';
-import { ranked, top } from './rank.js';
+import { ranked, top, best, RATE } from './rank.js';
 
 const $ = id => document.getElementById(id);
 const { earths, places, repo, threads, atlas } = JSON.parse($('data').textContent);
@@ -13,8 +13,8 @@ const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* words */
 const josa = s => { const c = s.charCodeAt(s.length - 1) - 0xac00; return c >= 0 && c < 11172 ? c % 28 ? '이' : '가' : '이(가)'; };
 const W = {
-  en: { lang: '한국어', pc: 'of the major cities', pcn: (a, b) => `${a} of ${b} built`, pp: 'of their people', ppn: (a, b) => `${a} of ${b} million`, next: (c, n) => `Next challenge: ${c}, ${n} million people`, all: 'All of history', era: 'Choose a time', ranks: n => `No. ${n}`, star: n => `★ ${n}`, nostar: 'No star count', tally: (w, l) => `${w} works in ${l} countries and territories`, one: 'One landmark, not the whole city', shows: y => `Shows ${y}`, first: 'Long ago', last: 'Today', q: 'Find a city', built: n => `Built (${n})`, empty: n => `Still empty (${n})`, works: n => n > 1 ? `${n} works` : '', back: 'All cities', by: 'By', open: 'Open', src: 'Source', lic: l => l ? `${l} licence` : 'No licence stated, so link only', gone: 'The source repository has disappeared.', down: 'The site did not answer at the last check.', none: (c, e) => `Nobody has put ${c} on Earth-${e} yet.`, claim: 'Add by pull request', add: 'Add another by pull request', dm: 'Ask on Threads', how: a => `The first button opens a filled-in file on GitHub. No GitHub account? Send the link by DM to @${a} on Threads.`, ask: 'Add a city', also: 'The same city on other Earths', nothing: 'No city matches.' },
-  ko: { lang: 'English', pc: '주요 도시', pcn: (a, b) => `${b}곳 중 ${a}곳`, pp: '그 도시의 인구', ppn: (a, b) => `${(b / 100).toFixed(1)}억 명 중 ${(a / 100).toFixed(1)}억 명`, next: (c, n) => `다음 도전: ${c}, 인구 ${people(n)}`, all: '전체 시대', era: '시대 고르기', ranks: n => `${n}위`, star: n => `★ ${n}`, nostar: '별 집계 없음', tally: (w, l) => `${l}개 나라와 지역, 작품 ${w}개`, one: '도시 전체가 아니라 한 장소', shows: y => `${y}의 모습`, first: '먼 옛날', last: '현대', q: '도시 찾기', built: n => `지어진 도시 (${n})`, empty: n => `비어 있는 도시 (${n})`, works: n => n > 1 ? `작품 ${n}개` : '', back: '도시 목록', by: '만든 이', open: '들어가기', src: '소스 코드', lic: l => l ? `${l} 라이선스` : '라이선스 표기가 없어 링크만 둡니다', gone: '소스 저장소가 사라졌습니다.', down: '지난 점검 때 사이트가 응답하지 않았습니다.', none: (c, e) => `Earth-${e}에는 아직 ${c}${josa(c)} 없습니다.`, claim: 'PR로 등록하기', add: 'PR로 다른 버전 등록', dm: 'Threads로 요청', how: a => `PR 버튼은 미리 채워진 GitHub 파일을 엽니다. GitHub이 없으면 Threads @${a}에 DM으로 링크를 보내 주세요.`, ask: '추가 요청', also: '다른 지구의 같은 도시', nothing: '맞는 도시가 없습니다.' }
+  en: { lang: '한국어', pc: 'of the major cities', pcn: (a, b) => `${a} of ${b} built`, pp: 'of their people', ppn: (a, b) => `${a} of ${b} million`, next: (c, n) => `Next challenge: ${c}, ${n} million people`, all: 'All of history', era: 'Choose a time', ranks: n => `No. ${n}`, star: n => `★ ${n}`, nostar: 'No reactions counted yet', views: n => `${n} views`, players: n => `${n} players`, likes: n => `${n} likes`, points: n => `${n} upvotes`, tally: (w, l) => `${w} works in ${l} countries and territories`, one: 'One landmark, not the whole city', shows: y => `Shows ${y}`, first: 'Long ago', last: 'Today', q: 'Find a city', built: n => `Built (${n})`, empty: n => `Still empty (${n})`, works: n => n > 1 ? `${n} works` : '', back: 'All cities', by: 'By', open: 'Open', src: 'Source', lic: l => l ? `${l} licence` : 'No licence stated, so link only', gone: 'The source repository has disappeared.', down: 'The site did not answer at the last check.', none: (c, e) => `Nobody has put ${c} on Earth-${e} yet.`, claim: 'Add by pull request', add: 'Add another by pull request', dm: 'Ask on Threads', how: a => `The first button opens a filled-in file on GitHub. No GitHub account? Send the link by DM to @${a} on Threads.`, ask: 'Add a city', also: 'The same city on other Earths', nothing: 'No city matches.' },
+  ko: { lang: 'English', pc: '주요 도시', pcn: (a, b) => `${b}곳 중 ${a}곳`, pp: '그 도시의 인구', ppn: (a, b) => `${(b / 100).toFixed(1)}억 명 중 ${(a / 100).toFixed(1)}억 명`, next: (c, n) => `다음 도전: ${c}, 인구 ${people(n)}`, all: '전체 시대', era: '시대 고르기', ranks: n => `${n}위`, star: n => `★ ${n}`, nostar: '아직 집계된 반응 없음', views: n => `조회 ${n}회`, players: n => `${n}명 플레이`, likes: n => `좋아요 ${n}개`, points: n => `추천 ${n}개`, tally: (w, l) => `${l}개 나라와 지역, 작품 ${w}개`, one: '도시 전체가 아니라 한 장소', shows: y => `${y}의 모습`, first: '먼 옛날', last: '현대', q: '도시 찾기', built: n => `지어진 도시 (${n})`, empty: n => `비어 있는 도시 (${n})`, works: n => n > 1 ? `작품 ${n}개` : '', back: '도시 목록', by: '만든 이', open: '들어가기', src: '소스 코드', lic: l => l ? `${l} 라이선스` : '라이선스 표기가 없어 링크만 둡니다', gone: '소스 저장소가 사라졌습니다.', down: '지난 점검 때 사이트가 응답하지 않았습니다.', none: (c, e) => `Earth-${e}에는 아직 ${c}${josa(c)} 없습니다.`, claim: 'PR로 등록하기', add: 'PR로 다른 버전 등록', dm: 'Threads로 요청', how: a => `PR 버튼은 미리 채워진 GitHub 파일을 엽니다. GitHub이 없으면 Threads @${a}에 DM으로 링크를 보내 주세요.`, ask: '추가 요청', also: '다른 지구의 같은 도시', nothing: '맞는 도시가 없습니다.' }
 };
 let lang = (navigator.language || 'en').startsWith('ko') ? 'ko' : 'en';
 try { lang = localStorage.getItem('lang') || lang; } catch {}
@@ -147,6 +147,10 @@ canvas.addEventListener('wheel', e => { e.preventDefault(); idle = false; aim.zo
 addEventListener('resize', size);
 
 /* words on the page */
+const short = n => n < 10000 ? n.toLocaleString() : new Intl.NumberFormat(lang, { notation: 'compact', maximumFractionDigits: 1 }).format(n);
+const told = r => t()[r.unit](short(r.count));
+// The one number that counted most for a work.
+const loudest = w => !w ? '' : w.reaction && w.reaction.count / RATE[w.reaction.unit] > (w.stars ?? 0) ? told(w.reaction) : w.stars ? t().star(w.stars.toLocaleString()) : '';
 function pick(p, fly = true) {
   picked = p; idle = false;
   if (fly && p) { aim.lat = clamp(p.lat - 9, -85, 85); aim.lon = p.lon + Math.round((view.lon - p.lon) / 360) * 360; aim.zoom = Math.max(aim.zoom, 2.6); }
@@ -169,7 +173,7 @@ function card() {
   c.replaceChildren(back, el('h3', { textContent: nameOf(p) }), el('p', { textContent: land(p.country) }));
   const order = ranked(w), many = order.length > 1;
   for (const { w: x, place } of order) {
-    const s = x.status || {}, d = el('div', { className: 'work' }, el('p', { className: 'rank' }, ...(many && place ? [el('b', { textContent: t().ranks(place) })] : []), el('span', { textContent: x.stars === undefined ? (e.goal === false ? '' : t().nostar) : t().star(x.stars.toLocaleString()) })), el('h4', { textContent: x.title }), el('p', {}, `${t().by} `, x.by.url ? link(x.by.url, x.by.name) : x.by.name));
+    const s = x.status || {}, d = el('div', { className: 'work' }, el('p', { className: 'rank' }, ...(many && place ? [el('b', { textContent: t().ranks(place) })] : []), el('span', {}, ...(x.stars === undefined ? (x.reaction || e.goal === false ? [] : [t().nostar]) : [t().star(x.stars.toLocaleString())]), ...(x.reaction ? [x.stars === undefined ? '' : ', ', link(x.reaction.url, `${told(x.reaction)} (${x.reaction.on})`)] : []))), el('h4', { textContent: x.title }), el('p', {}, `${t().by} `, x.by.url ? link(x.by.url, x.by.name) : x.by.name));
     if (x.years) d.append(el('p', { textContent: t().shows(span(x.years, lang)) }));
     if (x.scope) d.append(el('p', { textContent: t().one }));
     if (x.note) d.append(el('p', { textContent: say(x.note) }));
@@ -190,7 +194,7 @@ function list() {
   const q = $('q').value.trim().toLowerCase(), g = globes[cur];
   const hit = p => !q || [p.en, p.ko, land(p.country), ...on(p).flatMap(w => [w.title, w.by.name])].some(s => s.toLowerCase().includes(q));
   const rows = (tab === 'built' ? g.built.slice().sort((a, b) => top(on(b)) - top(on(a)) || on(b).length - on(a).length || nameOf(a).localeCompare(nameOf(b), lang)) : g.empty).filter(hit);
-  $('list').replaceChildren(...rows.map(p => { const b = el('button', { type: 'button' }, el('b', { textContent: nameOf(p) }), el('span', { textContent: [land(p.country), t().works(on(p).length), top(on(p)) > 0 ? t().star(top(on(p)).toLocaleString()) : ''].filter(Boolean).join(', ') })); b.onclick = () => pick(p); return el('li', {}, b); }));
+  $('list').replaceChildren(...rows.map(p => { const b = el('button', { type: 'button' }, el('b', { textContent: nameOf(p) }), el('span', { textContent: [land(p.country), t().works(on(p).length), loudest(best(on(p)))].filter(Boolean).join(', ') })); b.onclick = () => pick(p); return el('li', {}, b); }));
   if (!rows.length) $('list').append(el('li', { textContent: t().nothing }));
 }
 function draw() {

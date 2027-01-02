@@ -1,0 +1,15 @@
+{
+  "title": "Shirakawa-go 3D",
+  "city": "Shirakawa-go",
+  "country": "JP",
+  "lat": 36.258,
+  "lon": 136.906,
+  "by": {
+    "name": "ctsqadepart-cyber"
+  },
+  "play": "https://ctsqadepart-cyber.github.io/shirakawago-3d/",
+  "source": "https://github.com/ctsqadepart-cyber/shirakawago-3d",
+  "license": null,
+  "commit": "787a9d64ae64a39632e88372185dd266ade4e456",
+  "added": "2027-01-02"
+}

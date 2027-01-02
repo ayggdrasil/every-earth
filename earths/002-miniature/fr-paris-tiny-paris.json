@@ -1,0 +1,12 @@
+{
+  "title": "Tiny Paris",
+  "city": "Paris",
+  "country": "FR",
+  "lat": 48.869,
+  "lon": 2.331,
+  "by": {
+    "name": "Sam"
+  },
+  "play": "https://tiny.paris/",
+  "added": "2027-01-02"
+}

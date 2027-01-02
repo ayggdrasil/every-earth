@@ -1,0 +1,12 @@
+{
+  "title": "Tiny São Paulo",
+  "city": "São Paulo",
+  "country": "BR",
+  "lat": -23.557,
+  "lon": -46.627,
+  "by": {
+    "name": "Bruno Galvão"
+  },
+  "play": "https://tiny-sp.agenturl.dev/",
+  "added": "2027-01-02"
+}

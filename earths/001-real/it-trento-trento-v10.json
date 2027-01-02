@@ -1,0 +1,13 @@
+{
+  "title": "Trento V10",
+  "city": "Trento",
+  "country": "IT",
+  "lat": 46.067,
+  "lon": 11.122,
+  "by": {
+    "name": "alice-viola",
+    "url": "https://github.com/alice-viola"
+  },
+  "play": "https://alice-viola.github.io/trento-v10/",
+  "added": "2027-01-02"
+}
