@@ -11,6 +11,7 @@ export const verdict = code => code >= 200 && code < 400 ? 'ok' : [404, 410, 451
 export function merge(old = {}, now, today) {
   const out = {};
   for (const k of ['play', 'source']) { const v = now[k] === null ? old[k] : now[k] === 'ok' ? undefined : now[k]; if (v) out[k] = v; }
+  if (old.unsafe) out.unsafe = true; // only a person clears this
   return Object.keys(out).length ? { ...out, since: old.since ?? today } : undefined;
 }
 async function play(url) {

@@ -4,6 +4,8 @@ import { load, checkWork, km } from '../scripts/registry.mjs';
 import { verdict, merge } from '../scripts/links.mjs';
 import { ages, inAge, ageSpan, span } from '../site/ages.js';
 import { ranked } from '../site/rank.js';
+import { inFeed, addresses } from '../scripts/safety.mjs';
+import { guard } from '../scripts/guard.mjs';
 import { allowed } from '../scripts/preserve.mjs';
 
 const good = { title: 'Slop Seoul', city: 'Seoul', country: 'KR', lat: 37.5, lon: 127, by: { name: 'a' }, play: 'https://a.example/', added: '2027-01-01' };
@@ -41,3 +43,29 @@ test('ranking: most stars first, ties share a place, no count comes last', () =>
   const r = (count, unit) => ({ reaction: { count, unit } });
   assert.deepEqual(ranked([{ title: 'seen', ...r(4000, 'views') }, { title: 'played', ...r(4000, 'players') }, { title: 'starred', stars: 9 }]).map(x => x.w.title), ['played', 'starred', 'seen']);
 });
+test('blocklist: whole site, but only the same page on a shared host', () => {
+  const feed = ['https://bad.example/login', 'https://github.com/evil/kit'];
+  assert.ok(inFeed('https://www.bad.example/', feed)); assert.ok(inFeed('https://github.com/evil/kit/tree', feed));
+  assert.ok(!inFeed('https://github.com/good/city', feed)); assert.ok(!inFeed('https://notbad.example/', feed));
+});
+test('an unsafe mark stays until a person clears it', () => assert.ok(merge({ unsafe: true, since: '2027-01-01' }, { play: 'ok', source: 'ok' }, '2027-02-01').unsafe));
+const visit = async (files, entry, extra = {}) => {
+  const sent = [], gh = (m, path, body) => {
+    if (m !== 'GET') { sent.push([m, path, body]); return {}; }
+    if (path.includes('/pulls?')) return [{ number: 7, author_association: 'NONE', head: { sha: 'abc' }, ...extra }];
+    if (path.endsWith('/status')) return { statuses: [] };
+    if (path.includes('/files?')) return files;
+    if (path.includes('/contents/')) return { content: Buffer.from(JSON.stringify(entry)).toString('base64') };
+    return [];
+  };
+  await guard(gh, 'o/r', async urls => new Set(urls.filter(u => u.includes('bad')))); return sent;
+};
+const city = { filename: 'earths/001-real/kr-seoul-a.json', status: 'added' }, state = sent => sent.at(-1)[2].state;
+test('guard: a plain new city passes without a comment', async () => { const s = await visit([city], good); assert.equal(s.length, 1); assert.equal(state(s), 'success'); });
+test('guard: code, edited entries and listed addresses are flagged', async () => {
+  for (const [f, w] of [[[city, { filename: 'site/app.js', status: 'modified' }], good], [[{ ...city, status: 'modified' }], good], [[{ ...city, status: 'renamed', previous_filename: 'site/app.js' }], good], [[city], { ...good, play: 'https://bad.example/' }]]) {
+    const s = await visit(f, w); assert.equal(state(s), 'failure'); assert.ok(s.some(([, p]) => p.endsWith('/comments')) && s.some(([, p]) => p.endsWith('/labels')));
+  }
+  const s = await visit([{ filename: 'x`@gun\n](http://e)', status: 'added' }], good); assert.ok(!/@|\]\(/.test(s[0][2].body));
+});
+test('guard: the owner is left alone', async () => assert.equal((await visit([{ filename: 'site/app.js', status: 'modified' }], good, { author_association: 'OWNER' })).length, 0));

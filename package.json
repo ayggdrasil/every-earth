@@ -6,6 +6,7 @@
     "check": "node scripts/check.mjs",
     "build": "node scripts/build.mjs",
     "test": "node --test",
+    "safety": "node scripts/safety.mjs",
     "links": "node scripts/links.mjs",
     "stars": "node scripts/stars.mjs",
     "preserve": "node scripts/preserve.mjs"

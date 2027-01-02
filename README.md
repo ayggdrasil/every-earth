@@ -53,6 +53,15 @@ Add a folder with the next free number and an `earth.json` holding its name, its
 - **`npm run links`** asks every address weekly whether it still answers. What is missing stays on the globe, marked as gone.
 - **`npm run preserve`** keeps a copy, at the recorded commit, of works whose licence allows it. Works with no licence are never copied. Makers can opt out with `"preserve": false`, and can ask for their entry to be changed or removed.
 
+## Safety
+
+Works open on their makers' own sites, which nobody here runs, so nothing can promise they stay harmless. What is done:
+
+- Before a link leaves for a maker's site, the globe says so and asks you not to sign in, pay or connect a wallet.
+- **`npm run safety`** looks every address up weekly in Cloudflare's malware-blocking DNS and the OpenPhish community feed. A listed work keeps its place but loses its links until a person clears it. New or unlisted bad sites can slip through.
+- *Report* on any work opens a public issue or a Threads DM to [@adhd.po](https://www.threads.com/@adhd.po).
+- A pull request from outside that touches anything but new city files, edits an existing entry or links to a listed address gets a warning comment, the label *needs a look* and a red mark. Nothing in it is executed by that check.
+
 ## Many versions of one city
 
 They all stay, and the best received come first, in the city and in the list of cities. Two things count: the GitHub stars of the source repository, refreshed weekly, and one public `reaction` number with the page that shows it:

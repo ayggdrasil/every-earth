@@ -1,6 +1,6 @@
 name: Is every city still there
 on: { schedule: [{ cron: '20 3 * * 1' }], workflow_dispatch: {} }
-permissions: { contents: write, actions: write }
+permissions: { contents: write, actions: write, issues: write }
 jobs:
   links:
     runs-on: ubuntu-latest
@@ -11,10 +11,16 @@ jobs:
       - run: npm run links
       - run: npm run stars
         env: { GH_TOKEN: '${{ github.token }}' }
-      - run: |
+      - id: safety # a failed lookup turns the run red but does not hold back the rest
+        run: npm run safety
+      - if: ${{ !cancelled() }}
+        run: |
           git diff --quiet data && exit 0
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -am 'Update stars and which cities still answer' && git push
           gh workflow run check.yml # a push by this job starts nothing by itself
         env: { GH_TOKEN: '${{ github.token }}' }
+      - if: steps.safety.outputs.unsafe
+        run: gh issue create --title 'Unsafe address found' --body "On a malware or phishing blocklist, so their links are off the globe. Remove the work, or delete its \"unsafe\" line in data/status.json if it is a mistake. / 악성 주소 목록에 올라 링크를 내렸습니다. $UNSAFE"
+        env: { GH_TOKEN: '${{ github.token }}', UNSAFE: '${{ steps.safety.outputs.unsafe }}' }

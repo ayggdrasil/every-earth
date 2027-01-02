@@ -87,3 +87,13 @@ header h1{margin-right:auto}
 #tally{margin-top:10px;font-size:15px;font-weight:600}
 @media(max-width:860px){#tally{grid-column:1/-1;margin-top:2px}}
 #card .how{font-size:13px;margin-top:10px}
+#box{margin:auto;width:min(420px,calc(100vw - 32px));padding:24px;border:0;border-radius:12px;background:var(--ground);color:var(--ink)}
+#box::backdrop{background:#000a}
+#box h3{margin:0 0 10px;font-size:22px;font-weight:800;line-height:1.2}
+#box p{font-size:15px;margin:8px 0 0}
+#box .host{font-weight:700;font-size:17px;overflow-wrap:anywhere}
+#box .how{font-size:13px;overflow-wrap:anywhere;user-select:all}
+.go button,.flag{min-height:44px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.flag{margin-left:auto;font-size:14px;opacity:.8}
+#box label{display:flex;gap:8px;align-items:center;min-height:44px;margin-top:8px;font-size:14px}
+#box input{width:18px;height:18px;accent-color:var(--ink)}
