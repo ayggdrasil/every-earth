@@ -1,7 +1,32 @@
 {
+  "br-sao-paulo-tiny-sp": {
+    "play": "down",
+    "since": "2027-01-02"
+  },
+  "ci-abidjan-isometric-abidjan": {
+    "play": "down",
+    "since": "2027-01-02"
+  },
   "es-las-palmas-de-gran-canaria-slop-lpgc": {
     "play": "down",
     "source": "gone",
     "since": "2027-01-01"
+  },
+  "it-trento-trento-v10": {
+    "play": "down",
+    "since": "2027-01-02"
+  },
+  "jp-fukuoka-tome": {
+    "play": "down",
+    "since": "2027-01-02"
+  },
+  "tr-kahramanmaras-slopmaras": {
+    "play": "down",
+    "source": "gone",
+    "since": "2027-01-02"
+  },
+  "us-new-york-isometric-new-york": {
+    "play": "down",
+    "since": "2027-01-02"
   }
 }
